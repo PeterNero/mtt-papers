@@ -7,7 +7,7 @@
 \title{\Large From Modal Triplet Theory to a Standard-Model Sector\\
 Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary}
 \author{Peter Nero}
-\date{September 2026, Version 5}
+\date{December 2026, Version 6}
 
 \newcommand{\C}{\mathbb{C}}
 \newcommand{\Z}{\mathbb{Z}}
@@ -33,7 +33,7 @@ exact finite-structure tier, released calculations provide a 27-dimensional qutr
 carrier, the faithful gauge action
 $(\SU(3)\times\SU(2)\times\U(1))/\Z_6$, a three-family chiral representation with all
 local and global gauge anomalies cancelled, a completed finite real-even geometry, and a
-rank-four one-Higgs projection inside its rank-twelve raw scalar fluctuation space.  At the
+rank-four one-Higgs projection inside the enlarged rank-twelve scalar space.  At the
 profile tier, an explicit $96\times96$ finite Dirac operator contains the accepted charged
 and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable
 provenance and pass their declared audits.  At the embedded-equivalence tier, the selected
@@ -53,6 +53,15 @@ the minimal neutral extension to nineteen.  These counts include empirical input
 prospectively validated parameter predictions.  Conditional neutral-holonomy, branch-measure
 and axion-quality results specify more precisely which selections are still required.
 \end{abstract}
+
+\section*{Version 6 Revision Note}
+\begin{description}
+\item[Supersedes.] Version~5 of this paper.
+\item[Reason.] The one-doublet count left the role of preparation unclear.
+\item[Resolution.] State the enlarged span convention and test alignment along a common complex rescaling.
+\item[Retained result.] The selected sector carries one complex weak doublet.
+\item[Remaining boundary.] A single aligned reading does not specify a vacuum or a closed evolution.
+\end{description}
 
 \section*{Version 5 Revision Note}
 \begin{description}
@@ -349,12 +358,15 @@ hypercharge circle.
 
 The complete one-form calculation executes all $26^2=676$ real-algebra basis pairs in
 \begin{equation}
-\Omega^1_{D_F}(\cA_F')=\operatorname{span}\{\rho(a)[D_F,\rho(b)]\},
+\Omega^1_{D_F}(\cA_F')=\operatorname{span}_{\mathbb C}\{\rho(a)[D_F,\rho(b)]\},
 \qquad A_{\mathrm{real}}=A+J_FAJ_F^{-1}.
 \end{equation}
-The unrestricted real fluctuation space has rank twelve.  It is therefore a three-doublet
-scalar space, not automatically the one-Higgs SM.  The selected q79/proto-spinor alignment rule
-is
+Here $A$ is Hermitian. The complex span admits both $F+F^*$ and
+$i(F-F^*)$ for $F=\rho(a)[D_F,\rho(b)]$. The companion paper on
+noncommutative geometry derives the two counts in its section on finite
+one-forms. The real generators alone give eight real scalar directions.
+The enlarged calculation gives twelve, arranged in three doublets.
+The selected q79/proto-spinor alignment rule is
 \begin{equation}
 H_{\mathrm{up}}=H_{\nu}=H,\qquad
 H_{\mathrm{down}}=H_e=-\varepsilon\overline H.
@@ -362,6 +374,32 @@ H_{\mathrm{down}}=H_e=-\varepsilon\overline H.
 When executed on the actual one-form space, its image has real rank four and removes eight real
 scalar directions.  The stored inclusion residual is $6.15\times10^{-15}$.  The survivor is one
 complex weak doublet of hypercharge $1/2$.
+
+To see which preparations this rule admits, write the three total link
+columns as $(U,D,N)$, with $D$ shared by down quarks and charged leptons,
+and set $Th=-\varepsilon\bar h$. The common weak rotations of the seed
+$(e_1,e_2,e_1)$ span the aligned space $(h,Th,h)$ over the reals.
+Now multiply all three columns by the same complex number $z$. For
+$h\ne0$ the rescaled triple is aligned precisely when
+\[
+ zTh=T(zh)=\bar zTh,\qquad\text{equivalently}\qquad
+ \operatorname{Im} z=0 .
+\]
+A common complex rescaling of the columns differs from hypercharge,
+which acts with the conjugate phase on the middle column. At a real
+crossing with $\operatorname{Im}\dot z\ne0$ the derivative of
+$D-TU$ is $2i\,\operatorname{Im}(\dot z)Th$. Such a path leaves even
+the real eight-dimensional space. This is a test of possible link
+motion, without assuming that the physical action generates the path.
+
+An invariant preparation also has a limited implication. In the
+moving-profile example of the companion proto-spinor paper
+(the subsection on the common space of dimension 864), zero angle
+stays at zero. Allowing other angles gives different initial speeds at
+the same aligned reading. A closed evolution on projected fields would
+require every preparation of a given field to give the same projected
+velocity. The rank count alone supplies neither that property nor a
+choice of vacuum or mass scale.
 
 The finite gauge traces are
 \begin{equation}

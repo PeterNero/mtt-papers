@@ -1,12 +1,12 @@
 {
-  "abstract": "This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit\u2013Weyl carrier, the faithful gauge action (SU(3) x SU(2) x U(1))/Z6, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside its rank-twelve raw scalar fluctuation space. At the profile tier, an explicit 96 x 96 finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified. This is not a zero-parameter derivation of the measured SM. The adopted closure standard allows one shared electroweak primitive and measured renormalized profile coordinates downstream. In particular, the finite carrier and gauge representation do not by themselves select Yukawa singular values, mixing matrices, absolute neutrino data, the strong-CP mechanism, or a unique observed branch. We state the exact reconstruction theorem, prove a family-intertwiner nonselection result, explain the distinct roles of the 27 x 27 and 96 x 96 matrices, give a parameter and provenance ledger, and isolate the remaining source theorems needed for strict no-knob Standard-Model closure. Later same-source imports reduce the effective non-neutrino profile to thirteen coordinates, excluding QCD theta, and the minimal neutral extension to nineteen. These counts include empirical inputs and are not prospectively validated parameter predictions. Conditional neutral-holonomy, branch-measure and axion-quality results specify more precisely which selections are still required.",
+  "abstract": "This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit\u2013Weyl carrier, the faithful gauge action (SU(3) x SU(2) x U(1))/Z6, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside the enlarged rank-twelve scalar space. At the profile tier, an explicit 96 x 96 finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified. This is not a zero-parameter derivation of the measured SM. The adopted closure standard allows one shared electroweak primitive and measured renormalized profile coordinates downstream. In particular, the finite carrier and gauge representation do not by themselves select Yukawa singular values, mixing matrices, absolute neutrino data, the strong-CP mechanism, or a unique observed branch. We state the exact reconstruction theorem, prove a family-intertwiner nonselection result, explain the distinct roles of the 27 x 27 and 96 x 96 matrices, give a parameter and provenance ledger, and isolate the remaining source theorems needed for strict no-knob Standard-Model closure. Later same-source imports reduce the effective non-neutrino profile to thirteen coordinates, excluding QCD theta, and the minimal neutral extension to nineteen. These counts include empirical inputs and are not prospectively validated parameter predictions. Conditional neutral-holonomy, branch-measure and axion-quality results specify more precisely which selections are still required.",
   "authors": [
     "Peter Nero"
   ],
   "canonical_markdown": "paper.md",
   "canonical_tex": "main.tex",
-  "current_version": "v5",
-  "date": "September 2026, Version 5",
+  "current_version": "v6",
+  "date": "December 2026, Version 6",
   "latest_zenodo_release": {
     "concept_doi": "10.5281/zenodo.16950516",
     "created": "2026-07-31T11:02:09.270932+00:00",
@@ -32,9 +32,9 @@
     "updated": "2026-07-31T11:02:09.656472+00:00",
     "version": "v3"
   },
-  "main_tex_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+  "main_tex_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
   "paper_id": "modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1",
-  "paper_md_sha256": "009d6a04cb8b9e9f47c60020f3598ed22fde79b1ab7c6eb5d2a213acb4c3591f",
+  "paper_md_sha256": "c31a2921e4ca6fe3218cd0cb15369055190ebb25271176e99a920b3b30d7029e",
   "release_state": "current_revised_tex",
   "result_refs": [
     "charged_yukawa_higgs_profile",
@@ -71,16 +71,16 @@
   ],
   "revision": {
     "revision_evidence_path": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/REVISION_AUDIT.md",
-    "revision_evidence_sha256": "dcd50fb15d1d719873436b563d4a3c2ba8cdffee7be07f8ccddf5bc0b8de63f2",
+    "revision_evidence_sha256": "d9d7ec8c845cb608b88780d64857c6ce9db585158f6f83846ca6cd2f12618072",
     "selected_revision": true,
     "superseded_source_path": "13 Standard Model & Topology-Only Constraints/_work/Modal_Triplet_Theory__From_MTT_to_Standard_Model_v2"
   },
   "schema": "mtt.paper.v1",
   "source_files": [
     {
-      "bytes": 51539,
+      "bytes": 53612,
       "path": "main.tex",
-      "sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af"
+      "sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a"
     },
     {
       "bytes": 3723,
@@ -91,7 +91,7 @@
   "source_provenance": {
     "legacy_source_path": "13 Standard Model & Topology-Only Constraints/_work/Modal_Triplet_Theory__From_MTT_to_Standard_Model_v2"
   },
-  "source_tree_sha256": "46257232adcdd4c27d37730d380e88272227eab865c1589d7f6c39e8ebd6ea29",
+  "source_tree_sha256": "bf620e4d0e14545442dad7a64fd0432702d6d57de080a222ed75ffd2f49320a2",
   "title": "From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary",
   "version_relation": "current_source_newer_than_release",
   "zenodo_releases": [

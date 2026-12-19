@@ -1,7 +1,7 @@
 {
   "counts": {
     "canonical_papers": 142,
-    "current_sources_newer_than_release": 39,
+    "current_sources_newer_than_release": 41,
     "pandoc_warning_papers": 12,
     "papers_with_zenodo_release": 138,
     "papers_without_zenodo_match": 4,
@@ -6367,14 +6367,14 @@
       ]
     },
     {
-      "abstract": "This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit\u2013Weyl carrier, the faithful gauge action (SU(3) x SU(2) x U(1))/Z6, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside its rank-twelve raw scalar fluctuation space. At the profile tier, an explicit 96 x 96 finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified. This is not a zero-parameter derivation of the measured SM. The adopted closure standard allows one shared electroweak primitive and measured renormalized profile coordinates downstream. In particular, the finite carrier and gauge representation do not by themselves select Yukawa singular values, mixing matrices, absolute neutrino data, the strong-CP mechanism, or a unique observed branch. We state the exact reconstruction theorem, prove a family-intertwiner nonselection result, explain the distinct roles of the 27 x 27 and 96 x 96 matrices, give a parameter and provenance ledger, and isolate the remaining source theorems needed for strict no-knob Standard-Model closure. Later same-source imports reduce the effective non-neutrino profile to thirteen coordinates, excluding QCD theta, and the minimal neutral extension to nineteen. These counts include empirical inputs and are not prospectively validated parameter predictions. Conditional neutral-holonomy, branch-measure and axion-quality results specify more precisely which selections are still required.",
+      "abstract": "This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit\u2013Weyl carrier, the faithful gauge action (SU(3) x SU(2) x U(1))/Z6, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside the enlarged rank-twelve scalar space. At the profile tier, an explicit 96 x 96 finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified. This is not a zero-parameter derivation of the measured SM. The adopted closure standard allows one shared electroweak primitive and measured renormalized profile coordinates downstream. In particular, the finite carrier and gauge representation do not by themselves select Yukawa singular values, mixing matrices, absolute neutrino data, the strong-CP mechanism, or a unique observed branch. We state the exact reconstruction theorem, prove a family-intertwiner nonselection result, explain the distinct roles of the 27 x 27 and 96 x 96 matrices, give a parameter and provenance ledger, and isolate the remaining source theorems needed for strict no-knob Standard-Model closure. Later same-source imports reduce the effective non-neutrino profile to thirteen coordinates, excluding QCD theta, and the minimal neutral extension to nineteen. These counts include empirical inputs and are not prospectively validated parameter predictions. Conditional neutral-holonomy, branch-measure and axion-quality results specify more precisely which selections are still required.",
       "authors": [
         "Peter Nero"
       ],
       "canonical_markdown": "paper.md",
       "canonical_tex": "main.tex",
-      "current_version": "v5",
-      "date": "September 2026, Version 5",
+      "current_version": "v6",
+      "date": "December 2026, Version 6",
       "latest_zenodo_release": {
         "concept_doi": "10.5281/zenodo.16950516",
         "created": "2026-07-31T11:02:09.270932+00:00",
@@ -6400,9 +6400,9 @@
         "updated": "2026-07-31T11:02:09.656472+00:00",
         "version": "v3"
       },
-      "main_tex_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "paper_id": "modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1",
-      "paper_md_sha256": "009d6a04cb8b9e9f47c60020f3598ed22fde79b1ab7c6eb5d2a213acb4c3591f",
+      "paper_md_sha256": "c31a2921e4ca6fe3218cd0cb15369055190ebb25271176e99a920b3b30d7029e",
       "release_state": "current_revised_tex",
       "result_refs": [
         "charged_yukawa_higgs_profile",
@@ -6439,14 +6439,14 @@
       ],
       "revision": {
         "revision_evidence_path": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/REVISION_AUDIT.md",
-        "revision_evidence_sha256": "dcd50fb15d1d719873436b563d4a3c2ba8cdffee7be07f8ccddf5bc0b8de63f2",
+        "revision_evidence_sha256": "d9d7ec8c845cb608b88780d64857c6ce9db585158f6f83846ca6cd2f12618072",
         "selected_revision": true,
         "superseded_source_path": "13 Standard Model & Topology-Only Constraints/_work/Modal_Triplet_Theory__From_MTT_to_Standard_Model_v2"
       },
       "source_provenance": {
         "legacy_source_path": "13 Standard Model & Topology-Only Constraints/_work/Modal_Triplet_Theory__From_MTT_to_Standard_Model_v2"
       },
-      "source_tree_sha256": "46257232adcdd4c27d37730d380e88272227eab865c1589d7f6c39e8ebd6ea29",
+      "source_tree_sha256": "bf620e4d0e14545442dad7a64fd0432702d6d57de080a222ed75ffd2f49320a2",
       "title": "From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary",
       "version_relation": "current_source_newer_than_release",
       "zenodo_releases": [
@@ -6503,14 +6503,14 @@
       ]
     },
     {
-      "abstract": "We analyze the relation between Modal Triplet Theory (MTT) and noncommutative geometry (NCG). A coherent fixed-point projector does not by itself derive a spectral triple, the Standard Model finite algebra, a Wick rotation, or the spectral action. We prove the precise compression theorem that is available when a projector reduces an already specified real even spectral triple. We then record the stronger finite results now available in the selected MTT branch. The family factor is separated from the rank-one, rank-two, and rank-three gauge carrier; an explicit three-family chiral representation and the faithful group (SU(3) x SU(2) x U(1)Y)/Z6 are obtained; and the finite real-even triple is completed at profile tier by an additional neutral complex summand. Direct enumeration of all 676 finite one-form basis pairs gives a raw rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of the finite Dirac operator remain profile data. The selected representation also derives the one-loop coefficient vector (41/10,-19/6,-7), and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains 1.046656046. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.",
+      "abstract": "We analyze the relation between Modal Triplet Theory (MTT) and noncommutative geometry (NCG). A coherent fixed-point projector does not by itself derive a spectral triple, the Standard Model finite algebra, a Wick rotation, or the spectral action. We prove the precise compression theorem that is available when a projector reduces an already specified real even spectral triple. We then record the stronger finite results now available in the selected MTT branch. The family factor is separated from the rank-one, rank-two, and rank-three gauge carrier; an explicit three-family chiral representation and the faithful group (SU(3) x SU(2) x U(1)Y)/Z6 are obtained; and the finite real-even triple is completed at profile tier by an additional neutral complex summand. Enlarging the 676 ordered one-form generators by their imaginary multiples before Hermitian completion gives a real rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of the finite Dirac operator remain profile data. The selected representation also derives the one-loop coefficient vector (41/10,-19/6,-7), and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains 1.046656046. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.",
       "authors": [
         "Peter Nero"
       ],
       "canonical_markdown": "paper.md",
       "canonical_tex": "main.tex",
-      "current_version": "v6",
-      "date": "July 2026, Version 6",
+      "current_version": "v7",
+      "date": "December 2026, Version 7",
       "latest_zenodo_release": {
         "concept_doi": "10.5281/zenodo.17162075",
         "created": "2026-07-31T08:47:34.690861+00:00",
@@ -6536,10 +6536,10 @@
         "updated": "2026-07-31T08:47:35.028502+00:00",
         "version": "v6"
       },
-      "main_tex_sha256": "0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387",
+      "main_tex_sha256": "aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a",
       "paper_id": "from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3",
-      "paper_md_sha256": "a5c78c54893326e26c9f1c19192c19d10d9210382094f10b6685fadd20eea623",
-      "release_state": "zenodo_released",
+      "paper_md_sha256": "44255b85032bcea83ab79eb8835c5033fce3b23e65d25e201c8ab91eabc20407",
+      "release_state": "current_revised_tex",
       "result_refs": [
         "finite_inner_fluctuation",
         "native_gauge_group",
@@ -6549,17 +6549,18 @@
         "typed_family_representation"
       ],
       "revision": {
-        "revision_evidence_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/NCG_V4_REVISION_AUDIT.md",
-        "revision_evidence_sha256": "cb4e02320b5caf3816240ed7f04d20559e4d5257d5704c4006cf9fd3b4a5f7f6",
+        "previous_revision_evidence_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/NCG_V4_REVISION_AUDIT.md",
+        "revision_evidence_path": "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/REVISION_AUDIT.md",
+        "revision_evidence_sha256": "38adf1f9d4c901dc91ee923972db1f291c8b81bf743c746c6b446dd16f0848a3",
         "selected_revision": true,
         "superseded_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/Modal_Triplet_Theory__From_MTT_to_Noncommutative_Geometry_v3"
       },
       "source_provenance": {
         "legacy_source_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/Modal_Triplet_Theory__From_MTT_to_Noncommutative_Geometry_v4"
       },
-      "source_tree_sha256": "1b8a37954a4ae0e2267647e44621406a5548b6d289161f38e2f51923f79f2ec8",
+      "source_tree_sha256": "8570390addc7d9c822e0218e7b0cbd765418add61d42d89de1c50aa8378f1bec",
       "title": "From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier",
-      "version_relation": "matches_latest_release",
+      "version_relation": "current_source_newer_than_release",
       "zenodo_releases": [
         {
           "concept_doi": "10.5281/zenodo.17162075",
@@ -13106,8 +13107,8 @@
       ],
       "canonical_markdown": "paper.md",
       "canonical_tex": "main.tex",
-      "current_version": "v8",
-      "date": "September 2026, Version 8",
+      "current_version": "v9",
+      "date": "December 2026, Version 9",
       "latest_zenodo_release": {
         "concept_doi": "10.5281/zenodo.19534665",
         "created": "2026-07-29T08:52:17.612304+00:00",
@@ -13133,9 +13134,9 @@
         "updated": "2026-07-29T08:52:17.861295+00:00",
         "version": "v7"
       },
-      "main_tex_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "paper_id": "the-proto-spinor-conditional-spinorial-closure-and-the-973217d8",
-      "paper_md_sha256": "0418e69113bf16cb8d4a070fa6d6164bde6f2b3f3a4e3373b85b9bd299166268",
+      "paper_md_sha256": "cf4636674c173cb16debdf4217f7cf676039d27deaf563a1d59c139a59b07647",
       "release_state": "current_revised_tex",
       "result_refs": [
         "protospinor_simulation_kernel",
@@ -13175,14 +13176,14 @@
       "revision": {
         "previous_revision_evidence_path": "10 ProtoSpinor/revised_tex_vnext/PROTO_SPINOR_V6_SHARED_LINE_REVISION_AUDIT.md",
         "revision_evidence_path": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/REVISION_AUDIT.md",
-        "revision_evidence_sha256": "c423bc34dc8355b8f164d55a3ca17f8c3132595d85c5cb611558a945bb6e4692",
+        "revision_evidence_sha256": "bda8df920fd4995332bfe9ee599884a64b0a17fbceb5657518b628c6db8e6c37",
         "selected_revision": true,
         "superseded_source_path": "10 ProtoSpinor/_work/The_Proto_Spinor__Triadic_Closure_from_Pointwise_Internal_Embedding_v4"
       },
       "source_provenance": {
         "legacy_source_path": "10 ProtoSpinor/revised_tex_vnext/The_Proto_Spinor__Conditional_Spinorial_Closure_and_q79_Interface_v6"
       },
-      "source_tree_sha256": "017b1aad88f645256c66f381346bf7353639b5e05cc60439bf624eaefab8391c",
+      "source_tree_sha256": "c6595cce2e23b088cf247bf9fb07e676ab5ac069dfaca1eb447895fdf1c79593",
       "title": "The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface",
       "version_relation": "current_source_newer_than_release",
       "zenodo_releases": [
@@ -13374,8 +13375,8 @@
       ],
       "canonical_markdown": "paper.md",
       "canonical_tex": "main.tex",
-      "current_version": "v2",
-      "date": "July 2026, Version 2",
+      "current_version": "v3",
+      "date": "December 2026, Version 3",
       "latest_zenodo_release": {
         "concept_doi": "10.5281/zenodo.18261749",
         "created": "2026-07-31T09:41:33.827309+00:00",
@@ -13401,10 +13402,10 @@
         "updated": "2026-07-31T09:41:34.112398+00:00",
         "version": "v2"
       },
-      "main_tex_sha256": "55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287",
+      "main_tex_sha256": "a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981",
       "paper_id": "the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987",
-      "paper_md_sha256": "639e52259d6c8d533c367563a8e262042858e6054c3ab118946f8aacac3a27ce",
-      "release_state": "zenodo_released",
+      "paper_md_sha256": "5af431d54734c8abba2b88fb49b64cb5deace02ce2cefb5feafbdb180979ce39",
+      "release_state": "current_revised_tex",
       "result_refs": [
         "finite_inner_fluctuation",
         "native_gauge_group",
@@ -13415,16 +13416,16 @@
       ],
       "revision": {
         "revision_evidence_path": "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/REVISION_AUDIT.md",
-        "revision_evidence_sha256": "63cc43824547c30cd1be423399dbabad6f1a0f751c29de10de86cfe7fc6ca29e",
+        "revision_evidence_sha256": "93db7d1238a1529c962b91ab81718ec92e3a0a5ff0c921b86f35fae60ac1b1e1",
         "selected_revision": true,
         "superseded_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/The_Spectral_Action_as_a_Shadow_of_Coherent_Fixed_Point_Geometry"
       },
       "source_provenance": {
         "legacy_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/The_Spectral_Action_as_a_Shadow_of_Coherent_Fixed_Point_Geometry"
       },
-      "source_tree_sha256": "b2f2bce1876736985f58f1a6cb3f8e933be0f4a730a8869c65d27b9d538af5a7",
+      "source_tree_sha256": "51c78633c251954e9651513dea71002f86b6c73b47c2cae35e92849d74580a69",
       "title": "The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry A source contract between Modal Triplet Theory and almost-commutative geometry",
-      "version_relation": "matches_latest_release",
+      "version_relation": "current_source_newer_than_release",
       "zenodo_releases": [
         {
           "concept_doi": "10.5281/zenodo.18261749",

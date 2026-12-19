@@ -648,7 +648,7 @@
         "They add no further physical parameter"
       ],
       "assessment": "The new analytic-family subsection imports the canonical source-to-Dirac/Hessian/Riesz/Kato/determinant construction with its common-domain and regular spectral-window hypotheses. Finite noninjectivity explains why the 27 and 96 matrices do not select the smooth lift. Hidden-HYM existence, all profile values and embedded-equivalence results are retained; full-domain chiral measure, crossing/sector gluing and uniform continuum control remain separate.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "q79_family_source_cutset": "503dff7603b0167e696c7ac01725978791280492d3d04ade685d9668532ce71e"
       },
@@ -656,7 +656,8 @@
         "R.QFT.PHYSICAL_FAMILY_DEPENDENCY": [
           "q79_family_source_cutset"
         ]
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "FLUXTHETA-CONSUMER-20260912-001",
@@ -2130,11 +2131,12 @@
         "sec:consumer-geometry"
       ],
       "assessment": "QM is the canonical owner. Explains finite matrix bundle presentation versus infinite base modes; connection correction Gamma, transported metric/domains/windows and curved naturality; CLN is not global q79 topology and a flag is not an inserted parallel physical HYM subbundle. No continuum source is selected.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_cech_projector_compiler": "9943a7c611fa859b998fafced8aa2b9c489038fc8295aa13f686e2c082409af7",
         "q79_projective_hym_naturality": "adf45796350129aec27462c52d14409211310826741f774792e81b7098015899"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-CONSUMER-the-proto-spinor-conditional-spinorial-closure-and-the-973217d8-strain-20260912",
@@ -2159,11 +2161,12 @@
         "sec:consumer-strain"
       ],
       "assessment": "QM owns the linear root-space exclusion and nonlinear spectral-strain/shorted-Hessian replacement. The later support-stratified source is explicitly used: full generic quotient is seven-dimensional, six coordinates forget triangle phase, zero-edge normal cost is degree one, and a rank-six/local C4 contract forces regularity. Reduced covariance invertibility, actual endpoint/Green/physical symmetry lift and action scale remain required. TT observation is projected before shorting.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_spectral_strain_hessian": "fff5af44b5ccebe95f5045d95218a98a55fd5610b9142d8e4da8d6f1a6912d23",
         "q79_support_stratified_strain": "839119f6b4d68894a16fdc1752beee6fec4c60e49606ef6f6231319e2c2c5ea8"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-CONSUMER-closure-strain-geometry-local-normal-forms-and-conditio-b62ade60-geometry-20260912",

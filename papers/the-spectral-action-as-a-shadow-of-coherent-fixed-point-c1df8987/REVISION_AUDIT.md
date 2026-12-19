@@ -1,3 +1,15 @@
+# Spectral action v3 revision audit
+
+## 19 December 2026
+
+This working edition supersedes v2 in the manuscript repository. Published records are unchanged.
+
+A finite projection need not minimize the scalar action. The projection and variation paragraph compares two metrics and computes the three independent radial equations. The A49 moments are rounded profile inputs. Their unequal ratios exclude unrestricted stationarity at the nonzero aligned minimum in this test only.
+
+Evidence reviewed in the [joint revision record](../../editorial-reviews/2026-12-19/SUMMARY.md) includes q79-a51-origin-2026-12-19/README.md §§3–4 and the profile trace inputs identified there.
+
+The finite test does not determine a physical kinetic metric or establish a consistent truncation. The earlier audits below describe their respective editions.
+
 # Spectral Action Paper v2 Release Audit
 
 ## Selected revision

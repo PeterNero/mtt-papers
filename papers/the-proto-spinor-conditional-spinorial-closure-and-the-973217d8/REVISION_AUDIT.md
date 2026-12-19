@@ -1,3 +1,15 @@
+# Proto-spinor v9 revision audit
+
+## 19 December 2026
+
+This working edition supersedes v8 in the manuscript repository. Published records are unchanged.
+
+The trace data alone do not specify the orientation of the shift. Section 10.2 gives the inverse-shift response in the Fourier frame. The fixed center and the Dirac kernel are distinct. The moving-profile example derives the speed difference of −62/75 in a specified gradient model.
+
+Evidence reviewed in the [joint revision record](../../editorial-reviews/2026-12-19/SUMMARY.md) includes full-q79-downstairs-verification-2026-12-18/RESPONSE.md, q79-step-descent-2026-12-19/README.md and lean-proofs/experiments/MatchedDescent.lean.
+
+Profile motion requires a choice of state, metric and evolution parameter. The earlier audits below describe their respective editions.
+
 # Proto-Spinor v7 Release Audit
 
 

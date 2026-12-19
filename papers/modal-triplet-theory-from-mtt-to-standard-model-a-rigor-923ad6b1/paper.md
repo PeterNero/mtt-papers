@@ -1,13 +1,13 @@
 ---
 abstract: |
-  This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit–Weyl carrier, the faithful gauge action $`(\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_6`$, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside its rank-twelve raw scalar fluctuation space. At the profile tier, an explicit $`96\times96`$ finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified.
+  This paper audits the strongest currently reproducible connection between Modal Triplet Theory (MTT) and the Standard Model (SM). The result is substantial but tiered. At the exact finite-structure tier, released calculations provide a 27-dimensional qutrit–Weyl carrier, the faithful gauge action $`(\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_6`$, a three-family chiral representation with all local and global gauge anomalies cancelled, a completed finite real-even geometry, and a rank-four one-Higgs projection inside the enlarged rank-twelve scalar space. At the profile tier, an explicit $`96\times96`$ finite Dirac operator contains the accepted charged and neutral Yukawa matrices; CKM, Higgs, threshold, and precision packets have executable provenance and pass their declared audits. At the embedded-equivalence tier, the selected branch reproduces the same renormalized SM action, parameter point, scheme, and perturbative observable functor, with twelve of twelve declared obligations verified.
 
   This is not a zero-parameter derivation of the measured SM. The adopted closure standard allows one shared electroweak primitive and measured renormalized profile coordinates downstream. In particular, the finite carrier and gauge representation do not by themselves select Yukawa singular values, mixing matrices, absolute neutrino data, the strong-CP mechanism, or a unique observed branch. We state the exact reconstruction theorem, prove a family-intertwiner nonselection result, explain the distinct roles of the $`27\times27`$ and $`96\times96`$ matrices, give a parameter and provenance ledger, and isolate the remaining source theorems needed for strict no-knob Standard-Model closure. Later same-source imports reduce the effective non-neutrino profile to thirteen coordinates, excluding QCD theta, and the minimal neutral extension to nineteen. These counts include empirical inputs and are not prospectively validated parameter predictions. Conditional neutral-holonomy, branch-measure and axion-quality results specify more precisely which selections are still required.
 author:
 - Peter Nero
-current_version: v5
-date: September 2026, Version 5
-generated_from_main_tex_sha256: 4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af
+current_version: v6
+date: December 2026, Version 6
+generated_from_main_tex_sha256: 9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a
 paper_id: modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1
 release_state: current_revised_tex
 released_version: v3
@@ -18,6 +18,23 @@ zenodo_doi: 10.5281/zenodo.21720135
 zenodo_record_id: 21720135
 zenodo_url: "https://zenodo.org/records/21720135"
 ---
+
+# Version 6 Revision Note
+
+Supersedes.
+Version 5 of this paper.
+
+Reason.
+The one-doublet count left the role of preparation unclear.
+
+Resolution.
+State the enlarged span convention and test alignment along a common complex rescaling.
+
+Retained result.
+The selected sector carries one complex weak doublet.
+
+Remaining boundary.
+A single aligned reading does not specify a vacuum or a closed evolution.
 
 # Version 5 Revision Note
 
@@ -285,11 +302,11 @@ on $`(Q,u^c,d^c,L,e^c,N^c)`$. The cubic anomaly vanishes on the same line; an in
 The complete one-form calculation executes all $`26^2=676`$ real-algebra basis pairs in
 ``` math
 \begin{equation}
-\Omega^1_{D_F}(\mathcal{A}_F')=\operatorname{span}\{\rho(a)[D_F,\rho(b)]\},
+\Omega^1_{D_F}(\mathcal{A}_F')=\operatorname{span}_{\mathbb C}\{\rho(a)[D_F,\rho(b)]\},
 \qquad A_{\mathrm{real}}=A+J_FAJ_F^{-1}.
 \end{equation}
 ```
-The unrestricted real fluctuation space has rank twelve. It is therefore a three-doublet scalar space, not automatically the one-Higgs SM. The selected q79/proto-spinor alignment rule is
+Here $`A`$ is Hermitian. The complex span admits both $`F+F^*`$ and $`i(F-F^*)`$ for $`F=\rho(a)[D_F,\rho(b)]`$. The companion paper on noncommutative geometry derives the two counts in its section on finite one-forms. The real generators alone give eight real scalar directions. The enlarged calculation gives twelve, arranged in three doublets. The selected q79/proto-spinor alignment rule is
 ``` math
 \begin{equation}
 H_{\mathrm{up}}=H_{\nu}=H,\qquad
@@ -297,6 +314,15 @@ H_{\mathrm{down}}=H_e=-\varepsilon\overline H.
 \end{equation}
 ```
 When executed on the actual one-form space, its image has real rank four and removes eight real scalar directions. The stored inclusion residual is $`6.15\times10^{-15}`$. The survivor is one complex weak doublet of hypercharge $`1/2`$.
+
+To see which preparations this rule admits, write the three total link columns as $`(U,D,N)`$, with $`D`$ shared by down quarks and charged leptons, and set $`Th=-\varepsilon\bar h`$. The common weak rotations of the seed $`(e_1,e_2,e_1)`$ span the aligned space $`(h,Th,h)`$ over the reals. Now multiply all three columns by the same complex number $`z`$. For $`h\ne0`$ the rescaled triple is aligned precisely when
+``` math
+zTh=T(zh)=\bar zTh,\qquad\text{equivalently}\qquad
+ \operatorname{Im} z=0 .
+```
+A common complex rescaling of the columns differs from hypercharge, which acts with the conjugate phase on the middle column. At a real crossing with $`\operatorname{Im}\dot z\ne0`$ the derivative of $`D-TU`$ is $`2i\,\operatorname{Im}(\dot z)Th`$. Such a path leaves even the real eight-dimensional space. This is a test of possible link motion, without assuming that the physical action generates the path.
+
+An invariant preparation also has a limited implication. In the moving-profile example of the companion proto-spinor paper (the subsection on the common space of dimension 864), zero angle stays at zero. Allowing other angles gives different initial speeds at the same aligned reading. A closed evolution on projected fields would require every preparation of a given field to give the same projected velocity. The rank count alone supplies neither that property nor a choice of vacuum or mass scale.
 
 The finite gauge traces are
 ``` math

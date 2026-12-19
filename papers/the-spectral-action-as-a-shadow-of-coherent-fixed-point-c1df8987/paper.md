@@ -3,11 +3,11 @@ abstract: |
   This paper asks when the Connes–Chamseddine spectral action may be interpreted as a lower-dimensional encoding of Modal Triplet Theory (MTT). The answer is conditional and can be stated precisely. Given a real even finite spectral triple, a compact four-dimensional Euclidean spin triple, cutoff data, and an intertwining source map from a selected MTT upper complex, the almost-commutative product and its spectral action follow by standard noncommutative geometry. Current MTT calculations supply substantial finite data: a three-family chiral representation with exact anomaly cancellation, the faithful Standard Model gauge group, a necessary neutral algebra summand, an explicit finite Dirac operator at profile tier, and a selected rank-four one-form sector representing one complex Higgs doublet. They do not yet derive the physical entries of the finite Dirac operator, the continuum Euclidean triple, the cutoff function and scale, absolute field normalization, or the renormalization-group transport from one selected upper action. In particular, a spectral gap alone does not determine a cutoff function, and the Standard Model couplings are not presently fixed by one bottleneck vector. The result is therefore a rigorous spectral-action encoding theorem and an explicit source-obligation theorem, not a derivation of the full Standard Model action.
 author:
 - Peter Nero
-current_version: v2
-date: July 2026, Version 2
-generated_from_main_tex_sha256: 55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287
+current_version: v3
+date: December 2026, Version 3
+generated_from_main_tex_sha256: a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981
 paper_id: the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987
-release_state: zenodo_released
+release_state: current_revised_tex
 released_version: v2
 title: |
   **The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry**
@@ -16,6 +16,22 @@ zenodo_doi: 10.5281/zenodo.21718806
 zenodo_record_id: 21718806
 zenodo_url: "https://zenodo.org/records/21718806"
 ---
+
+# Version 3 Revision Note
+
+<div class="description">
+
+Version 2 of this paper.
+
+A finite projection need not minimize the scalar action.
+
+Compare projection in two metrics and derive a stationarity test on the three scalar lengths before projection.
+
+The selected spectral action still uses the supplied finite profile.
+
+The finite test does not determine a physical kinetic metric or establish a consistent truncation.
+
+</div>
 
 # Version 2 Revision Note
 
@@ -248,7 +264,40 @@ This is an important correction to the idea that “coherent overlap” alone ca
 
 On the completed finite Hilbert space, the current execution constructs an explicit $`96\times96`$ finite Dirac operator. Self-adjointness, oddness, KO-dimension-six reality, and the order-zero and order-one conditions are checked on the accepted profile. The word *profile* matters: the charged, neutral, and Majorana entries are accepted physical coordinates, not yet values emitted by an MTT source theorem.
 
-The one-form calculation evaluates all $`26\times26=676`$ real-algebra basis pairs. The unrestricted real fluctuation space has rank $`12`$, consisting of three rank-four scalar-doublet modules. It therefore does not automatically give the one-Higgs Standard Model. A selected q79/proto-spinor alignment projector has rank $`4`$ and removes eight unwanted real scalar directions, leaving one complex Higgs doublet.
+The one-form calculation evaluates all $`26\times26=676`$ real-algebra basis pairs. As in the finite one-form section of the companion paper on noncommutative geometry, we include their imaginary multiples before Hermitian completion. This enlarged space has real rank $`12`$, consisting of three rank-four scalar-doublet modules. It therefore does not automatically give the one-Higgs Standard Model. A selected q79/proto-spinor alignment projector has rank $`4`$ and removes eight real scalar directions, leaving one complex Higgs doublet.
+
+#### Projection and variation.
+
+In total link coordinates $`(U,D,N)`$ write $`Th=(-\bar h_2,\bar h_1)^t`$. For positive weights $`w_i`$ the closest aligned triple $`(h,Th,h)`$ minimizes
+``` math
+w_U\|U-h\|^2+w_D\|D-Th\|^2+w_N\|N-h\|^2.
+```
+Since $`T`$ is a real isometry, completing the square gives
+``` math
+h_*=\frac{w_U U+w_D T^{-1}D+w_N N}{w_U+w_D+w_N}.
+```
+The input $`(U,0,0)`$ gives $`U/3`$ with equal weights and $`U/2`$ with weights $`(2,1,1)`$. Both projections fix every aligned triple. Thus the image alone cannot select a kinetic metric.
+
+A second question is whether variation of the unrestricted potential preserves the selected fields. Consider the constant-field test $`V=-m^2 T_2+\lambda T_4`$ with $`m^2,\lambda>0`$, using the second and fourth traces of the unprojected chiral links. Write $`(Z_U,Z_D,Z_N)=(U,D,N)`$ and $`x_i=\|Z_i\|^2`$. For each species $`s`$ put $`G_s=Y_sY_s^*`$ with the fixed family matrix $`Y_s`$ and color multiplicity $`n_s`$. Group $`u`$ in $`U`$, $`d,e`$ in $`D`$, and $`\nu`$ in $`N`$. Put $`a_i=\sum_{s\in i} n_s\operatorname{Tr}G_s`$ and $`b_i=\sum_{s\in i} n_s\operatorname{Tr}(G_s^2)`$. Multiplying the block $`[U\otimes Y_u,D\otimes Y_d]`$ by its adjoint and doing the same for leptons gives, up to a common multiplicity,
+``` math
+\begin{align*}
+ T_2&=\sum_i a_i x_i,\\
+ T_4&=\sum_i b_i x_i^2+6\operatorname{Tr}(G_uG_d)|U^*D|^2
+       +2\operatorname{Tr}(G_\nu G_e)|N^*D|^2 .
+\end{align*}
+```
+Both mixed terms and their first derivatives vanish at alignment. For nonzero links, independent radial variations then require $`x_i=m^2a_i/(2\lambda b_i)`$. Varying only the aligned field gives one common value $`m^2\sum_i a_i/(2\lambda\sum_i b_i)`$. These agree exactly when all three ratios $`b_i/a_i`$ coincide.
+
+For reproducibility, the dimensionless moments of the supplied finite Dirac profile (A49) are shown rounded below. The quark multiplicity is three and the lepton multiplicity is one.
+``` math
+\begin{array}{c|rrr}
+ i & a_i & b_i & b_i/a_i\\ \hline
+ U &3.154677 &3.316963 &1.05144\\
+ D &2.002034\times10^{-3} &1.211268\times10^{-6} &6.05019\times10^{-4}\\
+ N &8.537527\times10^{-26} &6.879230\times10^{-51} &8.05764\times10^{-26}
+\end{array}
+```
+Thus the nonzero aligned minimum of this restricted test fails the unrestricted stationarity test. This calculation concerns a quadratic and quartic truncation with the stated ordering of operations. It neither fixes the full cutoff potential nor establishes which complementary fields propagate.
 
 The finite gauge traces are $`10:6:6`$ before the conventional $`5/3`$ hypercharge normalization and $`6:6:6`$ afterward. The profile finite Dirac operator also emits finite Yukawa invariants. These are exact calculations *of the selected/profile packet*; they are not yet high-scale physical predictions or an absolute normalization theorem.
 
@@ -341,7 +390,7 @@ The cosmological and gravitational coefficients in the heat-kernel expansion dep
 
 # A concrete reading of the shadow proposal
 
-It is useful to see what the current result does accomplish. Begin with the selected finite family and gauge representation. Complete its algebra only after the neutral-sector no-go forces a distinct central sheet. Insert the accepted finite Dirac profile and verify the finite axioms. Enumerate the finite one-forms, observe that the raw scalar space is too large, and apply the selected rank-four alignment projector. The result is a typed finite noncommutative geometry with the Standard Model gauge representation and one complex Higgs doublet.
+It is useful to see what the current result does accomplish. Begin with the selected finite family and gauge representation. Complete its algebra only after the neutral-sector no-go forces a distinct central sheet. Insert the accepted finite Dirac profile and verify the finite axioms. Enumerate the finite one-forms, identify the enlarged scalar space, and apply the selected rank-four alignment projector. The result is a typed finite noncommutative geometry with the Standard Model gauge representation and one complex Higgs doublet.
 
 At this stage the word “shadow” has an operational but limited meaning: the finite MTT packet can be represented by the lower noncommutative data, and the spectral action is the standard action language for that data after the continuum and cutoff inputs are appended. What is not yet known is whether the same selected upper geometry generates every appended datum.
 
@@ -395,7 +444,6 @@ The finite calculations used by this paper are archived in the [curated MTT resu
 - `A62/su3_finite_gauge_spectrum`.
 
 Their manifests distinguish exact finite derivations from profile replay. Repository linkage does not promote profile values to source-derived predictions.
-<!-- END MTT MANAGED COMPUTATIONAL EVIDENCE -->
 
 <div class="thebibliography">
 
@@ -416,3 +464,4 @@ P. Nero, *The Modal Triplet Theory Program C: A Typed Dictionary for Geometric,
 P. Nero, *MTT Curated Results and Reproducibility Repository*, commit `31247ebb5c22f3fbb5443024365433c6ee0bff4a`, 2026. <https://github.com/PeterNero/mtt-results-repro/tree/31247ebb5c22f3fbb5443024365433c6ee0bff4a>
 
 </div>
+<!-- END MTT MANAGED COMPUTATIONAL EVIDENCE -->

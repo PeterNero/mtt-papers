@@ -29,11 +29,11 @@
     },
     "modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1": {
       "status": "reviewed",
-      "reviewed_on": "2026-09-13",
-      "note": "Current v5 received the completed September contextual result and consumer review, explanatory integration, bounded checks, and final PDF visual review recorded in editorial-reviews/2026-09-12. The approved artifacts are bound below; source theorem ownership and scientific nonpromotion boundaries are retained. No Zenodo release is authorized by this review.",
-      "reviewed_main_tex_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
-      "reviewed_pdf_sha256": "efe6b2fb8c36630d1d41367d286700a8fee2591d0ae8cd4b603d01f0525bdac0",
-      "reviewed_source_tree_sha256": "46257232adcdd4c27d37730d380e88272227eab865c1589d7f6c39e8ebd6ea29",
+      "reviewed_on": "2026-12-19",
+      "note": "Codex technical and visual review of v6. The one-Higgs subsection uses the companion span computation. It gives the real-scaling criterion, the derivative transverse to alignment and the limitation of the prepared sector. All supplied mass profiles and analytic-family hypotheses are retained. See editorial-reviews/2026-12-19/SUMMARY.md. Previous decisions remain in the baseline commit.",
+      "reviewed_main_tex_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
+      "reviewed_pdf_sha256": "6f554e988644782b27ffac2b87eb342348ced689652562f0f222d82ade068911",
+      "reviewed_source_tree_sha256": "bf620e4d0e14545442dad7a64fd0432702d6d57de080a222ed75ffd2f49320a2",
       "release_authorized": false,
       "prior_review_note": "Version 4 retains the reconstruction and family-intertwiner theorems and contextually integrates all fourteen queued SM results. It explains gauge spectra and density, common normalization with one anchor, the effective 13/19-coordinate profile ledger, neutral holonomy and conditional branch measure, axion quality and multi-axion rank tests, and the limited Cech/rank-two HYM support witnesses. Profile compatibility is not independent prediction. All sixteen PDF pages were rendered and visually inspected; compilation has no warnings. The metadata abstract is plain text. This authoring revision is not a Zenodo release.",
       "reviewed_artifact_version": "v5",
@@ -531,11 +531,11 @@
     },
     "the-proto-spinor-conditional-spinorial-closure-and-the-973217d8": {
       "status": "reviewed",
-      "reviewed_on": "2026-09-13",
-      "note": "Current v8 received the completed September contextual result and consumer review, explanatory integration, bounded checks, and final PDF visual review recorded in editorial-reviews/2026-09-12. The approved artifacts are bound below; source theorem ownership and scientific nonpromotion boundaries are retained. No Zenodo release is authorized by this review.",
-      "reviewed_main_tex_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
-      "reviewed_pdf_sha256": "e1fdbb97b737a035b332edef7fd61e064ada7bc3e019333f14baefcf1a84e979",
-      "reviewed_source_tree_sha256": "017b1aad88f645256c66f381346bf7353639b5e05cc60439bf624eaefab8391c",
+      "reviewed_on": "2026-12-19",
+      "note": "Codex technical and visual review of v9. Section 10.2 gives the inverse-shift response in the Fourier frame. The fixed center and the Dirac kernel are distinct. The moving-profile example derives the speed difference of −62/75 in a specified gradient model. See editorial-reviews/2026-12-19/SUMMARY.md. Previous decisions remain in the baseline commit.",
+      "reviewed_main_tex_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
+      "reviewed_pdf_sha256": "e7521d6d625f4103f4cd5b95753e9975c18a39a5e786a0a2e99e26ceb3fe384b",
+      "reviewed_source_tree_sha256": "c6595cce2e23b088cf247bf9fb07e676ab5ac069dfaca1eb447895fdf1c79593",
       "prior_review_note": "Local comparison, spin lift, q79 finite return, and physical fermion layers separated with 2pi/4pi intuition; 10-page PDF visually inspected.",
       "reviewed_artifact_version": "v8",
       "editorial_batch_ref": "editorial-reviews/2026-09-12/SUMMARY.md"
@@ -807,11 +807,11 @@
     },
     "from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3": {
       "status": "reviewed",
-      "reviewed_on": "2026-07-29",
-      "note": "Corrected fifth edition checked against A44-A62: the typed finite profile triple, neutral completion and one-Higgs projector are retained; the exact one-loop coefficient vector and all ten zero-parameter finite spectrum rows are added; their universal normalized shape is correctly recorded as a no-go for nonuniversal thresholds; a concrete 96-state explanation and all continuum, Wick, value-source and QFT boundaries are included; 12-page PDF visually inspected.",
-      "reviewed_main_tex_sha256": "0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387",
-      "reviewed_pdf_sha256": "98d169385614c7ebab71139ba6367a1965fe2a413467689515fed10eefd00913",
-      "reviewed_source_tree_sha256": "1b8a37954a4ae0e2267647e44621406a5548b6d289161f38e2f51923f79f2ec8"
+      "reviewed_on": "2026-12-19",
+      "note": "Codex technical and visual review of v7. Section 5 proves the real span, its enlargement and the common weak seed orbit in link coordinates. The Standard Model paper remains the owner of the finite inner-fluctuation application. No physical elimination is inferred from orthogonality. See editorial-reviews/2026-12-19/SUMMARY.md. Previous decisions remain in the baseline commit.",
+      "reviewed_main_tex_sha256": "aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a",
+      "reviewed_pdf_sha256": "a12da0041bafef7eafd8fb147a8cb776de1d8b67e0e1adce7d6611ee578fc75f",
+      "reviewed_source_tree_sha256": "8570390addc7d9c822e0218e7b0cbd765418add61d42d89de1c50aa8378f1bec"
     },
     "entanglement-locality-and-measurement-from-coherent-sec-110e8cbe": {
       "status": "reviewed",
@@ -1200,11 +1200,11 @@
     },
     "the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987": {
       "status": "reviewed",
-      "reviewed_on": "2026-07-31",
-      "note": "Version 2 rebuilds the spectral-action claim as a conditional same-source descent theorem. It separates standard almost-commutative spectral-action mathematics from the executed finite MTT packets and the open upper-action theorem; reports the exact representation, gauge-group, algebra-completion, and selected one-Higgs results at their actual tiers; keeps the finite Dirac entries and traces at profile tier; proves a proper-time representation and an explicit counterexample showing that a spectral gap or lower support bound cannot select the cutoff function; withdraws the one-bottleneck-vector coupling and cross-sector closure claims; defines the complete upper action, intertwiner, cutoff, Wick, and RG source contract; and the complete 11-page PDF was visually inspected.",
-      "reviewed_main_tex_sha256": "55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287",
-      "reviewed_pdf_sha256": "e10c8d9c2a6c195aed1bac7684bc9aa3bad0fd668f071b452d769a7457377294",
-      "reviewed_source_tree_sha256": "b2f2bce1876736985f58f1a6cb3f8e933be0f4a730a8869c65d27b9d538af5a7"
+      "reviewed_on": "2026-12-19",
+      "note": "Codex technical and visual review of v3. The projection and variation paragraph compares two metrics and computes the three independent radial equations. The A49 moments are rounded profile inputs. Their unequal ratios exclude unrestricted stationarity at the nonzero aligned minimum in this test only. See editorial-reviews/2026-12-19/SUMMARY.md. Previous decisions remain in the baseline commit.",
+      "reviewed_main_tex_sha256": "a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981",
+      "reviewed_pdf_sha256": "8c862ecdee3a5150903ecc16c1dbe03faeea75139fe10f83eb454c0d294fdd39",
+      "reviewed_source_tree_sha256": "51c78633c251954e9651513dea71002f86b6c73b47c2cae35e92849d74580a69"
     },
     "particles-and-forces-as-coherence-basins-and-capacity-gradients": {
       "status": "reviewed",

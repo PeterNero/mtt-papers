@@ -1,3 +1,15 @@
+# Standard Model sector v6 revision audit
+
+## 19 December 2026
+
+This working edition supersedes v5 in the manuscript repository. Published records are unchanged.
+
+The one-doublet count left the role of preparation unclear. The one-Higgs subsection uses the companion span computation. It gives the real-scaling criterion, the derivative transverse to alignment and the limitation of the prepared sector. All supplied mass profiles and analytic-family hypotheses are retained.
+
+Evidence reviewed in the [joint revision record](../../editorial-reviews/2026-12-19/SUMMARY.md) includes q79-alignment-return-2026-12-19/README.md and AlignmentReturn.lean, together with the revised NCG and Proto-Spinor sections.
+
+A single aligned reading does not specify a vacuum or a closed evolution. The earlier audits below describe their respective editions.
+
 # From MTT to a Standard-Model Sector Revision Audit
 
 ## Version 5 Analytic-Family Import Delta

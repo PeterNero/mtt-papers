@@ -15,7 +15,7 @@
     },
     "reference_scan": {
       "tex_hits": 74,
-      "metadata_hits": 262
+      "metadata_hits": 291
     }
   },
   "results": [
@@ -43,17 +43,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 794,
+            "line_start": 832,
             "anchor": "an old file containing"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 520,
+            "line_start": 558,
             "anchor": "Current released reconstruction"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "f1a4c656fed97eb9d185c30a852404b3e0e029952c142dc7db6d72b85cdd4883",
         "stale_reasons": []
       }
@@ -82,17 +82,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 520,
+            "line_start": 558,
             "anchor": "Current released reconstruction"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 819,
+            "line_start": 857,
             "anchor": "Remaining Theorems and Falsifiers"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "d783988a4d10f10abfa4f5fa2769219cbea3fae238e3894d405c404fc3f546e9",
         "stale_reasons": []
       }
@@ -189,27 +189,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "af5bff7f860e7a65bae49d0e8ed2fbaddb5a7ae2e9f41fd972537022eb06f7f1",
         "stale_reasons": []
       }
@@ -238,27 +238,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "9648804f5b9f0867ccfa55b3b1bc9cc11332576d41e573b5900c4caafca90ad9",
         "stale_reasons": []
       }
@@ -287,27 +287,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "c5af11222a282343ab6009038a4fd61bcaec6406e88c537c8bc64ebdd9267ecf",
         "stale_reasons": []
       }
@@ -336,27 +336,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "55df4532ae2bb6dd5995ed5e7e0d16308d5e0647fbfa99bd82e767be0859da59",
         "stale_reasons": []
       }
@@ -385,27 +385,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "2de3384b83ce4cd37ac734dfc21adb2f58ff8a5e6cf187df18cbc5c701d74e39",
         "stale_reasons": []
       }
@@ -434,27 +434,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "203f294f770c724295f89307b6cebea8f813c5abd15add73d3772492ea04c787",
         "stale_reasons": []
       }
@@ -483,27 +483,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "af063d74ab102fc3c0905822bdb35ad5210c40f69d98107a8e583548e94334dd",
         "stale_reasons": []
       }
@@ -532,22 +532,22 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 283,
+            "line_start": 292,
             "anchor": "What the finite gauge spectra add"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 693,
+            "line_start": 731,
             "anchor": "What the geometric support witnesses do establish"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "a764508cb39789f6cc62af27658caf8fc93d718c3ec726846b9b7878090ac9af",
         "stale_reasons": []
       }
@@ -576,22 +576,22 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 283,
+            "line_start": 292,
             "anchor": "What the finite gauge spectra add"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 693,
+            "line_start": 731,
             "anchor": "What the geometric support witnesses do establish"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "be8fefa3239c51e6818eccc4e64fa9b0aae17b7ea60876f03a11c52ff2436ac5",
         "stale_reasons": []
       }
@@ -620,27 +620,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 420,
+            "line_start": 458,
             "anchor": "Where the Numerical Values Enter"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 486,
+            "line_start": 524,
             "anchor": "Multi-loop precision transport"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 573,
+            "line_start": 611,
             "anchor": "Parameter ledger"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "c934af81cd3b5058205199295c914601751750f4eeb9adf1d1fee76152ef1ea7",
         "stale_reasons": []
       }
@@ -669,27 +669,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "528af6955b3b7207a9db178d14d95cb4078f895f946a7d204fa680bc5754f657",
         "stale_reasons": []
       }
@@ -718,27 +718,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "eeb8c7bb501d151a53ba2df109654e34ea4735560338c86e978107c9b5678582",
         "stale_reasons": []
       }
@@ -767,27 +767,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "ad1af2f80691c2cfe2fd73ea96d1448113dd67ba9dce8fbba295c7c9e8381079",
         "stale_reasons": []
       }
@@ -816,27 +816,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "89a1bb179af408da9d1d8408a9063331d21c8e429bb7a9bb52976bbf857e172c",
         "stale_reasons": []
       }
@@ -865,27 +865,27 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 152,
+            "line_start": 161,
             "anchor": "The Two Finite Matrices Have Different Jobs"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 203,
+            "line_start": 212,
             "anchor": "Exact Gauge and Chiral Structure"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 308,
+            "line_start": 317,
             "anchor": "Finite Geometry and the Higgs Module"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 741,
+            "line_start": 779,
             "anchor": "Reproducibility and Result Ownership"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "4f2b6f68fd5b6c26fb88e9ad137165a205e39c4a4766cf5347d083e3407cc03a",
         "stale_reasons": []
       }
@@ -914,22 +914,22 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 283,
+            "line_start": 292,
             "anchor": "What the finite gauge spectra add"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 693,
+            "line_start": 731,
             "anchor": "What the geometric support witnesses do establish"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "abd813c5e6a0055e76113fbb71617cb3698e7277d9d071bcc8b5e1b195348441",
         "stale_reasons": []
       }
@@ -958,22 +958,22 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 283,
+            "line_start": 292,
             "anchor": "What the finite gauge spectra add"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 693,
+            "line_start": 731,
             "anchor": "What the geometric support witnesses do establish"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "b106f81bee0af46148a99ac55422524bcac0f1a3b2f01689bf01a0747f96f2e0",
         "stale_reasons": []
       }
@@ -1002,22 +1002,22 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 283,
+            "line_start": 292,
             "anchor": "What the finite gauge spectra add"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 693,
+            "line_start": 731,
             "anchor": "What the geometric support witnesses do establish"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "36935d55a6ab3e19d77ff6e6c4d369ecd0948613ea177a89c8b715632f592be8",
         "stale_reasons": []
       }
@@ -1080,17 +1080,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 520,
+            "line_start": 558,
             "anchor": "Current released reconstruction"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 819,
+            "line_start": 857,
             "anchor": "Remaining Theorems and Falsifiers"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "659afd20a06fcc6492cfb77688dae81d109dfd16b368d877e1ea4d92da5e97ac",
         "stale_reasons": []
       }
@@ -1234,7 +1234,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -1246,12 +1246,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1103,
+            "line_start": 1161,
             "anchor": "sec:simulation"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "90263ac518241df2fa5b127ccb25b44f3bfc74820fdb2e5daef2e937c15cd0c1",
         "stale_reasons": []
       }
@@ -5791,17 +5791,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 376,
+            "line_start": 414,
             "anchor": "Selected density, relative shape and the remaining amplitude"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 598,
+            "line_start": 636,
             "anchor": "The rows overlap and must not be arithmetically summed"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "5714fa1d7e887cc971be4f779773bd6d466d3d037405654f4031c0ad0b0e7c00",
         "stale_reasons": []
       }
@@ -5830,17 +5830,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 376,
+            "line_start": 414,
             "anchor": "Selected density, relative shape and the remaining amplitude"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 598,
+            "line_start": 636,
             "anchor": "The rows overlap and must not be arithmetically summed"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "a0614ae32571ae22d39078abed47f418a4d45fb0d03b3dce220120a76534cd79",
         "stale_reasons": []
       }
@@ -5869,17 +5869,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 376,
+            "line_start": 414,
             "anchor": "Selected density, relative shape and the remaining amplitude"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 598,
+            "line_start": 636,
             "anchor": "The rows overlap and must not be arithmetically summed"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "a24846826596d87dc67bf26f1521eaaf9df2a7c313776c24a892853f266a3d5d",
         "stale_reasons": []
       }
@@ -5908,17 +5908,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 376,
+            "line_start": 414,
             "anchor": "Selected density, relative shape and the remaining amplitude"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 598,
+            "line_start": 636,
             "anchor": "The rows overlap and must not be arithmetically summed"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "b75c2545c3472d0745519137090e47b01a0b8cca95fa24cef0bae9197be0c80f",
         "stale_reasons": []
       }
@@ -5947,17 +5947,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 452,
+            "line_start": 490,
             "anchor": "Neutral profile"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 621,
+            "line_start": 659,
             "anchor": "The conditional branch measure"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "8e9ebe682f13d8ec1bb16b728661a6cfcff9c8a6c53b11e4a727fd6b9a2d40a1",
         "stale_reasons": []
       }
@@ -5986,17 +5986,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 452,
+            "line_start": 490,
             "anchor": "Neutral profile"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 621,
+            "line_start": 659,
             "anchor": "The conditional branch measure"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "7b9a420629f047d44605d6f8e47a49602c11be91e23bb55471d15a193a4e4c4c",
         "stale_reasons": []
       }
@@ -6025,17 +6025,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 677,
+            "line_start": 715,
             "anchor": "The multi-axion import supplies a complementary route"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "f2b95c1bbbe2452cd687277de9644ee035e112d0e0ac7e5b7b49b8040466e75f",
         "stale_reasons": []
       }
@@ -6064,17 +6064,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 677,
+            "line_start": 715,
             "anchor": "The multi-axion import supplies a complementary route"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "f5ef2463010c80e53cf8b35ab9fd8aeeb5d87c5e17132a8be25c8374cc4b6719",
         "stale_reasons": []
       }
@@ -6103,17 +6103,17 @@
         "locations": [
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 637,
+            "line_start": 675,
             "anchor": "Strong CP: the current and the quality question"
           },
           {
             "source_ref": "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex",
-            "line_start": 677,
+            "line_start": 715,
             "anchor": "The multi-axion import supplies a complementary route"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+        "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
         "result_sha256": "028ead7223c7facaa7e7dd3035c31a719698c5cb095bed4c1776b281579c0e42",
         "stale_reasons": []
       }
@@ -7988,7 +7988,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8000,12 +8000,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 563,
+            "line_start": 573,
             "anchor": "sec:fsba33"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "a12d32895ab56aaa686694294780f8bbb793d7ef9482faca0a7ef543b5aae678",
         "stale_reasons": []
       }
@@ -8022,7 +8022,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8034,12 +8034,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 574,
+            "line_start": 584,
             "anchor": "sec:fsb02ab"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "af24fa273d2f1a79f395d58f3f74505bd635cc839809e1a58d77c7d8cffab868",
         "stale_reasons": []
       }
@@ -8056,7 +8056,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8068,12 +8068,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 592,
+            "line_start": 602,
             "anchor": "sec:fsb02c"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "f4a4f8e22fc1454004e5d29fffe14168caf9af952a5f1a780cf4e32af563e78e",
         "stale_reasons": []
       }
@@ -8090,7 +8090,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8102,12 +8102,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 635,
+            "line_start": 693,
             "anchor": "sec:fsb03a"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "556301462981741d0162e524046b424bcd75b67a55a5c47cd22216038a90e5ad",
         "stale_reasons": []
       }
@@ -8124,7 +8124,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8136,12 +8136,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 656,
+            "line_start": 714,
             "anchor": "sec:fsb03b"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "78f659d726208b3a470f2b76febb737c19acfbbaff5b4fd7a705eaab7a7a285f",
         "stale_reasons": []
       }
@@ -8158,7 +8158,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8170,12 +8170,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 672,
+            "line_start": 730,
             "anchor": "sec:fsb03c"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "efa2d04d7dfa7c160d44b4cb84b84ef0cc76412db325d37ed8e6b3c9f3fa53b6",
         "stale_reasons": []
       }
@@ -8192,7 +8192,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8204,12 +8204,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 688,
+            "line_start": 746,
             "anchor": "sec:fsb03d"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "a46c050e78435a1c72ebfeeb00709fcca8559dc4bbfce1a98813e6df058c9764",
         "stale_reasons": []
       }
@@ -8226,7 +8226,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8238,12 +8238,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 700,
+            "line_start": 758,
             "anchor": "sec:fsb03e"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "68d161450ad0632aed934cfe1e23a89471fe18e6042a02e999caa9d11146f146",
         "stale_reasons": []
       }
@@ -8260,7 +8260,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8272,12 +8272,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 715,
+            "line_start": 773,
             "anchor": "sec:fsb03f"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "44a3876cc85916a65b2bc0a25980f4b9e0b9f847792e73e96f5ee652d9e61e15",
         "stale_reasons": []
       }
@@ -8294,7 +8294,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8306,12 +8306,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 736,
+            "line_start": 794,
             "anchor": "sec:fsb03g"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "0fa972b02345b660567dc91dccd1c7d978ff42fcb6c6ba4d6c11bba39080f95b",
         "stale_reasons": []
       }
@@ -8328,7 +8328,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8340,12 +8340,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 751,
+            "line_start": 809,
             "anchor": "sec:fsb03h"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "359d8db59d81dfa4eb25d5d9a6914ad2aa2b08288bdb87cb01181ee9de90133c",
         "stale_reasons": []
       }
@@ -8362,7 +8362,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8374,12 +8374,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 765,
+            "line_start": 823,
             "anchor": "sec:fsb03i"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "cf1ede0a892b954589f6273dd2a0eaec2ae134efbeaf66705218def62a120739",
         "stale_reasons": []
       }
@@ -8396,7 +8396,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8408,12 +8408,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 779,
+            "line_start": 837,
             "anchor": "sec:fsb03j"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "35b91953eea02b1954bfc041600cd323aaeaf420f5b3693325f184225812f65f",
         "stale_reasons": []
       }
@@ -8430,7 +8430,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8442,12 +8442,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 788,
+            "line_start": 846,
             "anchor": "sec:fsb03k"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "bbff68ba6dbc180176cc51d75a70a86485da800010140dabaadcee5be252bcb1",
         "stale_reasons": []
       }
@@ -8464,7 +8464,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8476,12 +8476,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 809,
+            "line_start": 867,
             "anchor": "sec:fsb04a"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "808dfe793dd23179af24c0809b318568b62b134afea2a9cbe5c6013975e40f60",
         "stale_reasons": []
       }
@@ -8498,7 +8498,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8510,12 +8510,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 827,
+            "line_start": 885,
             "anchor": "sec:fsb04b"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "46983c707e00599ea413e2d6020c1bef70691f192b2d84964e9547f6302b7c1f",
         "stale_reasons": []
       }
@@ -8532,7 +8532,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8544,12 +8544,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1043,
+            "line_start": 1101,
             "anchor": "sec:fsb04c"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "697ac6558076c937c517c5a482944078c3ff49ac5dd5070a77da5505fe5a3495",
         "stale_reasons": []
       }
@@ -8566,7 +8566,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8578,12 +8578,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1057,
+            "line_start": 1115,
             "anchor": "sec:fsb04d"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "730618aa53821b23ad533c1e0754b80843ea75f2bc7dd6a08c846ce6c8748260",
         "stale_reasons": []
       }
@@ -8600,7 +8600,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8612,12 +8612,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1067,
+            "line_start": 1125,
             "anchor": "sec:fsb04e"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "a265cf03d5b9e459906bebe17c8bca80152e644765bdfc5d8cb2e77fe931a074",
         "stale_reasons": []
       }
@@ -8634,7 +8634,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8646,12 +8646,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1078,
+            "line_start": 1136,
             "anchor": "sec:fsb04f"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "9b2c3484d3b0524620bd4a52a36a8becf5c8d270f062543f9e43cd3abfe0789f",
         "stale_reasons": []
       }
@@ -8668,7 +8668,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8680,12 +8680,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 1089,
+            "line_start": 1147,
             "anchor": "sec:fsb04g"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "0c04dc7f1d216099b03930b7f98957b1e12bcc6f618c40529e64da067b453caf",
         "stale_reasons": []
       }
@@ -8702,7 +8702,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8714,12 +8714,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 840,
+            "line_start": 898,
             "anchor": "sec:fsb04h"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "4f96cf3aee6feab1c1454dfce1eb1815b6e73862f72fb37ee5c5a8c454253b69",
         "stale_reasons": []
       }
@@ -8736,7 +8736,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8748,12 +8748,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 851,
+            "line_start": 909,
             "anchor": "sec:fsb04i"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "0dda462ebf8862f46331ca5ecd97c4d13be52447bc03d4999cb67f8d5f0e238e",
         "stale_reasons": []
       }
@@ -8770,7 +8770,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8782,12 +8782,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 863,
+            "line_start": 921,
             "anchor": "sec:fsb04j"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "0ed26044b0b84bbaf5b757cdc761476af1fd50d834aaf0540cb64a28a8799aa6",
         "stale_reasons": []
       }
@@ -8804,7 +8804,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8816,12 +8816,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 872,
+            "line_start": 930,
             "anchor": "sec:fsb04k"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "359988d1032db0ed4d8ed32f600dcc9cc0a95d8d0861d18a95480a91019e4f97",
         "stale_reasons": []
       }
@@ -8838,7 +8838,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8850,12 +8850,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 884,
+            "line_start": 942,
             "anchor": "sec:fsb04l"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "9dbad2ea0dd63592d0129c4ae101b8303b88b0b7fe297ddca7ce2d6c46a94193",
         "stale_reasons": []
       }
@@ -8872,7 +8872,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8884,12 +8884,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 904,
+            "line_start": 962,
             "anchor": "sec:fsb04m"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "22a5082dea20e7fa4b1e16a6e328e2e192c1b44d2fec2a2f029fccbd5431b4fd",
         "stale_reasons": []
       }
@@ -8906,7 +8906,7 @@
       "scope": "Preserve the artifact's exact tier and guards; paper ownership does not promote a source claim.",
       "reference_scan": {
         "tex": true,
-        "metadata": false
+        "metadata": true
       },
       "manuscript_integration": "integrated",
       "contextual_review": {
@@ -8918,12 +8918,12 @@
         "locations": [
           {
             "source_ref": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex",
-            "line_start": 919,
+            "line_start": 977,
             "anchor": "sec:fsb04n"
           }
         ],
         "remaining_action": "",
-        "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+        "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
         "result_sha256": "90b3b1becb069bbccef91c88a45e007a1f77bd34080921bb1fa74bd02f17040f",
         "stale_reasons": []
       }

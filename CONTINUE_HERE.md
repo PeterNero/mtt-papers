@@ -1,5 +1,16 @@
 # Paper Continuation
 
+## 19 December 2026
+
+Start with the [Q79 revision record](editorial-reviews/2026-12-19/SUMMARY.md)
+and the repository requirements. The four current manuscripts are
+Noncommutative Geometry v7, Proto-Spinor v9, Standard Model v6 and
+Spectral Action v3. The next suggested cross-check is Closure Geometry.
+Use the pre-revision commit for the 142-paper historical comparison.
+No release to Zenodo has been authorized.
+
+## September snapshot
+
 Current checkpoint: 2026-09-13. The selected editorial consolidation is complete.
 Read AGENTS.md, the release requirements, and
 [the final batch summary](editorial-reviews/2026-09-12/SUMMARY.md) first.

@@ -1,12 +1,12 @@
 {
-  "abstract": "We analyze the relation between Modal Triplet Theory (MTT) and noncommutative geometry (NCG). A coherent fixed-point projector does not by itself derive a spectral triple, the Standard Model finite algebra, a Wick rotation, or the spectral action. We prove the precise compression theorem that is available when a projector reduces an already specified real even spectral triple. We then record the stronger finite results now available in the selected MTT branch. The family factor is separated from the rank-one, rank-two, and rank-three gauge carrier; an explicit three-family chiral representation and the faithful group (SU(3) x SU(2) x U(1)Y)/Z6 are obtained; and the finite real-even triple is completed at profile tier by an additional neutral complex summand. Direct enumeration of all 676 finite one-form basis pairs gives a raw rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of the finite Dirac operator remain profile data. The selected representation also derives the one-loop coefficient vector (41/10,-19/6,-7), and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains 1.046656046. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.",
+  "abstract": "We analyze the relation between Modal Triplet Theory (MTT) and noncommutative geometry (NCG). A coherent fixed-point projector does not by itself derive a spectral triple, the Standard Model finite algebra, a Wick rotation, or the spectral action. We prove the precise compression theorem that is available when a projector reduces an already specified real even spectral triple. We then record the stronger finite results now available in the selected MTT branch. The family factor is separated from the rank-one, rank-two, and rank-three gauge carrier; an explicit three-family chiral representation and the faithful group (SU(3) x SU(2) x U(1)Y)/Z6 are obtained; and the finite real-even triple is completed at profile tier by an additional neutral complex summand. Enlarging the 676 ordered one-form generators by their imaginary multiples before Hermitian completion gives a real rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of the finite Dirac operator remain profile data. The selected representation also derives the one-loop coefficient vector (41/10,-19/6,-7), and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains 1.046656046. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.",
   "authors": [
     "Peter Nero"
   ],
   "canonical_markdown": "paper.md",
   "canonical_tex": "main.tex",
-  "current_version": "v6",
-  "date": "July 2026, Version 6",
+  "current_version": "v7",
+  "date": "December 2026, Version 7",
   "latest_zenodo_release": {
     "concept_doi": "10.5281/zenodo.17162075",
     "created": "2026-07-31T08:47:34.690861+00:00",
@@ -32,10 +32,10 @@
     "updated": "2026-07-31T08:47:35.028502+00:00",
     "version": "v6"
   },
-  "main_tex_sha256": "0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387",
+  "main_tex_sha256": "aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a",
   "paper_id": "from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3",
-  "paper_md_sha256": "77fa4bc0d98b9561002549a2dd83db23029a1fa2d9cc8031a14239b5688265ab",
-  "release_state": "zenodo_released",
+  "paper_md_sha256": "44255b85032bcea83ab79eb8835c5033fce3b23e65d25e201c8ab91eabc20407",
+  "release_state": "current_revised_tex",
   "result_refs": [
     "finite_inner_fluctuation",
     "native_gauge_group",
@@ -45,8 +45,9 @@
     "typed_family_representation"
   ],
   "revision": {
-    "revision_evidence_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/NCG_V4_REVISION_AUDIT.md",
-    "revision_evidence_sha256": "cb4e02320b5caf3816240ed7f04d20559e4d5257d5704c4006cf9fd3b4a5f7f6",
+    "previous_revision_evidence_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/NCG_V4_REVISION_AUDIT.md",
+    "revision_evidence_path": "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/REVISION_AUDIT.md",
+    "revision_evidence_sha256": "38adf1f9d4c901dc91ee923972db1f291c8b81bf743c746c6b446dd16f0848a3",
     "selected_revision": true,
     "superseded_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/Modal_Triplet_Theory__From_MTT_to_Noncommutative_Geometry_v3"
   },
@@ -58,22 +59,22 @@
       "sha256": "b81a2043d3e0bc78cb45c708eda8301abf4ff23222727b8b99c614d6dc8330f9"
     },
     {
-      "bytes": 365140,
+      "bytes": 372789,
       "path": "main.pdf",
-      "sha256": "98d169385614c7ebab71139ba6367a1965fe2a413467689515fed10eefd00913"
+      "sha256": "a12da0041bafef7eafd8fb147a8cb776de1d8b67e0e1adce7d6611ee578fc75f"
     },
     {
-      "bytes": 32247,
+      "bytes": 34625,
       "path": "main.tex",
-      "sha256": "0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387"
+      "sha256": "aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a"
     }
   ],
   "source_provenance": {
     "legacy_source_path": "15 Discrete & Spectral & Operator Geometric Theories/revised_tex_vnext/Modal_Triplet_Theory__From_MTT_to_Noncommutative_Geometry_v4"
   },
-  "source_tree_sha256": "1b8a37954a4ae0e2267647e44621406a5548b6d289161f38e2f51923f79f2ec8",
+  "source_tree_sha256": "8570390addc7d9c822e0218e7b0cbd765418add61d42d89de1c50aa8378f1bec",
   "title": "From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier",
-  "version_relation": "matches_latest_release",
+  "version_relation": "current_source_newer_than_release",
   "zenodo_releases": [
     {
       "concept_doi": "10.5281/zenodo.17162075",

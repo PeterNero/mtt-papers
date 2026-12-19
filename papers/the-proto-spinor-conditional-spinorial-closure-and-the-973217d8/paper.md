@@ -3,9 +3,9 @@ abstract: |
   We isolate the part of the proto-spinor construction that is mathematically forced after its geometric premises are stated. A world-in-world field is a section of $`\operatorname{Hom}(TP,TI)`$ for oriented rank-three bundles; its nine local components do not multiply manifold dimensions. If closure data must retain the nontrivial loop class in $`SO(3)`$, the faithful continuous double-cover carrier is spinorial and is represented through $`\operatorname{Spin}(3)\cong SU(2)`$. This is a conditional lifting theorem, not a derivation of internal dimension three or of physical fermions from admissibility alone. For the selected q79 degree-three spectral cover we record the exact trace split of ranks $`1+2`$, the common $`1+2+3`$ carrier, and the local binary-dihedral lift of signed sheet monodromy. The shared circle is now a specified pullback of one universal flat $`\mathbb Z_{64}`$ differential line, not merely an isomorphic fiber. Its determinant, CLN, root-plane, and finite-Hessian actions intertwine exactly. The BHT and Hori fiber transforms share one orthogonal complex structure $`J_{\rm FM}`$, and the binary sheet group has exactly two conjugate $`\pm i`$ phase-root lifts for which $`(\pm iJ_{\rm FM})^2=I`$. Strict global Spin closure remains equivalent to a branch-relator obstruction calculation; the closed result is SpinC and finite symbolic. Circle, lens, and nil remain typed phase, finite-transport, and anchoring roles. The later trace-plane construction supplies a Clifford module, and the selected framed product source admits two equivalent binary-root factorizations of its complete free Dirac carrier and observable net. We explain the exact finite $`864\to96`$ reduction, conditional continuum and Deligne constructions, and selected finite family-response algebra without identifying dimensionless spectra with masses. A nonflat same-endpoint HYM comparison, interacting physical action, and strict source-selected magnitudes remain distinct downstream problems.
 author:
 - Peter Nero
-current_version: v8
-date: September 2026, Version 8
-generated_from_main_tex_sha256: da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb
+current_version: v9
+date: December 2026, Version 9
+generated_from_main_tex_sha256: 5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb
 paper_id: the-proto-spinor-conditional-spinorial-closure-and-the-973217d8
 release_state: current_revised_tex
 released_version: v7
@@ -19,11 +19,28 @@ zenodo_url: "https://zenodo.org/records/21655396"
 
 # The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface
 
-Peter Nero. September 2026, Version 8
+Peter Nero. December 2026, Version 9
 
 ## Abstract
 
 We isolate the part of the proto-spinor construction that is mathematically forced after its geometric premises are stated. A world-in-world field is a section of $`\operatorname{Hom}(TP,TI)`$ for oriented rank-three bundles; its nine local components do not multiply manifold dimensions. If closure data must retain the nontrivial loop class in $`SO(3)`$, the faithful continuous double-cover carrier is spinorial and is represented through $`\operatorname{Spin}(3)\cong SU(2)`$. This is a conditional lifting theorem, not a derivation of internal dimension three or of physical fermions from admissibility alone. For the selected q79 degree-three spectral cover we record the exact trace split of ranks $`1+2`$, the common $`1+2+3`$ carrier, and the local binary-dihedral lift of signed sheet monodromy. The shared circle is now a specified pullback of one universal flat $`\mathbb Z_{64}`$ differential line, not merely an isomorphic fiber. Its determinant, CLN, root-plane, and finite-Hessian actions intertwine exactly. The BHT and Hori fiber transforms share one orthogonal complex structure $`J_{\rm FM}`$, and the binary sheet group has exactly two conjugate $`\pm i`$ phase-root lifts for which $`(\pm iJ_{\rm FM})^2=I`$. Strict global Spin closure remains equivalent to a branch-relator obstruction calculation; the closed result is SpinC and finite symbolic. Circle, lens, and nil remain typed phase, finite-transport, and anchoring roles. The later trace-plane construction supplies a Clifford module, and the selected framed product source admits two equivalent binary-root factorizations of its complete free Dirac carrier and observable net. We explain the exact finite $`864\to96`$ reduction, conditional continuum and Deligne constructions, and selected finite family-response algebra without identifying dimensionless spectra with masses. A nonflat same-endpoint HYM comparison, interacting physical action, and strict source-selected magnitudes remain distinct downstream problems.
+
+# Revision note for version 9
+
+Supersedes.
+Version 8 of this paper.
+
+Reason.
+The trace data alone do not specify the orientation of the shift.
+
+Resolution.
+Fix the inverse shift in the response matrices and compare two positive profiles with the same instantaneous readings.
+
+Retained result.
+The fixed scalar center has dimension 96 in the 864-dimensional carrier.
+
+Remaining boundary.
+Profile motion requires a choice of state, metric and evolution parameter.
 
 # Revision note for version 8
 
@@ -425,12 +442,36 @@ E(\psi)=I_3\otimes\psi,\qquad T(A\otimes\psi)
 ```
 (with the family identity understood) satisfy $`T=E^*`$, $`TE=I_{96}`$ and $`ET=P_{\rm center}`$. The Weyl-conjugation Laplacian has spectrum $`0^1,3^4,6^4`$, so its kernel canonically selects the scalar matrix, while its reduced Green operator retains the eight nonidentity response modes.
 
+Fix the orientation before computing the two rows. With indices modulo three, set $`\omega=\exp(2\pi i/3)`$, $`Ze_j=\omega^j e_j`$ and $`X_-e_j=e_{j-1}`$. The 02C response uses the inverse shift $`X_-`$. In the ordered frame $`(p_0,Zp_0,Z^2p_0)`$, $`p_0=(1,1,1)^t/\sqrt{3}`$, its matrices are
+``` math
+R_p=\begin{pmatrix}0&0&1\\1&1&0\\0&0&1\end{pmatrix},
+ \qquad R_s=\operatorname{diag}(0,-\bar\omega,-\omega).
+```
+To express the same polynomial in the forward shift $`X_+=X_-^{-1}`$, interchange the coefficients of powers one and two for each clock power. Inverting the shift alone preserves the Laplacian and the two traces, so those checks cannot distinguish the two prescriptions.
+
 The selected phase and shift rows compress with coefficients $`2/3`$ and $`1/3`$, routed to $`\{u,e\}`$ and $`\{d,\nu_D\}`$ respectively. Their second-order Green Gram is $`\frac1{27}\left(\begin{smallmatrix}7&1\\1&5\end{smallmatrix}\right)`$, with determinant $`34/729`$. The two response directions survive even though bare nonidentity Weyl modes have zero first-order trace. The raw upper insertion is not Hermitian; closing its orbit under adjoint and the selected KO6 real structure gives the self-adjoint odd $`D_{\rm fin}`$ with the same compression and inherited first-order algebra relations. Its rank is $`768`$, its kernel dimension is $`96`$, and the nonzero squared gap is the root $`\alpha`$ satisfying
 ``` math
 16\alpha^3-32\alpha^2+12\alpha-1=0,
  \qquad 59/500<\alpha<119/1000.
 ```
 The two occurrences of $`96`$ must not be conflated: $`P_{\rm center}`$ is not the kernel projector of $`D_{\rm fin}`$; its compressed operator is full rank. The finite heat operator describes repair on this declared carrier, not a particle mass scale \[[15](#ref-FSB02c)\].
+
+#### What a moving profile would add.
+
+The chosen center uses $`B=I_3`$. To test whether the readings alone would determine the next step if this choice were relaxed, consider $`E_B\psi=B\otimes\psi`$ with $`B>0`$ and $`\operatorname{Tr}B^2=3`$. For $`0<r<3/2`$ and $`|\theta|<\pi/4`$ take
+``` math
+B=\begin{pmatrix}x&0&0\\0&d&u\\0&u&d\end{pmatrix},
+ \quad x=\sqrt{3-2r},\quad
+ (d,u)=\sqrt r\,(\cos\theta,\sin\theta).
+```
+Its eigenvalues $`x,d+u,d-u`$ are positive. Since $`B^2`$ has diagonal $`(3-2r,r,r)`$ and only the lower block can mix, the normalized readings $`\operatorname{Tr}(B^2R_p)/2`$ and $`\operatorname{Tr}(B^2R_s)`$ both equal $`r`$ for every angle.
+
+For a concrete conditional dynamics take half the sum of the squared distances from $`B`$ to its two Weyl conjugates in the stated trace metric, plus $`cr`$ with fixed $`c\geq0`$. The clock and cyclic shift in this frame give, by multiplication and differentiation respectively,
+``` math
+{\cal E}=\frac{(x-d)^2+5u^2}{3}+cr,\qquad
+ \|dB\|^2=\frac{dr^2}{2r(3-2r)}+\frac{2r}{3}\,d\theta^2 .
+```
+On this family negative gradient evolution gives $`\dot r=-2r(3-2r)\partial_r{\cal E}`$ and $`\dot\theta=-(4\cos\theta+x/\sqrt r)\sin\theta`$. Thus $`\theta=0`$ is invariant. At $`r=1`$, subtracting the radial velocity there from the velocity at $`(\cos\theta,\sin\theta)=(4/5,3/5)`$ gives $`-62/75`$ for every $`c`$. Equal instantaneous readings therefore fail to determine even the initial velocity on this larger domain. The angle describes a choice of embedding. This test neither adds a second weak doublet to the fixed construction nor identifies stabilization time with physical time.
 
 # What the continuum construction actually requires
 

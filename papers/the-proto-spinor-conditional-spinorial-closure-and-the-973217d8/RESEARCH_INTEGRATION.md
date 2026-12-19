@@ -16,13 +16,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/protospinor_simulation_kernel/artifact.vue); SHA-256 `90263ac518241df2fa5b127ccb25b44f3bfc74820fdb2e5daef2e937c15cd0c1`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Full 7,361-line Vue source read, not run. The manuscript explains supplied species, charge/color, atom/bond/angle and damping inputs, and separates visual toy encodings from CAR statistics, particle derivation and measurement physics. Integrated as an exploratory model with explicit input provenance, not a scientific verification or physical selector.
 
-- `main.tex:1103`: `sec:simulation`
+- `main.tex:1161`: `sec:simulation`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -36,13 +36,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_a33_01/artifact.json); SHA-256 `a12d32895ab56aaa686694294780f8bbb793d7ef9482faca0a7ef543b5aae678`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the odd self-adjoint finite operator, Gram eigenvalues and radial Hessian, with the U(1) x U(2)/generic torus stabilizer boundary. These are finite neutral Gram facts, not the Standard Model gauge group or physical masses.
 
-- `main.tex:563`: `sec:fsba33`
+- `main.tex:573`: `sec:fsba33`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -56,13 +56,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_02a_b/artifact.json); SHA-256 `af24fa273d2f1a79f395d58f3f74505bd635cc839809e1a58d77c7d8cffab868`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains four-summand anomaly/unimodularity branching, native pre-vacuum and Higgs-vacuum quotients, and the A33 block injection with real-conjugate completion. The finite structural branch is not an independently selected profile Dirac operator.
 
-- `main.tex:574`: `sec:fsb02ab`
+- `main.tex:584`: `sec:fsb02ab`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -76,13 +76,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_02c1_c5/artifact.json); SHA-256 `f4a4f8e22fc1454004e5d29fffe14168caf9af952a5f1a780cf4e32af563e78e`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the 864-dimensional carrier, normalized trace/synthesis, finite Weyl gap sectors, Gram pushforward and KO completion. The rank-96 center range is explicitly distinguished from the rank-96 kernel, and dimensionless heat/gap data are not masses.
 
-- `main.tex:592`: `sec:fsb02c`
+- `main.tex:602`: `sec:fsb02c`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -96,13 +96,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03a/artifact.json); SHA-256 `556301462981741d0162e524046b424bcd75b67a55a5c47cd22216038a90e5ad`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Imports the overlap-polar compiler in context: an endpoint and injective overlap are supplied, polar normalization does not select them, and small certified error gives a low cluster rather than an exact ambient kernel. Domains, full error budget and complement/Feshbach control remain visible.
 
-- `main.tex:635`: `sec:fsb03a`
+- `main.tex:693`: `sec:fsb03a`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -116,13 +116,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03b/artifact.json); SHA-256 `78f659d726208b3a470f2b76febb737c19acfbbaff5b4fd7a705eaab7a7a285f`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains separate product and connection transport, the nontrivial polar defect, connection derivative terms and convergent nonlinear tails. Exact raw transport is not assumed to remain exact after polar normalization.
 
-- `main.tex:656`: `sec:fsb03b`
+- `main.tex:714`: `sec:fsb03b`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -136,13 +136,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03c/artifact.json); SHA-256 `efa2d04d7dfa7c160d44b4cb84b84ef0cc76412db325d37ed8e6b3c9f3fa53b6`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the optional residual-faithful Newton correction and explicit ball/contraction inequalities. This proves a nearby solution and local uniqueness only after the stated endpoint, inverse and derivative estimates, not global physical selection.
 
-- `main.tex:672`: `sec:fsb03c`
+- `main.tex:730`: `sec:fsb03c`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -156,13 +156,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03d/artifact.json); SHA-256 `a46c050e78435a1c72ebfeeb00709fcca8559dc4bbfce1a98813e6df058c9764`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains native Riesz selection, multiplicity/product/phase anchors and why squared magnitudes lose phases. The rank-102 fiber and 864/96 finite comparison have different jobs; finite dimension matching does not produce a synthesis or reducing image.
 
-- `main.tex:688`: `sec:fsb03d`
+- `main.tex:746`: `sec:fsb03d`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -176,13 +176,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03e/artifact.json); SHA-256 `68d161450ad0632aed934cfe1e23a89471fe18e6042a02e999caa9d11146f146`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the hidden multiplicity commutant alternative and the scalar-versus-adjoint centralizer test, including why simplicity does not eliminate discrete self-twists. No hidden projective/existential HYM result is reopened.
 
-- `main.tex:700`: `sec:fsb03e`
+- `main.tex:758`: `sec:fsb03e`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -196,13 +196,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03f/artifact.json); SHA-256 `44a3876cc85916a65b2bc0a25980f4b9e0b9f847792e73e96f5ee652d9e61e15`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the endpoint atlas and Cech execution after supplied geometric data, physical 9H+3D0 versus auxiliary 3H+3D0, and the distinction between ordinary Prym/Chern rows and a twisted spectral-line cocycle.
 
-- `main.tex:715`: `sec:fsb03f`
+- `main.tex:773`: `sec:fsb03f`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -216,13 +216,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03g/artifact.json); SHA-256 `0fa972b02345b660567dc91dccd1c7d978ff42fcb6c6ba4d6c11bba39080f95b`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the graph/Prym full-root criterion, radial/projective dimensions and the certified local Hensel implication. Norm compatibility alone does not set the full moving-connection residual to zero; tiny local eta9 transport is not a global member selection.
 
-- `main.tex:736`: `sec:fsb03g`
+- `main.tex:794`: `sec:fsb03g`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -236,13 +236,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03h/artifact.json); SHA-256 `359d8db59d81dfa4eb25d5d9a6914ad2aa2b08288bdb87cb01181ee9de90133c`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains how a chosen normalized Deligne null-homotopy emits a twisted Prym line, its connection, norm and integral period data. Vanishing of the obstruction proves existence, not selection of a particular trivialization.
 
-- `main.tex:751`: `sec:fsb03h`
+- `main.tex:809`: `sec:fsb03h`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -256,13 +256,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03i/artifact.json); SHA-256 `cf1ede0a892b954589f6273dd2a0eaec2ae134efbeaf66705218def62a120739`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains least-norm Deligne normalization within one integral branch, with independent constraints or a consistent closed-range Moore-Penrose formulation. A metric-dependent minimizer does not select the discrete branch or the physical Hermitian metric.
 
-- `main.tex:765`: `sec:fsb03i`
+- `main.tex:823`: `sec:fsb03i`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -276,13 +276,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03j/artifact.json); SHA-256 `35b91953eea02b1954bfc041600cd323aaeaf420f5b3693325f184225812f65f`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the inverse-pullback target metric and constraint transport required for Hodge naturality. Algebraic coordinate change is not an automatically isometric physical analytic BHT transform.
 
-- `main.tex:779`: `sec:fsb03j`
+- `main.tex:837`: `sec:fsb03j`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -296,13 +296,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_03k/artifact.json); SHA-256 `bbff68ba6dbc180176cc51d75a70a86485da800010140dabaadcee5be252bcb1`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains marked path lifting, starting integral lift, covering hypothesis and coherent cochain transport; preserves the non-splicing requirement and distinguishes local Deligne/T70-T73 data from global Picard/BHT descent.
 
-- `main.tex:788`: `sec:fsb03k`
+- `main.tex:846`: `sec:fsb03k`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -316,13 +316,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04a/artifact.json); SHA-256 `808dfe793dd23179af24c0809b318568b62b134afea2a9cbe5c6013975e40f60`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the determinant-shared trace plane, oriented adjoint three-plane and Pauli/Clifford intertwiner, including the nonorthogonal Gram normalization. Rank alone is not used as a spinorial theorem.
 
-- `main.tex:809`: `sec:fsb04a`
+- `main.tex:867`: `sec:fsb04a`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -336,13 +336,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04b/artifact.json); SHA-256 `46983c707e00599ea413e2d6020c1bef70691f192b2d84964e9547f6302b7c1f`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains full minimal root-stack ramification, the failure of the coarse shortcut, and QWW symbol continuation under its physical-realization premise. The flat symbol is not equated to a nonflat HYM connection.
 
-- `main.tex:827`: `sec:fsb04b`
+- `main.tex:885`: `sec:fsb04b`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -356,13 +356,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04c/artifact.json); SHA-256 `697ac6558076c937c517c5a482944078c3ff49ac5dd5070a77da5505fe5a3495`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains invariant family block dimensions and the common-line 1+U(2) restriction, without equating direct-sum bookkeeping to the normalized 864-to-96 reduction. Mixing and second-order quark statements keep their hypotheses.
 
-- `main.tex:1043`: `sec:fsb04c`
+- `main.tex:1101`: `sec:fsb04c`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -376,13 +376,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04d/artifact.json); SHA-256 `730618aa53821b23ad533c1e0754b80843ea75f2bc7dd6a08c846ce6c8748260`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains static Fourier family orientation separately from positive magnitude compilation. The later dynamic Weyl-orbit refinement is imported beside it, so an early missing-shape header is not treated as the final source status.
 
-- `main.tex:1057`: `sec:fsb04d`
+- `main.tex:1115`: `sec:fsb04d`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -396,13 +396,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04e/artifact.json); SHA-256 `a265cf03d5b9e459906bebe17c8bca80152e644765bdfc5d8cb2e77fe931a074`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains the later exact dynamic Weyl-orbit relation, Fourier conjugacy and distinct Hermitian-response versus positive-Gram spectra. This resolves the earlier finite dynamic-shape compatibility issue without selecting physical charged magnitudes.
 
-- `main.tex:1067`: `sec:fsb04e`
+- `main.tex:1125`: `sec:fsb04e`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -416,13 +416,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04f/artifact.json); SHA-256 `9b2c3484d3b0524620bd4a52a36a8becf5c8d270f062543f9e43cd3abfe0789f`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains full M3 response algebra, Hermitian word basis and dual coefficient recovery; the finite CP witness is not a selected physical CKM phase or a physical action.
 
-- `main.tex:1078`: `sec:fsb04f`
+- `main.tex:1136`: `sec:fsb04f`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -436,13 +436,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04g/artifact.json); SHA-256 `0c04dc7f1d216099b03930b7f98957b1e12bcc6f618c40529e64da067b453caf`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains Vandermonde independence and nine-coordinate charged-magnitude minimality only in the stated strict coordinate class. Positive eigenvalues are not logarithmic action coefficients or observed-value selection.
 
-- `main.tex:1089`: `sec:fsb04g`
+- `main.tex:1147`: `sec:fsb04g`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -456,13 +456,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04h/artifact.json); SHA-256 `4f96cf3aee6feab1c1454dfce1eb1815b6e73862f72fb37ee5c5a8c454253b69`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Separates continuous determinant weight from finite 1/33 root aliases and conjugation, and external helicity Chern data from the flat shared line. No phase/time or internal/external determinant identification is inferred.
 
-- `main.tex:840`: `sec:fsb04h`
+- `main.tex:898`: `sec:fsb04h`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -476,13 +476,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04i/artifact.json); SHA-256 `0dda462ebf8862f46331ca5ecd97c4d13be52447bc03d4999cb67f8d5f0e238e`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains same-source determinant correspondence and physical SpinC parity, with the line-power countermodel. It is a conditional physical correspondence, not a rank-only theorem or selected endpoint.
 
-- `main.tex:851`: `sec:fsb04i`
+- `main.tex:909`: `sec:fsb04i`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -496,13 +496,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04j/artifact.json); SHA-256 `0ed26044b0b84bbaf5b757cdc761476af1fd50d834aaf0540cb64a28a8799aa6`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains associated-sheet descent as a sufficient strong route with cocycles, soldering and comparison data. The later framed route shows that this sufficient S3 route is not a necessary condition for every lawful continuation.
 
-- `main.tex:863`: `sec:fsb04j`
+- `main.tex:921`: `sec:fsb04j`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -516,13 +516,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04k/artifact.json); SHA-256 `359988d1032db0ed4d8ed32f600dcc9cc0a95d8d0861d18a95480a91019e4f97`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains why ordered real QQ spectra cannot supply full S3 monodromy, and how a framed binary square-root route nevertheless supplies SpinC descent. Binary roots are distinguished from finite character aliases.
 
-- `main.tex:872`: `sec:fsb04k`
+- `main.tex:930`: `sec:fsb04k`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -536,13 +536,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04l/artifact.json); SHA-256 `9dbad2ea0dd63592d0129c4ae101b8303b88b0b7fe297ddca7ce2d6c46a94193`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains complete rank-24 product-carrier factorization and cancellation of the two binary-root changes. Multiplicity C2 is not an extra temporal direction; the equivalence is conditional on the framed selected source.
 
-- `main.tex:884`: `sec:fsb04l`
+- `main.tex:942`: `sec:fsb04l`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -556,13 +556,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04m/artifact.json); SHA-256 `22a5082dea20e7fa4b1e16a6e328e2e192c1b44d2fec2a2f029fccbd5431b4fd`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains root-neutral even-degree Hom/End interactions and odd compensators. Root neutrality or even parity does not establish a gauge/Lorentz scalar, a physical Majorana term or the signed action; positive repair is not substituted for that action.
 
-- `main.tex:904`: `sec:fsb04m`
+- `main.tex:962`: `sec:fsb04m`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 
@@ -576,13 +576,13 @@ Preserve the artifact's exact tier and guards; paper ownership does not promote 
 
 Contextual integration: `integrated`.
 
-Literal identifier scan: TeX=True, metadata=False. A missing identifier is not proof of missing mathematics.
+Literal identifier scan: TeX=True, metadata=True. A missing identifier is not proof of missing mathematics.
 
 [Frozen source artifact](https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_superconnection_04n/artifact.json); SHA-256 `90b3b1becb069bbccef91c88a45e007a1f77bd34080921bb1fa74bd02f17040f`.
 
 Reviewed 2026-09-12T22:07:52.504202+00:00: Explains intertwining of free Dirac/Green operators, CAR local and even nets, Hadamard states and corresponding GNS representations. It does not identify all states/spin structures or prove an interacting theory or preferred vacuum.
 
-- `main.tex:919`: `sec:fsb04n`
+- `main.tex:977`: `sec:fsb04n`
 
 Remaining: Preserve the reviewed scope; no new integration action.
 

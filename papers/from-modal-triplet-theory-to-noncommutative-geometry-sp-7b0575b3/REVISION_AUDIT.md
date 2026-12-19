@@ -1,3 +1,15 @@
+# Noncommutative geometry v7 revision audit
+
+## 19 December 2026
+
+This working edition supersedes v6 in the manuscript repository. Published records are unchanged.
+
+The coefficient field in the finite one-form calculation was implicit. Section 5 proves the real span, its enlargement and the common weak seed orbit in link coordinates. The Standard Model paper remains the owner of the finite inner-fluctuation application. No physical elimination is inferred from orthogonality.
+
+Evidence reviewed in the [joint revision record](../../editorial-reviews/2026-12-19/SUMMARY.md) includes q79-a51-origin-2026-12-19/README.md §2 and lean-proofs/MTTDownstairs/InnerForms.lean.
+
+The orbit calculation does not determine the evolution of fields outside the doublet. The earlier audits below describe their respective editions.
+
 # MTT to Noncommutative Geometry v6 Revision Audit
 
 Date: 2026-07-29

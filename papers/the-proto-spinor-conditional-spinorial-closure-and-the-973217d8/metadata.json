@@ -5,8 +5,8 @@
   ],
   "canonical_markdown": "paper.md",
   "canonical_tex": "main.tex",
-  "current_version": "v8",
-  "date": "September 2026, Version 8",
+  "current_version": "v9",
+  "date": "December 2026, Version 9",
   "latest_zenodo_release": {
     "concept_doi": "10.5281/zenodo.19534665",
     "created": "2026-07-29T08:52:17.612304+00:00",
@@ -32,9 +32,9 @@
     "updated": "2026-07-29T08:52:17.861295+00:00",
     "version": "v7"
   },
-  "main_tex_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+  "main_tex_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
   "paper_id": "the-proto-spinor-conditional-spinorial-closure-and-the-973217d8",
-  "paper_md_sha256": "0418e69113bf16cb8d4a070fa6d6164bde6f2b3f3a4e3373b85b9bd299166268",
+  "paper_md_sha256": "cf4636674c173cb16debdf4217f7cf676039d27deaf563a1d59c139a59b07647",
   "release_state": "current_revised_tex",
   "result_refs": [
     "protospinor_simulation_kernel",
@@ -74,21 +74,21 @@
   "revision": {
     "previous_revision_evidence_path": "10 ProtoSpinor/revised_tex_vnext/PROTO_SPINOR_V6_SHARED_LINE_REVISION_AUDIT.md",
     "revision_evidence_path": "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/REVISION_AUDIT.md",
-    "revision_evidence_sha256": "c423bc34dc8355b8f164d55a3ca17f8c3132595d85c5cb611558a945bb6e4692",
+    "revision_evidence_sha256": "bda8df920fd4995332bfe9ee599884a64b0a17fbceb5657518b628c6db8e6c37",
     "selected_revision": true,
     "superseded_source_path": "10 ProtoSpinor/_work/The_Proto_Spinor__Triadic_Closure_from_Pointwise_Internal_Embedding_v4"
   },
   "schema": "mtt.paper.v1",
   "source_files": [
     {
-      "bytes": 499920,
+      "bytes": 508408,
       "path": "main.pdf",
-      "sha256": "e1fdbb97b737a035b332edef7fd61e064ada7bc3e019333f14baefcf1a84e979"
+      "sha256": "e7521d6d625f4103f4cd5b95753e9975c18a39a5e786a0a2e99e26ceb3fe384b"
     },
     {
-      "bytes": 67701,
+      "bytes": 70569,
       "path": "main.tex",
-      "sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb"
+      "sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb"
     },
     {
       "bytes": 3819,
@@ -104,7 +104,7 @@
   "source_provenance": {
     "legacy_source_path": "10 ProtoSpinor/revised_tex_vnext/The_Proto_Spinor__Conditional_Spinorial_Closure_and_q79_Interface_v6"
   },
-  "source_tree_sha256": "017b1aad88f645256c66f381346bf7353639b5e05cc60439bf624eaefab8391c",
+  "source_tree_sha256": "c6595cce2e23b088cf247bf9fb07e676ab5ac069dfaca1eb447895fdf1c79593",
   "title": "The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface",
   "version_relation": "current_source_newer_than_release",
   "zenodo_releases": [

@@ -23,7 +23,7 @@
         "Reproducibility and Result Ownership"
       ],
       "assessment": "The manuscript explains both carriers, native automorphisms, the chiral anomaly checks, neutral algebra completion and one-Higgs projection, then names the frozen packets. The 96-dimensional Dirac entries are explicitly profile dependent. These are present at their declared scopes, not missing proofs.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "qutrit_weyl_27_matrix": "af5bff7f860e7a65bae49d0e8ed2fbaddb5a7ae2e9f41fd972537022eb06f7f1",
         "typed_family_representation": "528af6955b3b7207a9db178d14d95cb4078f895f946a7d204fa680bc5754f657",
@@ -32,7 +32,7 @@
         "neutral_summand_hypercharge": "89a1bb179af408da9d1d8408a9063331d21c8e429bb7a9bb52976bbf857e172c",
         "finite_inner_fluctuation": "4f2b6f68fd5b6c26fb88e9ad137165a205e39c4a4766cf5347d083e3407cc03a"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-PROFILES-20260912",
@@ -56,7 +56,7 @@
         "Reproducibility and Result Ownership"
       ],
       "assessment": "Rechecked in v4: charged, neutral, CKM, shared-primitive electroweak/Higgs and SMDR covariance rows retain their inputs and frozen references. The later neutral-holonomy refinement is now explained as a reparameterization of the two supplied neutral coordinates, not an extra reduction. Numerical replay and supplied covariance remain distinct from independent prediction.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "charged_yukawa_higgs_profile": "9648804f5b9f0867ccfa55b3b1bc9cc11332576d41e573b5900c4caafca90ad9",
         "neutral_two_primitive_profile": "c934af81cd3b5058205199295c914601751750f4eeb9adf1d1fee76152ef1ea7",
@@ -66,7 +66,7 @@
         "strict_pew_row": "203f294f770c724295f89307b6cebea8f813c5abd15add73d3772492ea04c787",
         "direct_k_higgs_row": "af063d74ab102fc3c0905822bdb35ad5210c40f69d98107a8e583548e94334dd"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-RECONSTRUCTION-20260912",
@@ -83,12 +83,12 @@
         "Remaining Theorems and Falsifiers"
       ],
       "assessment": "The reconstruction theorem and its discussion import the twelve-obligation audit and the stricter upgrade ledger with measured-parameter, nonperturbative-QFT and source-selection limits. The paper need not reproduce the entire runtime audit to own this conditional synthesis.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "final_12_of_12_audit": "d783988a4d10f10abfa4f5fa2769219cbea3fae238e3894d405c404fc3f546e9",
         "strict_upgrade_ledger": "659afd20a06fcc6492cfb77688dae81d109dfd16b368d877e1ea4d92da5e97ac"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-STATUS-SNAPSHOT-20260912",
@@ -104,11 +104,11 @@
         "Current released reconstruction"
       ],
       "assessment": "This is the frozen status/provenance map behind the cited audit, not an additional theorem that must be copied into the manuscript. Retain it as capsule navigation; the reconstruction result is already contextualized.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "current_global_lock": "f1a4c656fed97eb9d185c30a852404b3e0e029952c142dc7db6d72b85cdd4883"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-ADJACENT-WITNESSES-20260912",
@@ -129,7 +129,7 @@
         "Strong CP: the current and the quality question"
       ],
       "assessment": "Version 4 explains the finite weak/color spectra and ghost indices, the 81-entry Cech witness and numerical Wiener ball, and the cancelling E6 Qpsi anomaly. It keeps the rank-two witness separate from the physical rank-three endpoint and the finite gauge spectrum separate from absolute action normalization. Imported results have frozen source citations rather than duplicate proofs.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "literal_cech_witness": "a764508cb39789f6cc62af27658caf8fc93d718c3ec726846b9b7878090ac9af",
         "hym_wiener_contraction": "be8fefa3239c51e6818eccc4e64fa9b0aae17b7ea60876f03a11c52ff2436ac5",
@@ -137,7 +137,7 @@
         "su3_finite_gauge_spectrum": "b106f81bee0af46148a99ac55422524bcac0f1a3b2f01689bf01a0747f96f2e0",
         "e6_qpsi_qcd_anomaly": "36935d55a6ab3e19d77ff6e6c4d369ecd0948613ea177a89c8b715632f592be8"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-GAUGE-LEDGER-20260912",
@@ -156,14 +156,14 @@
         "The rows overlap and must not be arithmetically summed"
       ],
       "assessment": "Version 4 gives the Gram density operators, normalized gauge-shape vector, common c=6f0 convention, one g2 anchor and scale orbit. The numerical comparison is explicitly not held-out validation. The effective 13/19-coordinate ledger identifies its empirical inputs, excludes QCD theta and avoids counting SMDR output coordinates twice. P_EW and the gauge amplitude remain distinct.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "sm_gauge_density_source_promotion": "5714fa1d7e887cc971be4f779773bd6d466d3d037405654f4031c0ad0b0e7c00",
         "sm_gauge_common_scheme_map": "a0614ae32571ae22d39078abed47f418a4d45fb0d03b3dce220120a76534cd79",
         "sm_gauge_scale_orbit_nogo": "a24846826596d87dc67bf26f1521eaaf9df2a7c313776c24a892853f266a3d5d",
         "sm_minimal_parameter_ledger": "b75c2545c3472d0745519137090e47b01a0b8cca95fa24cef0bae9197be0c80f"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-NEUTRAL-BRANCH-20260912",
@@ -180,12 +180,12 @@
         "The conditional branch measure"
       ],
       "assessment": "Version 4 imports the U5 holonomy chamber, Majorana compatibility test and supplied scale/nil-boundary assumptions. It explains the U9 equal-weight antiunitary orbit and probability-one conditioning on the selected retarded branch without claiming a unique universal branch. Adopted 4/4/1 and strict 2/6/1 tallies are kept separate.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "sm_neutral_u5_tier_decision": "8e9ebe682f13d8ec1bb16b728661a6cfcff9c8a6c53b11e4a727fd6b9a2d40a1",
         "sm_branch_u9_conditional_measure": "7b9a420629f047d44605d6f8e47a49602c11be91e23bb55471d15a193a4e4c4c"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SM-AXION-20260912",
@@ -203,13 +203,13 @@
         "The multi-axion import supplies a complementary route"
       ],
       "assessment": "Version 4 distinguishes the periodic model-independent Green-Schwarz axion from the flat internal gerbe, states primitive k3=1 at its declared normalization, gives all three nonlinear quality inequalities with convergence and angle assumptions, and explains the hidden-blind rank criterion. Hidden amplitudes, phases, lifting and selection remain open; the illustrative flat hidden case is not substituted for physical HYM data.",
-      "main_tex_lf_sha256": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af",
+      "main_tex_lf_sha256": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a",
       "result_hashes": {
         "sm_axion_gs_reduction": "f2b95c1bbbe2452cd687277de9644ee035e112d0e0ac7e5b7b49b8040466e75f",
         "sm_axion_quality_bound": "f5ef2463010c80e53cf8b35ab9fd8aeeb5d87c5e17132a8be25c8374cc4b6719",
         "sm_multiaxion_superset": "028ead7223c7facaa7e7dd3035c31a719698c5cb095bed4c1776b281579c0e42"
       },
-      "context_rechecked_in": "editorial-reviews/2026-09-12"
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "COHESIVE-SOURCE-20260912",
@@ -3414,10 +3414,11 @@
         "sec:simulation"
       ],
       "assessment": "Full 7,361-line Vue source read, not run. The manuscript explains supplied species, charge/color, atom/bond/angle and damping inputs, and separates visual toy encodings from CAR statistics, particle derivation and measurement physics. Integrated as an exploratory model with explicit input provenance, not a scientific verification or physical selector.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "protospinor_simulation_kernel": "90263ac518241df2fa5b127ccb25b44f3bfc74820fdb2e5daef2e937c15cd0c1"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_a33_01-20260912",
@@ -3432,10 +3433,11 @@
         "sec:fsba33"
       ],
       "assessment": "Explains the odd self-adjoint finite operator, Gram eigenvalues and radial Hessian, with the U(1) x U(2)/generic torus stabilizer boundary. These are finite neutral Gram facts, not the Standard Model gauge group or physical masses.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_a33_01": "a12d32895ab56aaa686694294780f8bbb793d7ef9482faca0a7ef543b5aae678"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_02a_b-20260912",
@@ -3450,10 +3452,11 @@
         "sec:fsb02ab"
       ],
       "assessment": "Explains four-summand anomaly/unimodularity branching, native pre-vacuum and Higgs-vacuum quotients, and the A33 block injection with real-conjugate completion. The finite structural branch is not an independently selected profile Dirac operator.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_02a_b": "af24fa273d2f1a79f395d58f3f74505bd635cc839809e1a58d77c7d8cffab868"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_02c1_c5-20260912",
@@ -3468,10 +3471,11 @@
         "sec:fsb02c"
       ],
       "assessment": "Explains the 864-dimensional carrier, normalized trace/synthesis, finite Weyl gap sectors, Gram pushforward and KO completion. The rank-96 center range is explicitly distinguished from the rank-96 kernel, and dimensionless heat/gap data are not masses.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_02c1_c5": "f4a4f8e22fc1454004e5d29fffe14168caf9af952a5f1a780cf4e32af563e78e"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03a-20260912",
@@ -3486,10 +3490,11 @@
         "sec:fsb03a"
       ],
       "assessment": "Imports the overlap-polar compiler in context: an endpoint and injective overlap are supplied, polar normalization does not select them, and small certified error gives a low cluster rather than an exact ambient kernel. Domains, full error budget and complement/Feshbach control remain visible.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03a": "556301462981741d0162e524046b424bcd75b67a55a5c47cd22216038a90e5ad"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03b-20260912",
@@ -3504,10 +3509,11 @@
         "sec:fsb03b"
       ],
       "assessment": "Explains separate product and connection transport, the nontrivial polar defect, connection derivative terms and convergent nonlinear tails. Exact raw transport is not assumed to remain exact after polar normalization.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03b": "78f659d726208b3a470f2b76febb737c19acfbbaff5b4fd7a705eaab7a7a285f"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03c-20260912",
@@ -3522,10 +3528,11 @@
         "sec:fsb03c"
       ],
       "assessment": "Explains the optional residual-faithful Newton correction and explicit ball/contraction inequalities. This proves a nearby solution and local uniqueness only after the stated endpoint, inverse and derivative estimates, not global physical selection.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03c": "efa2d04d7dfa7c160d44b4cb84b84ef0cc76412db325d37ed8e6b3c9f3fa53b6"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03d-20260912",
@@ -3540,10 +3547,11 @@
         "sec:fsb03d"
       ],
       "assessment": "Explains native Riesz selection, multiplicity/product/phase anchors and why squared magnitudes lose phases. The rank-102 fiber and 864/96 finite comparison have different jobs; finite dimension matching does not produce a synthesis or reducing image.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03d": "a46c050e78435a1c72ebfeeb00709fcca8559dc4bbfce1a98813e6df058c9764"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03e-20260912",
@@ -3558,10 +3566,11 @@
         "sec:fsb03e"
       ],
       "assessment": "Explains the hidden multiplicity commutant alternative and the scalar-versus-adjoint centralizer test, including why simplicity does not eliminate discrete self-twists. No hidden projective/existential HYM result is reopened.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03e": "68d161450ad0632aed934cfe1e23a89471fe18e6042a02e999caa9d11146f146"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03f-20260912",
@@ -3576,10 +3585,11 @@
         "sec:fsb03f"
       ],
       "assessment": "Explains the endpoint atlas and Cech execution after supplied geometric data, physical 9H+3D0 versus auxiliary 3H+3D0, and the distinction between ordinary Prym/Chern rows and a twisted spectral-line cocycle.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03f": "44a3876cc85916a65b2bc0a25980f4b9e0b9f847792e73e96f5ee652d9e61e15"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03g-20260912",
@@ -3594,10 +3604,11 @@
         "sec:fsb03g"
       ],
       "assessment": "Explains the graph/Prym full-root criterion, radial/projective dimensions and the certified local Hensel implication. Norm compatibility alone does not set the full moving-connection residual to zero; tiny local eta9 transport is not a global member selection.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03g": "0fa972b02345b660567dc91dccd1c7d978ff42fcb6c6ba4d6c11bba39080f95b"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03h-20260912",
@@ -3612,10 +3623,11 @@
         "sec:fsb03h"
       ],
       "assessment": "Explains how a chosen normalized Deligne null-homotopy emits a twisted Prym line, its connection, norm and integral period data. Vanishing of the obstruction proves existence, not selection of a particular trivialization.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03h": "359d8db59d81dfa4eb25d5d9a6914ad2aa2b08288bdb87cb01181ee9de90133c"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03i-20260912",
@@ -3630,10 +3642,11 @@
         "sec:fsb03i"
       ],
       "assessment": "Explains least-norm Deligne normalization within one integral branch, with independent constraints or a consistent closed-range Moore-Penrose formulation. A metric-dependent minimizer does not select the discrete branch or the physical Hermitian metric.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03i": "cf1ede0a892b954589f6273dd2a0eaec2ae134efbeaf66705218def62a120739"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03j-20260912",
@@ -3648,10 +3661,11 @@
         "sec:fsb03j"
       ],
       "assessment": "Explains the inverse-pullback target metric and constraint transport required for Hodge naturality. Algebraic coordinate change is not an automatically isometric physical analytic BHT transform.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03j": "35b91953eea02b1954bfc041600cd323aaeaf420f5b3693325f184225812f65f"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_03k-20260912",
@@ -3666,10 +3680,11 @@
         "sec:fsb03k"
       ],
       "assessment": "Explains marked path lifting, starting integral lift, covering hypothesis and coherent cochain transport; preserves the non-splicing requirement and distinguishes local Deligne/T70-T73 data from global Picard/BHT descent.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_03k": "bbff68ba6dbc180176cc51d75a70a86485da800010140dabaadcee5be252bcb1"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04a-20260912",
@@ -3684,10 +3699,11 @@
         "sec:fsb04a"
       ],
       "assessment": "Explains the determinant-shared trace plane, oriented adjoint three-plane and Pauli/Clifford intertwiner, including the nonorthogonal Gram normalization. Rank alone is not used as a spinorial theorem.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04a": "808dfe793dd23179af24c0809b318568b62b134afea2a9cbe5c6013975e40f60"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04b-20260912",
@@ -3702,10 +3718,11 @@
         "sec:fsb04b"
       ],
       "assessment": "Explains full minimal root-stack ramification, the failure of the coarse shortcut, and QWW symbol continuation under its physical-realization premise. The flat symbol is not equated to a nonflat HYM connection.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04b": "46983c707e00599ea413e2d6020c1bef70691f192b2d84964e9547f6302b7c1f"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04c-20260912",
@@ -3720,10 +3737,11 @@
         "sec:fsb04c"
       ],
       "assessment": "Explains invariant family block dimensions and the common-line 1+U(2) restriction, without equating direct-sum bookkeeping to the normalized 864-to-96 reduction. Mixing and second-order quark statements keep their hypotheses.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04c": "697ac6558076c937c517c5a482944078c3ff49ac5dd5070a77da5505fe5a3495"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04d-20260912",
@@ -3738,10 +3756,11 @@
         "sec:fsb04d"
       ],
       "assessment": "Explains static Fourier family orientation separately from positive magnitude compilation. The later dynamic Weyl-orbit refinement is imported beside it, so an early missing-shape header is not treated as the final source status.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04d": "730618aa53821b23ad533c1e0754b80843ea75f2bc7dd6a08c846ce6c8748260"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04e-20260912",
@@ -3756,10 +3775,11 @@
         "sec:fsb04e"
       ],
       "assessment": "Explains the later exact dynamic Weyl-orbit relation, Fourier conjugacy and distinct Hermitian-response versus positive-Gram spectra. This resolves the earlier finite dynamic-shape compatibility issue without selecting physical charged magnitudes.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04e": "a265cf03d5b9e459906bebe17c8bca80152e644765bdfc5d8cb2e77fe931a074"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04f-20260912",
@@ -3774,10 +3794,11 @@
         "sec:fsb04f"
       ],
       "assessment": "Explains full M3 response algebra, Hermitian word basis and dual coefficient recovery; the finite CP witness is not a selected physical CKM phase or a physical action.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04f": "9b2c3484d3b0524620bd4a52a36a8becf5c8d270f062543f9e43cd3abfe0789f"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04g-20260912",
@@ -3792,10 +3813,11 @@
         "sec:fsb04g"
       ],
       "assessment": "Explains Vandermonde independence and nine-coordinate charged-magnitude minimality only in the stated strict coordinate class. Positive eigenvalues are not logarithmic action coefficients or observed-value selection.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04g": "0c04dc7f1d216099b03930b7f98957b1e12bcc6f618c40529e64da067b453caf"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04h-20260912",
@@ -3810,10 +3832,11 @@
         "sec:fsb04h"
       ],
       "assessment": "Separates continuous determinant weight from finite 1/33 root aliases and conjugation, and external helicity Chern data from the flat shared line. No phase/time or internal/external determinant identification is inferred.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04h": "4f96cf3aee6feab1c1454dfce1eb1815b6e73862f72fb37ee5c5a8c454253b69"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04i-20260912",
@@ -3828,10 +3851,11 @@
         "sec:fsb04i"
       ],
       "assessment": "Explains same-source determinant correspondence and physical SpinC parity, with the line-power countermodel. It is a conditional physical correspondence, not a rank-only theorem or selected endpoint.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04i": "0dda462ebf8862f46331ca5ecd97c4d13be52447bc03d4999cb67f8d5f0e238e"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04j-20260912",
@@ -3846,10 +3870,11 @@
         "sec:fsb04j"
       ],
       "assessment": "Explains associated-sheet descent as a sufficient strong route with cocycles, soldering and comparison data. The later framed route shows that this sufficient S3 route is not a necessary condition for every lawful continuation.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04j": "0ed26044b0b84bbaf5b757cdc761476af1fd50d834aaf0540cb64a28a8799aa6"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04k-20260912",
@@ -3864,10 +3889,11 @@
         "sec:fsb04k"
       ],
       "assessment": "Explains why ordered real QQ spectra cannot supply full S3 monodromy, and how a framed binary square-root route nevertheless supplies SpinC descent. Binary roots are distinguished from finite character aliases.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04k": "359988d1032db0ed4d8ed32f600dcc9cc0a95d8d0861d18a95480a91019e4f97"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04l-20260912",
@@ -3882,10 +3908,11 @@
         "sec:fsb04l"
       ],
       "assessment": "Explains complete rank-24 product-carrier factorization and cancellation of the two binary-root changes. Multiplicity C2 is not an extra temporal direction; the equivalence is conditional on the framed selected source.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04l": "9dbad2ea0dd63592d0129c4ae101b8303b88b0b7fe297ddca7ce2d6c46a94193"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04m-20260912",
@@ -3900,10 +3927,11 @@
         "sec:fsb04m"
       ],
       "assessment": "Explains root-neutral even-degree Hom/End interactions and odd compensators. Root neutrality or even parity does not establish a gauge/Lorentz scalar, a physical Majorana term or the signed action; positive repair is not substituted for that action.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04m": "22a5082dea20e7fa4b1e16a6e328e2e192c1b44d2fec2a2f029fccbd5431b4fd"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-q79_superconnection_04n-20260912",
@@ -3918,10 +3946,11 @@
         "sec:fsb04n"
       ],
       "assessment": "Explains intertwining of free Dirac/Green operators, CAR local and even nets, Hadamard states and corresponding GNS representations. It does not identify all states/spin structures or prove an interacting theory or preferred vacuum.",
-      "main_tex_lf_sha256": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb",
+      "main_tex_lf_sha256": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb",
       "result_hashes": {
         "q79_superconnection_04n": "90b3b1becb069bbccef91c88a45e007a1f77bd34080921bb1fa74bd02f17040f"
-      }
+      },
+      "context_rechecked_in": "editorial-reviews/2026-12-19"
     },
     {
       "id": "SPINOR-OWNER-gr_tt_support-20260912",

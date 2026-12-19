@@ -13,7 +13,7 @@ class EditorialImportTests(unittest.TestCase):
     def test_metadata_abstract_is_plain_text_and_release_unchanged(self):
         meta = json.loads((ROOT / "papers" / SM / "metadata.json").read_text())
         self.assertNotIn("\\", meta["abstract"])
-        self.assertEqual(meta["current_version"], "v5")
+        self.assertEqual(meta["current_version"], "v6")
         self.assertEqual(meta["latest_zenodo_release"]["version"], "v3")
         self.assertEqual(meta["latest_zenodo_release"]["doi"],
                          "10.5281/zenodo.21720135")
@@ -26,6 +26,23 @@ class EditorialImportTests(unittest.TestCase):
             self.assertEqual(current["latest_zenodo_release"]["version"], "v2")
             self.assertEqual(current["version_relation"], "current_source_newer_than_release")
             self.assertEqual(current["release_state"], "current_revised_tex")
+
+    def test_q79_working_editions_preserve_published_versions(self):
+        for paper, working, released in (
+            ("from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3", "v7", "v6"),
+            ("the-proto-spinor-conditional-spinorial-closure-and-the-973217d8", "v9", "v7"),
+            ("modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1", "v6", "v3"),
+            ("the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987", "v3", "v2"),
+        ):
+            with self.subTest(paper=paper):
+                folder = ROOT / "papers" / paper
+                meta = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
+                self.assertEqual(meta["current_version"], working)
+                self.assertEqual(meta["latest_zenodo_release"]["version"], released)
+                self.assertEqual(meta["version_relation"], "current_source_newer_than_release")
+                self.assertEqual(meta["release_state"], "current_revised_tex")
+                tex = (folder / "main.tex").read_text(encoding="utf-8")
+                self.assertIn("Version " + working[1:], tex.split(r"\begin{document}")[0])
 
     def test_explicit_incidence_correction(self):
         ranks = [3, 8, 8, 80, 3]

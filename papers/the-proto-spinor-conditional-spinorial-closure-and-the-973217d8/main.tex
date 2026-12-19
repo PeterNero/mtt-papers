@@ -4,7 +4,7 @@
 \title{The Proto-Spinor:\\
 Conditional Spinorial Closure and the q79 Interface}
 \author{Peter Nero}
-\date{September 2026\\Version 8}
+\date{December 2026\\Version 9}
 \newcommand{\frozenresult}[2]{\href{https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/#1/artifact.json}{#2}}
 
 \begin{document}
@@ -39,6 +39,16 @@ dimensionless spectra with masses. A nonflat same-endpoint HYM comparison,
 interacting physical action, and strict source-selected magnitudes remain
 distinct downstream problems.
 \end{abstract}
+
+\section*{Revision note for version 9}
+\addcontentsline{toc}{section}{Revision note for version 9}
+\begin{description}
+\item[Supersedes.] Version~8 of this paper.
+\item[Reason.] The trace data alone do not specify the orientation of the shift.
+\item[Resolution.] Fix the inverse shift in the response matrices and compare two positive profiles with the same instantaneous readings.
+\item[Retained result.] The fixed scalar center has dimension 96 in the 864-dimensional carrier.
+\item[Remaining boundary.] Profile motion requires a choice of state, metric and evolution parameter.
+\end{description}
 
 \section*{Revision note for version 8}
 \addcontentsline{toc}{section}{Revision note for version 8}
@@ -608,6 +618,20 @@ $ET=P_{\rm center}$. The Weyl-conjugation Laplacian has spectrum
 $0^1,3^4,6^4$, so its kernel canonically selects the scalar matrix, while
 its reduced Green operator retains the eight nonidentity response modes.
 
+Fix the orientation before computing the two rows. With indices modulo
+three, set $\omega=\exp(2\pi i/3)$, $Ze_j=\omega^j e_j$ and
+$X_-e_j=e_{j-1}$. The 02C response uses the inverse shift $X_-$.
+In the ordered frame $(p_0,Zp_0,Z^2p_0)$,
+$p_0=(1,1,1)^t/\sqrt{3}$, its matrices are
+\[
+ R_p=\begin{pmatrix}0&0&1\\1&1&0\\0&0&1\end{pmatrix},
+ \qquad R_s=\operatorname{diag}(0,-\bar\omega,-\omega).
+\]
+To express the same polynomial in the forward shift $X_+=X_-^{-1}$,
+interchange the coefficients of powers one and two for each clock
+power. Inverting the shift alone preserves the Laplacian and the two
+traces, so those checks cannot distinguish the two prescriptions.
+
 The selected phase and shift rows compress with coefficients $2/3$ and
 $1/3$, routed to $\{u,e\}$ and $\{d,\nu_D\}$ respectively. Their
 second-order Green Gram is
@@ -627,6 +651,40 @@ The two occurrences of $96$ must not be conflated:
 $P_{\rm center}$ is not the kernel projector of $D_{\rm fin}$; its
 compressed operator is full rank. The finite heat operator describes repair
 on this declared carrier, not a particle mass scale \cite{FSB02c}.
+
+\paragraph{What a moving profile would add.}
+The chosen center uses $B=I_3$. To test whether the readings alone
+would determine the next step if this choice were relaxed, consider
+$E_B\psi=B\otimes\psi$ with $B>0$ and $\operatorname{Tr}B^2=3$.
+For $0<r<3/2$ and $|\theta|<\pi/4$ take
+\[
+ B=\begin{pmatrix}x&0&0\\0&d&u\\0&u&d\end{pmatrix},
+ \quad x=\sqrt{3-2r},\quad
+ (d,u)=\sqrt r\,(\cos\theta,\sin\theta).
+\]
+Its eigenvalues $x,d+u,d-u$ are positive. Since $B^2$ has diagonal
+$(3-2r,r,r)$ and only the lower block can mix, the normalized readings
+$\operatorname{Tr}(B^2R_p)/2$ and $\operatorname{Tr}(B^2R_s)$ both
+equal $r$ for every angle.
+
+For a concrete conditional dynamics take half the sum of the squared
+distances from $B$ to its two Weyl conjugates in the stated trace metric,
+plus $cr$ with fixed $c\geq0$. The clock and cyclic shift in this frame
+give, by multiplication and differentiation respectively,
+\[
+ {\cal E}=\frac{(x-d)^2+5u^2}{3}+cr,\qquad
+ \|dB\|^2=\frac{dr^2}{2r(3-2r)}+\frac{2r}{3}\,d\theta^2 .
+\]
+On this family negative gradient evolution gives
+$\dot r=-2r(3-2r)\partial_r{\cal E}$ and
+$\dot\theta=-(4\cos\theta+x/\sqrt r)\sin\theta$.
+Thus $\theta=0$ is invariant. At $r=1$, subtracting the radial
+velocity there from the velocity at
+$(\cos\theta,\sin\theta)=(4/5,3/5)$ gives $-62/75$ for every $c$.
+Equal instantaneous readings therefore fail to determine even the
+initial velocity on this larger domain. The angle describes a choice
+of embedding. This test neither adds a second weak doublet to the
+fixed construction nor identifies stabilization time with physical time.
 
 \section{What the continuum construction actually requires}
 \label{sec:continuum-compiler}

@@ -36,7 +36,7 @@
 \title{\Large\bf From Modal Triplet Theory to Noncommutative Geometry:
 A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier}
 \author{Peter Nero}
-\date{July 2026, Version 6}
+\date{December 2026, Version 7}
 
 \begin{document}
 \maketitle
@@ -55,8 +55,9 @@ faithful group
   (SU(3)\times SU(2)\times U(1)_Y)/\mathbb{Z}_6
 \]
 are obtained; and the finite real-even triple is completed at profile tier by
-the additional neutral complex summand $\CN$.  Direct enumeration of all
-$676$ finite one-form basis pairs gives a raw rank-twelve scalar space,
+the additional neutral complex summand $\CN$.  Enlarging the $676$ ordered
+one-form generators by their imaginary multiples before Hermitian
+completion gives a real rank-twelve scalar space,
 consisting of three Higgs-doublet modules.  The selected q79/proto-spinor
 alignment projector has rank four and leaves one complex Higgs doublet.  These
 are finite, reproducible results, but the entries of $\DF$ remain profile
@@ -75,6 +76,16 @@ Thus MTT currently supplies a typed almost-commutative profile encoding with
 an executed finite factor, not a first-principles derivation of NCG or a
 no-knob derivation of the Standard Model.
 \end{abstract}
+
+\section*{Version 7 Revision Note}
+\addcontentsline{toc}{section}{Version 7 Revision Note}
+\begin{description}
+\item[Supersedes.] Version~6 of this paper.
+\item[Reason.] The coefficient field in the finite one-form calculation was implicit.
+\item[Resolution.] Compute the real span and the enlarged span separately, then identify the smallest weak-invariant space containing the given seed.
+\item[Retained result.] The enlarged calculation has twelve real scalar directions. The selected doublet has four.
+\item[Remaining boundary.] The orbit calculation does not determine the evolution of fields outside the doublet.
+\end{description}
 
 \section*{Version 6 Revision Note}
 \addcontentsline{toc}{section}{Version 6 Revision Note}
@@ -109,7 +120,7 @@ transport, and a same-source physical q79 continuum realization remain open.
 \end{description}
 
 \tableofcontents
-\newpage
+\medskip
 
 \section{Status and logical scope}
 
@@ -153,8 +164,8 @@ The representation and finite axioms are exact
 finite calculations; physical entries of $\DF$ use the accepted profile.
 
 \noindent\textbf{Mixed scalar sector.}
-The one-form enumeration and rank statements are
-finite calculations; the Yukawa traces use profile $\DF$.
+The finite scalar ranks depend on the coefficient space of the one-forms.
+The Yukawa traces use the supplied profile $\DF$.
 
 \noindent\textbf{Exact finite fluctuation spectra.}
 The representation-theoretic one-loop coefficient vector and all ten
@@ -178,9 +189,9 @@ system.  The algebra $\AF$ lists the internal observables, the Hilbert space
 $\HF$ lists the fermionic states on which they act, and the matrix $\DF$
 connects states of opposite chirality.  The commutator $[\DF,a]$ measures how
 an internal observable $a$ changes across those connections.  Linear
-combinations of terms $a[\DF,b]$ are the finite one-forms; after the standard
-reality completion they are the possible scalar and gauge fluctuations of
-the supplied finite geometry.
+combinations of terms $a[\DF,b]$ give finite one-forms. The choice of
+real or complex coefficients before Hermitian completion changes which
+scalar fluctuations occur.
 
 In the present construction one family has sixteen chiral particle states.
 Three families give forty-eight, and adjoining the charge-conjugate states
@@ -194,7 +205,7 @@ mass matrices; numerically they remain profile data in this paper.
 
 This picture also explains the Higgs calculation.  Enumerating all
 $a[\DF,b]$ asks which scalar bridges the finite algebra permits.  The
-unrestricted completed triple permits three real rank-four modules, or three
+enlarged coefficient space permits three real rank-four modules, or three
 complex weak doublets.  The selected q79/proto-spinor alignment projector
 retains one rank-four module and removes the other eight real scalar
 directions.  The later ten spectrum rows ask a different question: what are
@@ -424,20 +435,22 @@ part of the A49 contract and is not changed by the algebraic checks.
 
 \section{Finite one-forms and the Higgs sector}
 
-For the completed finite triple, define
+For each of the $26\times26=676$ ordered real-algebra basis pairs put
+$F_{ab}=\rho(a)[\DF,\rho(b)]$. The two coefficient conventions are
 \[
- \Omega_{\DF}^{1}(\AF)
-   =\operatorname{span}\{\rho(a)[\DF,\rho(b)]:a,b\in\AF\}.
+ \Omega^1_{\DF,\mathbb R}=\operatorname{span}_{\mathbb R}\{F_{ab}\},
+ \qquad
+ \Omega^1_{\DF,\CC}=\Omega^1_{\DF,\mathbb R}+i\Omega^1_{\DF,\mathbb R}.
 \]
-The A51 calculation evaluates all $26\times26=676$ real-algebra basis pairs
-and then imposes self-adjoint real fluctuations
-\[
- A_{\mathrm{real}}=A+J_FAJ_F^{-1}.
-\]
+The enlarged calculation (A51) uses the second convention. Hermitian
+completion then supplies both $F+F^*$ and $i(F-F^*)$. Each resulting
+$A$ gives $A_{\mathrm{real}}=A+J_FAJ_F^{-1}$. Multiplication by $i$
+after completion would generally destroy self-adjointness.
 
 \begin{proposition}[Raw scalar multiplicity and selected projection]
 \label{prop:higgs}
-The unrestricted real fluctuation space has real rank $12$ and decomposes
+The real-only calculation gives eight real scalar directions. The enlarged
+calculation gives twelve and decomposes
 into three rank-four scalar-doublet modules,
 \[
  H_{\mathrm{up}},\qquad
@@ -451,9 +464,36 @@ one-Higgs Standard Model.  The selected q79/proto-spinor alignment rule
  H_{\mathrm{down}}=H_{\mathrm{charged\ lepton}}
    =-\epsilon\overline{H}
 \]
-defines a self-adjoint idempotent rank-four submodule and removes the eight
-unwanted real scalar directions.
+defines a real rank-four subspace. Its orthogonal projector has an
+eight-dimensional kernel in the enlarged space.
 \end{proposition}
+
+\begin{proof}
+Factor out the fixed nonzero family matrices in the right-to-left blocks
+and write the remaining columns as $(U,D,N)\in(\CC^2)^3$. Here $D$
+serves both down quarks and charged leptons. Write
+$Th=(-\bar h_2,\bar h_1)^t=-\epsilon\bar h$, so $T^2=-I$.
+The weak quaternion matrices commute with $T$, as do their adjoints.
+The two quark singlet characters are complex conjugates and the seed
+columns are $e_1,e_2=Te_1$. Thus $T$ intertwines the two blocks of
+$F+F^*$, giving $D=TU$. The independent neutral character imposes no
+such relation. Indeed take $a$ supported on the weak summand with
+quaternion columns $(v,Tv)$ and take $b$ successively the idempotents
+of $\CC$ and $\CN$. The two Hermitian generators give
+$(v,Tv,0)$ and $(0,0,v)$. Hence the real span is exactly
+$\{(U,TU,N)\}$.
+
+For the first idempotent the extra generator $i(F-F^*)$ gives
+$(iv,iTv,0)=(iv,-T(iv),0)$. The graphs of $T$ and $-T$ are
+complementary over $\mathbb R$ since $T$ is invertible. This frees
+both quark columns and gives all twelve directions.
+
+Finally the common weak orbit of $(e_1,e_2,e_1)$ consists of
+$(h,Th,h)$ for unit $h$, since $(h,Th)$ runs through $SU(2)$.
+Its real span is the smallest real weak-invariant subspace containing
+that seed. For $Lh=(h,Th,h)$ the real Euclidean adjoint satisfies
+$L^*L=3I$, so $LL^*/3$ is the claimed orthogonal projector.
+\end{proof}
 
 The finite execution reports inclusion residual
 $6.152\times10^{-15}$ in its floating-point realization.  The surviving
@@ -777,7 +817,7 @@ also derives the one-loop representation coefficients and closes all ten
 finite internal spectrum rows.  The same analysis identifies exact
 obstructions: the qutrit algebra cannot simply be renamed as the Standard
 Model algebra, the uncompleted three-summand finite triple fails orientation
-and duality, the raw fluctuation space has three doublets, the normalized
+and duality, the enlarged fluctuation space has three doublets, the normalized
 finite spectra cannot generate nonuniversal thresholds, and a single
 universal spectral normalization fails on the selected pure-SM running
 branch.  What remains is not ``derive NCG again.''  It is to source the

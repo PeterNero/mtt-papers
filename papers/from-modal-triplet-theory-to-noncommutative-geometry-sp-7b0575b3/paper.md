@@ -4,22 +4,39 @@ abstract: |
   ``` math
   (SU(3)\times SU(2)\times U(1)_Y)/\mathbb{Z}_6
   ```
-  are obtained; and the finite real-even triple is completed at profile tier by the additional neutral complex summand $`\mathbb{C}_{N}`$. Direct enumeration of all $`676`$ finite one-form basis pairs gives a raw rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of $`D_{F}`$ remain profile data. The selected representation also derives the one-loop coefficient vector $`(41/10,-19/6,-7)`$, and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains $`1.046656046`$. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.
+  are obtained; and the finite real-even triple is completed at profile tier by the additional neutral complex summand $`\mathbb{C}_{N}`$. Enlarging the $`676`$ ordered one-form generators by their imaginary multiples before Hermitian completion gives a real rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of $`D_{F}`$ remain profile data. The selected representation also derives the one-loop coefficient vector $`(41/10,-19/6,-7)`$, and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. Their normalized nonzero spectral shape is universal, however, so they do not generate the missing nonuniversal gauge thresholds. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: the best common-scale coupling ratio remains $`1.046656046`$. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model.
 author:
 - Peter Nero
 bibliography:
 - main.bib
-current_version: v6
-date: July 2026, Version 6
-generated_from_main_tex_sha256: 0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387
+current_version: v7
+date: December 2026, Version 7
+generated_from_main_tex_sha256: aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a
 paper_id: from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3
-release_state: zenodo_released
+release_state: current_revised_tex
 released_version: v6
 title: "**From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier**"
 zenodo_doi: 10.5281/zenodo.21717774
 zenodo_record_id: 21717774
 zenodo_url: "https://zenodo.org/records/21717774"
 ---
+
+# Version 7 Revision Note
+
+Supersedes.
+Version 6 of this paper.
+
+Reason.
+The coefficient field in the finite one-form calculation was implicit.
+
+Resolution.
+Compute the real span and the enlarged span separately, then identify the smallest weak-invariant space containing the given seed.
+
+Retained result.
+The enlarged calculation has twelve real scalar directions. The selected doublet has four.
+
+Remaining boundary.
+The orbit calculation does not determine the evolution of fields outside the doublet.
 
 # Version 6 Revision Note
 
@@ -70,7 +87,7 @@ They are not interchangeable. In particular, a projector is not an algebra, a sp
 
 **Mixed finite triple.** The representation and finite axioms are exact finite calculations; physical entries of $`D_{F}`$ use the accepted profile.
 
-**Mixed scalar sector.** The one-form enumeration and rank statements are finite calculations; the Yukawa traces use profile $`D_{F}`$.
+**Mixed scalar sector.** The finite scalar ranks depend on the coefficient space of the one-forms. The Yukawa traces use the supplied profile $`D_{F}`$.
 
 **Exact finite fluctuation spectra.** The representation-theoretic one-loop coefficient vector and all ten matter, scalar, and gauge/ghost internal spectrum rows are exact finite calculations. Their universal normalized shape is also an exact obstruction to using these rows alone as nonuniversal gauge thresholds.
 
@@ -80,11 +97,11 @@ They are not interchangeable. In particular, a projector is not an algebra, a sp
 
 ## A concrete picture of the finite construction
 
-A finite spectral triple may be read as a small, structured quantum-mechanical system. The algebra $`\mathcal{A}_{F}`$ lists the internal observables, the Hilbert space $`\mathcal{H}_{F}`$ lists the fermionic states on which they act, and the matrix $`D_{F}`$ connects states of opposite chirality. The commutator $`[D_{F},a]`$ measures how an internal observable $`a`$ changes across those connections. Linear combinations of terms $`a[D_{F},b]`$ are the finite one-forms; after the standard reality completion they are the possible scalar and gauge fluctuations of the supplied finite geometry.
+A finite spectral triple may be read as a small, structured quantum-mechanical system. The algebra $`\mathcal{A}_{F}`$ lists the internal observables, the Hilbert space $`\mathcal{H}_{F}`$ lists the fermionic states on which they act, and the matrix $`D_{F}`$ connects states of opposite chirality. The commutator $`[D_{F},a]`$ measures how an internal observable $`a`$ changes across those connections. Linear combinations of terms $`a[D_{F},b]`$ give finite one-forms. The choice of real or complex coefficients before Hermitian completion changes which scalar fluctuations occur.
 
 In the present construction one family has sixteen chiral particle states. Three families give forty-eight, and adjoining the charge-conjugate states gives the $`96`$-dimensional space on which the completed real-even triple acts. For example, the weak doublet $`Q=(u_L,d_L)`$ carries the quaternionic $`SU(2)`$ action, its three color copies carry the $`M_3(\mathbb{C})`$ action, and its abelian charge comes from the selected anomaly-free complex phase. Entries of $`D_{F}`$ connect these left-handed states to the corresponding right-handed singlets. Algebraically those entries have the role of Yukawa and neutral mass matrices; numerically they remain profile data in this paper.
 
-This picture also explains the Higgs calculation. Enumerating all $`a[D_{F},b]`$ asks which scalar bridges the finite algebra permits. The unrestricted completed triple permits three real rank-four modules, or three complex weak doublets. The selected q79/proto-spinor alignment projector retains one rank-four module and removes the other eight real scalar directions. The later ten spectrum rows ask a different question: what are the eigenvalues of the selected finite heat operators in the seven matter/scalar and three gauge/ghost sectors? They certify the internal finite shape; they are not yet physical spacetime masses or continuum thresholds.
+This picture also explains the Higgs calculation. Enumerating all $`a[D_{F},b]`$ asks which scalar bridges the finite algebra permits. The enlarged coefficient space permits three real rank-four modules, or three complex weak doublets. The selected q79/proto-spinor alignment projector retains one rank-four module and removes the other eight real scalar directions. The later ten spectrum rows ask a different question: what are the eigenvalues of the selected finite heat operators in the seven matter/scalar and three gauge/ghost sectors? They certify the internal finite shape; they are not yet physical spacetime masses or continuum thresholds.
 
 # The spectral-triple contract
 
@@ -265,19 +282,17 @@ The cubic anomaly vanishes on the same line, whereas an independent $`\mathbb{C}
 
 # Finite one-forms and the Higgs sector
 
-For the completed finite triple, define
+For each of the $`26\times26=676`$ ordered real-algebra basis pairs put $`F_{ab}=\rho(a)[D_{F},\rho(b)]`$. The two coefficient conventions are
 ``` math
-\Omega_{D_{F}}^{1}(\mathcal{A}_{F})
-   =\operatorname{span}\{\rho(a)[D_{F},\rho(b)]:a,b\in\mathcal{A}_{F}\}.
+\Omega^1_{D_{F},\mathbb R}=\operatorname{span}_{\mathbb R}\{F_{ab}\},
+ \qquad
+ \Omega^1_{D_{F},\mathbb{C}}=\Omega^1_{D_{F},\mathbb R}+i\Omega^1_{D_{F},\mathbb R}.
 ```
-The A51 calculation evaluates all $`26\times26=676`$ real-algebra basis pairs and then imposes self-adjoint real fluctuations
-``` math
-A_{\mathrm{real}}=A+J_FAJ_F^{-1}.
-```
+The enlarged calculation (A51) uses the second convention. Hermitian completion then supplies both $`F+F^*`$ and $`i(F-F^*)`$. Each resulting $`A`$ gives $`A_{\mathrm{real}}=A+J_FAJ_F^{-1}`$. Multiplication by $`i`$ after completion would generally destroy self-adjointness.
 
 <div id="prop:higgs" class="proposition">
 
-**Proposition 7** (Raw scalar multiplicity and selected projection). *The unrestricted real fluctuation space has real rank $`12`$ and decomposes into three rank-four scalar-doublet modules,
+**Proposition 7** (Raw scalar multiplicity and selected projection). *The real-only calculation gives eight real scalar directions. The enlarged calculation gives twelve and decomposes into three rank-four scalar-doublet modules,
 ``` math
 H_{\mathrm{up}},\qquad
  H_{\mathrm{down/charged\ lepton}},\qquad
@@ -289,7 +304,17 @@ H_{\mathrm{up}}=H_{\mathrm{neutrino}}=H,\qquad
  H_{\mathrm{down}}=H_{\mathrm{charged\ lepton}}
    =-\epsilon\overline{H}
 ```
-defines a self-adjoint idempotent rank-four submodule and removes the eight unwanted real scalar directions.*
+defines a real rank-four subspace. Its orthogonal projector has an eight-dimensional kernel in the enlarged space.*
+
+</div>
+
+<div class="proof">
+
+*Proof.* Factor out the fixed nonzero family matrices in the right-to-left blocks and write the remaining columns as $`(U,D,N)\in(\mathbb{C}^2)^3`$. Here $`D`$ serves both down quarks and charged leptons. Write $`Th=(-\bar h_2,\bar h_1)^t=-\epsilon\bar h`$, so $`T^2=-I`$. The weak quaternion matrices commute with $`T`$, as do their adjoints. The two quark singlet characters are complex conjugates and the seed columns are $`e_1,e_2=Te_1`$. Thus $`T`$ intertwines the two blocks of $`F+F^*`$, giving $`D=TU`$. The independent neutral character imposes no such relation. Indeed take $`a`$ supported on the weak summand with quaternion columns $`(v,Tv)`$ and take $`b`$ successively the idempotents of $`\mathbb{C}`$ and $`\mathbb{C}_{N}`$. The two Hermitian generators give $`(v,Tv,0)`$ and $`(0,0,v)`$. Hence the real span is exactly $`\{(U,TU,N)\}`$.
+
+For the first idempotent the extra generator $`i(F-F^*)`$ gives $`(iv,iTv,0)=(iv,-T(iv),0)`$. The graphs of $`T`$ and $`-T`$ are complementary over $`\mathbb R`$ since $`T`$ is invertible. This frees both quark columns and gives all twelve directions.
+
+Finally the common weak orbit of $`(e_1,e_2,e_1)`$ consists of $`(h,Th,h)`$ for unit $`h`$, since $`(h,Th)`$ runs through $`SU(2)`$. Its real span is the smallest real weak-invariant subspace containing that seed. For $`Lh=(h,Th,h)`$ the real Euclidean adjoint satisfies $`L^*L=3I`$, so $`LL^*/3`$ is the claimed orthogonal projector. ◻
 
 </div>
 
@@ -539,7 +564,7 @@ The next strict mathematical exits are:
 
 # Conclusion
 
-The corrected result is narrower than v3 and materially stronger than a disclaimer. MTT now has an executed finite almost-commutative profile encoding: the family and gauge carriers are correctly typed, the finite real-even triple is completed, the anomaly-free circle and global gauge group are explicit, and the finite one-form calculation explains why a selected projector is needed to obtain one Higgs doublet. The gauge-fixed complex now also derives the one-loop representation coefficients and closes all ten finite internal spectrum rows. The same analysis identifies exact obstructions: the qutrit algebra cannot simply be renamed as the Standard Model algebra, the uncompleted three-summand finite triple fails orientation and duality, the raw fluctuation space has three doublets, the normalized finite spectra cannot generate nonuniversal thresholds, and a single universal spectral normalization fails on the selected pure-SM running branch. What remains is not “derive NCG again.” It is to source the Euclidean/Lorentzian bridge, finite values, physical threshold operator, overlap metric, and spectral moments from one physical MTT geometry.
+The corrected result is narrower than v3 and materially stronger than a disclaimer. MTT now has an executed finite almost-commutative profile encoding: the family and gauge carriers are correctly typed, the finite real-even triple is completed, the anomaly-free circle and global gauge group are explicit, and the finite one-form calculation explains why a selected projector is needed to obtain one Higgs doublet. The gauge-fixed complex now also derives the one-loop representation coefficients and closes all ten finite internal spectrum rows. The same analysis identifies exact obstructions: the qutrit algebra cannot simply be renamed as the Standard Model algebra, the uncompleted three-summand finite triple fails orientation and duality, the enlarged fluctuation space has three doublets, the normalized finite spectra cannot generate nonuniversal thresholds, and a single universal spectral normalization fails on the selected pure-SM running branch. What remains is not “derive NCG again.” It is to source the Euclidean/Lorentzian bridge, finite values, physical threshold operator, overlap metric, and spectral moments from one physical MTT geometry.
 
 <!-- BEGIN MTT MANAGED COMPUTATIONAL EVIDENCE -->
 # Computational Evidence and Reproducibility

@@ -5,8 +5,8 @@
   ],
   "canonical_markdown": "paper.md",
   "canonical_tex": "main.tex",
-  "current_version": "v2",
-  "date": "July 2026, Version 2",
+  "current_version": "v3",
+  "date": "December 2026, Version 3",
   "latest_zenodo_release": {
     "concept_doi": "10.5281/zenodo.18261749",
     "created": "2026-07-31T09:41:33.827309+00:00",
@@ -32,10 +32,10 @@
     "updated": "2026-07-31T09:41:34.112398+00:00",
     "version": "v2"
   },
-  "main_tex_sha256": "55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287",
+  "main_tex_sha256": "a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981",
   "paper_id": "the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987",
-  "paper_md_sha256": "639e52259d6c8d533c367563a8e262042858e6054c3ab118946f8aacac3a27ce",
-  "release_state": "zenodo_released",
+  "paper_md_sha256": "5af431d54734c8abba2b88fb49b64cb5deace02ce2cefb5feafbdb180979ce39",
+  "release_state": "current_revised_tex",
   "result_refs": [
     "finite_inner_fluctuation",
     "native_gauge_group",
@@ -46,16 +46,16 @@
   ],
   "revision": {
     "revision_evidence_path": "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/REVISION_AUDIT.md",
-    "revision_evidence_sha256": "63cc43824547c30cd1be423399dbabad6f1a0f751c29de10de86cfe7fc6ca29e",
+    "revision_evidence_sha256": "93db7d1238a1529c962b91ab81718ec92e3a0a5ff0c921b86f35fae60ac1b1e1",
     "selected_revision": true,
     "superseded_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/The_Spectral_Action_as_a_Shadow_of_Coherent_Fixed_Point_Geometry"
   },
   "schema": "mtt.paper.v1",
   "source_files": [
     {
-      "bytes": 29258,
+      "bytes": 32371,
       "path": "main.tex",
-      "sha256": "55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287"
+      "sha256": "a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981"
     },
     {
       "bytes": 3784,
@@ -66,9 +66,9 @@
   "source_provenance": {
     "legacy_source_path": "15 Discrete & Spectral & Operator Geometric Theories/_work/The_Spectral_Action_as_a_Shadow_of_Coherent_Fixed_Point_Geometry"
   },
-  "source_tree_sha256": "b2f2bce1876736985f58f1a6cb3f8e933be0f4a730a8869c65d27b9d538af5a7",
+  "source_tree_sha256": "51c78633c251954e9651513dea71002f86b6c73b47c2cae35e92849d74580a69",
   "title": "The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry A source contract between Modal Triplet Theory and almost-commutative geometry",
-  "version_relation": "matches_latest_release",
+  "version_relation": "current_source_newer_than_release",
   "zenodo_releases": [
     {
       "concept_doi": "10.5281/zenodo.18261749",
