@@ -1421,24 +1421,24 @@
       "sha256_lf": "ee401d91466d07ecfde9b68acd198e3081df96324d1832f39b3ff698f1a6c620"
     },
     "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/REVISION_AUDIT.md": {
-      "bytes_lf": 9129,
-      "sha256_lf": "cb4e02320b5caf3816240ed7f04d20559e4d5257d5704c4006cf9fd3b4a5f7f6"
+      "bytes_lf": 9951,
+      "sha256_lf": "38adf1f9d4c901dc91ee923972db1f291c8b81bf743c746c6b446dd16f0848a3"
     },
     "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/main.bib": {
       "bytes_lf": 2504,
       "sha256_lf": "b81a2043d3e0bc78cb45c708eda8301abf4ff23222727b8b99c614d6dc8330f9"
     },
     "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/main.tex": {
-      "bytes_lf": 32247,
-      "sha256_lf": "0a4d115442f13897102321d989943e5a6d7479fc5b2984695c918fd9e0430387"
+      "bytes_lf": 34625,
+      "sha256_lf": "aa852d999d07d0ee6614bdef9cec9909bf604a3aa79d8d8938bdf6efa380897a"
     },
     "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/metadata.json": {
-      "bytes_lf": 8811,
-      "sha256_lf": "630839a9506b8a8561421216c6b7bf5a8a5bf7d3c9b4fd2e924d151994c8c6b2"
+      "bytes_lf": 9008,
+      "sha256_lf": "4f1d4473ca62f5c05fd544f51be894a547cec20e28476c2c79ed4d7a3dcdcb46"
     },
     "papers/from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3/paper.md": {
-      "bytes_lf": 32142,
-      "sha256_lf": "77fa4bc0d98b9561002549a2dd83db23029a1fa2d9cc8031a14239b5688265ab"
+      "bytes_lf": 34489,
+      "sha256_lf": "44255b85032bcea83ab79eb8835c5033fce3b23e65d25e201c8ab91eabc20407"
     },
     "papers/gauge-fixing-as-admissible-section-selection-in-modal-t-459e029d/RESEARCH_INTEGRATION.md": {
       "bytes_lf": 706,
@@ -2178,23 +2178,23 @@
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/RESEARCH_INTEGRATION.md": {
       "bytes_lf": 37993,
-      "sha256_lf": "04d92a95a6c1acbb14d9ebe94962030bd94248c0f4f3f090d0e0d0a5b6597711"
+      "sha256_lf": "59876e0891281ee27a1d830ceb9efd1700b423db99adfcdf3a6deff3bf841f3f"
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/REVISION_AUDIT.md": {
-      "bytes_lf": 11716,
-      "sha256_lf": "dcd50fb15d1d719873436b563d4a3c2ba8cdffee7be07f8ccddf5bc0b8de63f2"
+      "bytes_lf": 12560,
+      "sha256_lf": "d9d7ec8c845cb608b88780d64857c6ce9db585158f6f83846ca6cd2f12618072"
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/main.tex": {
-      "bytes_lf": 51539,
-      "sha256_lf": "4b66c1482bfe0657ac45807d8beef051cd19c90e46162b187bf5ad9d9ce241af"
+      "bytes_lf": 53612,
+      "sha256_lf": "9402315f8eec0af9b7f8adf083244bff7c22e4a6dfae4b6ce7d58e3b5e76f85a"
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/metadata.json": {
-      "bytes_lf": 7526,
-      "sha256_lf": "29eefedd175d63b2aac2419f92c79217a7adbb9e9a4bf762d204fa2191bb1030"
+      "bytes_lf": 7518,
+      "sha256_lf": "cdfc0ad50c693bf73f2eff5a78981c5d1afba9c416705e56f139015e3e13a4ca"
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/paper.md": {
-      "bytes_lf": 50177,
-      "sha256_lf": "009d6a04cb8b9e9f47c60020f3598ed22fde79b1ab7c6eb5d2a213acb4c3591f"
+      "bytes_lf": 52210,
+      "sha256_lf": "c31a2921e4ca6fe3218cd0cb15369055190ebb25271176e99a920b3b30d7029e"
     },
     "papers/modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1/series.sty": {
       "bytes_lf": 3723,
@@ -3177,24 +3177,24 @@
       "sha256_lf": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/RESEARCH_INTEGRATION.md": {
-      "bytes_lf": 33975,
-      "sha256_lf": "31a25b19a28d911100b4307aede246b1a6bf14dcd719982d29ce0e98d5bf85a8"
+      "bytes_lf": 33946,
+      "sha256_lf": "81892786e499281863f3bf5604b4f72514e05192c9d5d52c287d3f1f4dd52383"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/REVISION_AUDIT.md": {
-      "bytes_lf": 5592,
-      "sha256_lf": "c423bc34dc8355b8f164d55a3ca17f8c3132595d85c5cb611558a945bb6e4692"
+      "bytes_lf": 6419,
+      "sha256_lf": "bda8df920fd4995332bfe9ee599884a64b0a17fbceb5657518b628c6db8e6c37"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/main.tex": {
-      "bytes_lf": 67701,
-      "sha256_lf": "da3d52bb8077cfebaf1806a3e311565d62d0bad85c506cf1017a81b192cbb8eb"
+      "bytes_lf": 70569,
+      "sha256_lf": "5766293ce7a21f64380afcd396ca3bd698fd7cf1ec3177327e65fdc67a8e40fb"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/metadata.json": {
-      "bytes_lf": 8672,
-      "sha256_lf": "6e6b506427a9048e2ae0951bfa919750e842981b7b4962630abf23c9f12301ce"
+      "bytes_lf": 8671,
+      "sha256_lf": "8d370c4a8c09dde9cd6626a8f5c0a536bf8c726a6c0fd57febe69f356b764455"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/paper.md": {
-      "bytes_lf": 72495,
-      "sha256_lf": "0418e69113bf16cb8d4a070fa6d6164bde6f2b3f3a4e3373b85b9bd299166268"
+      "bytes_lf": 75296,
+      "sha256_lf": "cf4636674c173cb16debdf4217f7cf676039d27deaf563a1d59c139a59b07647"
     },
     "papers/the-proto-spinor-conditional-spinorial-closure-and-the-973217d8/series.sty": {
       "bytes_lf": 3819,
@@ -3205,20 +3205,20 @@
       "sha256_lf": "cf2360e6d650f1b423164586761c051fed8d2bf0b402a8cd459423f6030e3144"
     },
     "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/REVISION_AUDIT.md": {
-      "bytes_lf": 5417,
-      "sha256_lf": "63cc43824547c30cd1be423399dbabad6f1a0f751c29de10de86cfe7fc6ca29e"
+      "bytes_lf": 6254,
+      "sha256_lf": "93db7d1238a1529c962b91ab81718ec92e3a0a5ff0c921b86f35fae60ac1b1e1"
     },
     "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/main.tex": {
-      "bytes_lf": 29258,
-      "sha256_lf": "55b231ec665734cffeca194165e41646d642988f7ce5fdc8cae10234932b9287"
+      "bytes_lf": 32371,
+      "sha256_lf": "a10ffe1b238c890e4ce41c3a552491f147542bf9511cc548d74239bf26bcc981"
     },
     "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/metadata.json": {
-      "bytes_lf": 6191,
-      "sha256_lf": "8e1b7bea38ad598df3cdfefdcbc46d810aaff9171ab62bf7281a9857c67ccf72"
+      "bytes_lf": 6210,
+      "sha256_lf": "0c71548606b1f764b21e0faf21362750f652fede2b46f3f242576aa8fff01125"
     },
     "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/paper.md": {
-      "bytes_lf": 29364,
-      "sha256_lf": "639e52259d6c8d533c367563a8e262042858e6054c3ab118946f8aacac3a27ce"
+      "bytes_lf": 32423,
+      "sha256_lf": "5af431d54734c8abba2b88fb49b64cb5deace02ce2cefb5feafbdb180979ce39"
     },
     "papers/the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987/series.sty": {
       "bytes_lf": 3784,
@@ -3719,5 +3719,5 @@
   },
   "normalization": "CRLF and CR converted to LF; all other bytes preserved",
   "schema": "mtt.portable-text-hashes.v1",
-  "source_ref": "6c8515bca41923690388e0d1cacb759c09a943f7"
+  "source_ref": "661dc859fd70aa1fb7e433a76222d5803fe2f5dd"
 }
