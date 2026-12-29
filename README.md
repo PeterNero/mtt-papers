@@ -1,12 +1,27 @@
 # Modal Triplet Theory Papers
 
-This is the canonical source repository for the Modal Triplet Theory paper
-corpus. Papers are stored in one flat namespace under `papers/`; the former
-numbered topic groups are not part of the repository model.
+## 29 December 2026: 43 revised preprints
+
+Use the [edition index](releases/2026-12-29/README.md) for the papers in
+this release. It links the exact Zenodo versions, PDFs, TeX sources and
+readable text. For these titles, the dated editions supersede the versions
+in the original flat catalogue.
+
+[Full Q79, manuscript 11](releases/2026-12-29/056/main.pdf) asks whether a
+second particle can detect a change left by an earlier encounter. The
+calculation distinguishes a material response from a comparison that moves
+with the geometry. It does not show which one nature selects. See the
+[four arithmetic checks](releases/2026-12-29/checks/README.md) and
+[proof inventory](releases/2026-12-29/145/main.pdf) for the scope of the tests.
+
+## Original catalogue
+
+The original catalogue uses one flat namespace under `papers/`. The former
+numbered topic groups are not part of that model.
 
 Each paper directory contains:
 
-- the complete current TeX source project, with `main.tex` as entry point;
+- the TeX source for that catalogue edition, with `main.tex` as entry point;
 - `paper.md`, generated from that exact TeX entry point with Pandoc;
 - `metadata.json`, including version, hashes, migration lineage and Zenodo data;
 - source-side bibliography, style and media files required by the project.
