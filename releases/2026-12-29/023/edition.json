@@ -1,0 +1,30 @@
+{
+  "id": "coherent-sector-universality-and-controlled-truncation-0ccddc56",
+  "number": 23,
+  "title": "Coherent-Sector Reduction in Modal Triplet Theory: Feshbach Control, Projector Stability, and Local Universality",
+  "version": "v5",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25500328",
+  "concept_doi": "10.5281/zenodo.18261353",
+  "pages": 15,
+  "description": "A spectral gap alone does not control truncation to a coherent sector. We specify the retained subspace, the full closed operator and its block domains, the spectral parameter, the complementary resolvent and the norm used for comparison. An exact spectral projector of the same self-adjoint operator reduces it. A nonzero correction requires another choice of subspace, for instance the spectral space of a reference operator. For such a choice we derive the Feshbach–Schur reduction and its inverse formula, estimate the self-energy by the two coupling norms and the complementary resolvent, and give a local perturbation bound with all block variations explicit. A two-mode example illustrates the correction. A two-contact calculation on a fixed finite geometry exhibits a nonzero elastic return missed by an intermediate projection even when the projected first contact vanishes. We also give Riesz projector stability conditions and a certificate format for checking reductions. The bounds are local: resolvent control need not be uniform in time, and stronger graph or form norms and the choice of physical clock require separate input.",
+  "references": [
+    "Sergey Bravyi, David P. DiVincenzo, and Daniel Loss. Schrieffer–wolff transformation for quantum many-body systems. Annals of Physics, 326(10):2793–2826, 2011.",
+    "Chandler Davis and W. M. Kahan. The rotation of eigenvectors by a perturbation. iii. SIAM Journal on Numerical Analysis, 7(1):1–46, 1970.",
+    "Herman Feshbach. A unified theory of nuclear reactions. ii. Annals of Physics, 19(2):287–313, 1962.",
+    "Marcel Griesemer and David Hasler. On the smooth feshbach–schur map. Journal of Functional Analysis, 254(9):2329–2335, 2008.",
+    "Tosio Kato. Perturbation Theory for Linear Operators. Classics in Mathematics. Springer, Berlin, 1995.",
+    "Peter Nero. Coherence capacity in modal triplet theory: Normalized margins, metric clearance, and the invariance class, 2026. Version 4.",
+    "Peter Nero. Modal triplet theory: Foundations, 2026. Version 9.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468.",
+    "Michael Reed and Barry Simon. Methods of Modern Mathematical Physics. I: Functional Analysis. Academic Press, New York, revised and enlarged edition, 1980."
+  ],
+  "summary": "Adds a finite two-contact diagnostic that distinguishes an intermediate projection from an exact transfer.",
+  "source_sha256": {
+    "main.bib": "0658abdb941e1074e3d624255d2ec486a515622b5987e0f53e87ec94dbe53e11",
+    "main.tex": "82187327c896681ab79bcb0814ddacbc758e3e3910e628553427ebc607922222"
+  },
+  "pdf_sha256": "f81683a8c7411d8143d6875eb53de07aaf3ec5f22920e0948e7f103893ce4bdd",
+  "markdown_sha256": "f99af31fc133861ef11410b0833189c9364e8a55414f692847acd3a57da83984",
+  "prior_frontmatter_sha256": "27bcef5dd47138899ddadfb55ba0be8ec5a43c0b0eaf17bbff0952729ecada14"
+}

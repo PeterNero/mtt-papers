@@ -1,0 +1,35 @@
+\section*{Version 5 revision note}
+\noindent\textbf{Supersedes.} Version~4.
+\textbf{Reason.} Monotonicity alone gives no gradient law, and zero net flux can leave a first-moment flux.
+\textbf{Resolution.} Give the differentiability and nonzero-gradient conditions and keep both boundary moments.
+\textbf{Retained result.} The no-through-flow centroid law and the dependence on diagnostic scale survive.
+\textbf{Remaining boundary.} The constitutive law still needs a physical source.
+
+\section*{Revision note for version 4}
+\begin{description}
+\item[Supersedes.] Version~3.
+\item[Reason.] The centroid may lie in a gap between components of the mass support.
+\item[Resolution.] Compare acceleration directly to its centroid value and specify local zero normal mass flux.
+\item[Retained result.] The first-moment estimate still controls the particle approximation.
+\item[Remaining boundary.] The momentum law remains a physical input.
+\end{description}
+
+\section*{Version 3 Revision Note}
+\begin{description}[leftmargin=2.8cm,style=nextline]
+\item[Supersedes] Version 2.0, released in January 2026.
+\item[Reason] The previous version identified a diagnostic capacity gradient
+with force, identified integrated density with mass, and claimed Newtonian,
+Lorentz, confinement, charge, and gravity results without deriving the action
+or constitutive laws that generate them.
+\item[Resolution] Version 3 defines a complete effective-particle record,
+proves the exact centroid balance law, gives a reparameterization no-go for
+bare capacity gradients, and derives conditional force laws from a declared
+effective action.  It replaces the confinement and conservation claims by
+their correct conditional statements.
+\item[Retained content] Stable localized basins remain candidate effective
+particle encodings, and capacity may enter interaction potentials or stress
+laws when a selected source map assigns it that role.
+\item[Open boundary] MTT has not yet selected the upper action, spatial
+observation map, kinetic normalization, capacity-to-potential map, physical
+mass spectrum, transition law, or universal gravitational coupling.
+\end{description}

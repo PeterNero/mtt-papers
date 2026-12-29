@@ -1,0 +1,29 @@
+{
+  "id": "resonant-transfer",
+  "number": 103,
+  "title": "Resonant Transfer in a Three-Sheet Closure Model: How two local metrics control an initially invisible response",
+  "version": "0.5",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616297",
+  "concept_doi": "10.5281/zenodo.25507650",
+  "pages": 10,
+  "description": "A stationary source on a three-level Weyl system has zero linear overlap with a particular fast mode. We ask how much energy that mode receives when the system starts at the unforced equilibrium. The kinetic metric and a symmetric comparison defining the restoring potential need not agree. We prove a uniform weak-forcing formula on inverse-coupling time intervals. Two scalar first derivatives of metrics determine the leading energy fraction. When they agree and are nonzero, its first peak is 1/36 of the initial energy above the displaced equilibrium, independently of higher derivatives. With the same linearized data, explicit positive comparisons give every leading peak from zero to 1/9. The proof uses the change of the fast Hessian at the displaced equilibrium and the absence of quadratic frequency resonances. Two different repair metrics can give the same peak but different transfer times. The finite source and its triangular structure come from the Q79 model. The choice of a conservative dynamics is an assumption; the result does not identify a cosmological energy fraction. A comparison with a source produced by a particle distinguishes transfer from a stationary drive and detection of a residual displacement.",
+  "references": [
+    "F. Nielsen, An elementary introduction to information geometry, Entropy 22 (2020), 1100. doi:10.3390/e22101100 https://doi.org/10.3390/e22101100.",
+    "D. Petz and Cs. Sudár, Extending the Fisher metric to density matrices, in Geometry in Present Days Science (1999), 21–34. arXiv:quant-ph/0102132 https://arxiv.org/abs/quant-ph/0102132.",
+    "P. Gibilisco and T. Isola, Wigner–Yanase information on quantum state space: the geometric approach. arXiv:math/0304170 https://arxiv.org/abs/math/0304170.",
+    "S. Sra, Positive definite matrices and the S-divergence. arXiv:1110.1773 https://arxiv.org/abs/1110.1773.",
+    "P. Nero, Q79 superconnection 02C1–C5, finite research packet, mtt-results-repro, revision db0f5b47 https://github.com/PeterNero/mtt-results-repro/blob/db0f5b478ba06556e3d315774a5aa18600bb40ea/release/results/q79_superconnection_02c1_c5/artifact.json.",
+    "P. Nero, Recursive Closure Consistency in Modal Triplet Theory: A Characterization of the Log-Determinant Gap, companion manuscript 0.3 (2026).",
+    "P. Nero, Modal Triplet Theory, Foundations, rank decomposition, revision e0676242 https://github.com/PeterNero/mtt-papers/blob/e067624235fdc4519731237cc7221635df6e00ee/papers/modal-triplet-theory-foundations/main.tex#L299-L324.",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action, action ansatz, revision e0676242 https://github.com/PeterNero/mtt-papers/blob/e067624235fdc4519731237cc7221635df6e00ee/papers/closure-geometry-and-a-regime-local-ten-dimensional-act-97095538/main.tex#L119-L205.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 10 (2026), reading motion within the matching condition.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Distinguishes a reciprocal particle source from a prescribed stationary drive and from energy measured in a final mode.",
+  "source_sha256": {
+    "main.tex": "f694dcdcee893a0050b9ee5c61895e191533b5df088c2c4095605c7f511122c3"
+  },
+  "pdf_sha256": "4976be97c4b2a4dab8c9ad80f5e2476441084b762d48f9eaa1e75a3f57ac29ba",
+  "markdown_sha256": "859eda7bd6e6af08a345813eb14f9af4472ed4b3f74d0176e60eee411588ea6c"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "a-projection-first-reframing-of-dark-matter-and-dark-energy",
+  "number": 1,
+  "title": "Projection-First Dark-Sector Diagnostics: Effective Stress, Lensing, and Cosmological Closure",
+  "version": "v4",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616156",
+  "concept_doi": "10.5281/zenodo.18330692",
+  "pages": 14,
+  "description": "Dark matter and dark energy are names for distinct empirical requirements, not merely for missing microscopic descriptions. A projection-first framework may suggest that unresolved source data appear as effective gravitational terms, but this suggestion becomes physical only after it produces covariant field equations and observables. This paper formulates that requirement for Modal Triplet Theory. A dark-matter realization must reproduce gravitational lensing, approximately pressureless clustering, structure growth, cosmic microwave background effects, and cluster dynamics. A dark-energy realization must produce the observed expansion history and perturbation behavior while remaining stable and compatible with local gravity. Both require a selected effective stress tensor or an explicit modified-gravity operator satisfying the Bianchi identity. We calculate a conditional pressureless excess on the Full Q79 profile and a different rotating branch with negative active stress. Relative flux produces a growing mode. A local comparison with a retained preparation can remove it but still admit finite redistributions of lower energy. “Constraint load” and “capacity exhaustion” are therefore retained as hypothesis labels, not established explanations. No current MTT result derives the required dark-sector source, halo solutions, or cosmological likelihoods. On a second rotating branch a locally compressible homogeneous state has negative pressure but admits a lower-energy mixture at the same totals.",
+  "references": [
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, version 4, https://doi.org/10.5281/zenodo.25507469.",
+    "P. Nero, Recursive Closure Consistency in Modal Triplet Theory: Testing Recursive Reuse and the Origin of the Einstein-Hilbert Term, version 0.7, https://doi.org/10.5281/zenodo.25507595.",
+    "A. G. Riess et al., Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant, Astronomical Journal 116 (1998), 1009–1038.",
+    "S. Perlmutter et al., Measurements of Ω and Λ from 42 High-Redshift Supernovae, Astrophysical Journal 517 (1999), 565–586.",
+    "D. Clowe et al., A Direct Empirical Proof of the Existence of Dark Matter, Astrophysical Journal Letters 648 (2006), L109–L113.",
+    "Planck Collaboration, Planck 2018 Results. VI. Cosmological Parameters, Astronomy & Astrophysics 641 (2020), A6.",
+    "DESI Collaboration, DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations, Journal of Cosmology and Astroparticle Physics 02 (2025), 021.",
+    "S. Weinberg, The Cosmological Constant Problem, Reviews of Modern Physics 61 (1989), 1–23.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Tests a rank-two boundary configuration with negative pressure against relative flow and redistribution at the same mean load and charge.",
+  "source_sha256": {
+    "main.tex": "27e1c93761e3f9be28e2980c46e52613776c79dac509f5e85a5815ea9ea8faa7",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "61c7653ae5d7cd8f42e7fdd2abcf7156c86bd7d8987d33b9ee6a12e66c6536dc",
+  "markdown_sha256": "7a1e449c0656ba34e5ce682bf98785054c67af5c9bc727e6652a9051d0618776"
+}

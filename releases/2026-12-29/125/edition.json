@@ -1,0 +1,30 @@
+{
+  "id": "theta-closure-in-modal-triplet-theory-i-gauge-profile-t-c11e7b8f",
+  "number": 125,
+  "title": "Theta Closure in Modal Triplet Theory I: Gauge-Profile Targets from Multi-Loop Common-Scheme Transport",
+  "version": "v6",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616335",
+  "concept_doi": "10.5281/zenodo.18255244",
+  "pages": 16,
+  "description": "We present a conditional Θ–closure realization relating Standard Model gauge couplings to internal geometric overlap integrals. Measured source data are transported with SMDR v1.3 into the full-Standard-Model MS-bar scheme at Q = M_(t). In the normalization used here, the resulting profile targets are I₂/I₁ = 0.5110273 ± 0.0001231, I₃/I₁ = 0.158335 ± 0.001098. They are calibrated profile coordinates, not first-principles predictions of the gauge couplings. We formulate the admissibility and spectral-gap conditions under which an internal realization may reproduce these targets. To address the normalization of nonabelian harmonics, we introduce a high–coherence (twistor) corner with declared period and gauge-kinetic normalizations. An O(λ_(Q)⁻¹) overlap estimate is conditional on explicit projector and representative perturbation bounds. The scale Q = M_(t) is a renormalization and matching convention, not a physical coherence, gap, or quantum-gravity scale. The result is a calibrated target and conditional existence test; independent geometric selection remains open. A one-loop bound restricts the possible matching scale of a fixed gauge shape and tests the additional scalar normalization.",
+  "references": [
+    "Particle Data Group (PDG), Review of Particle Physics (declared electroweak inputs).",
+    "M. E. Machacek and M. T. Vaughn, “Two-loop renormalization group equations in a general quantum field theory,” Nucl. Phys. B222 (1983) 83–103.",
+    "T. Kato, Perturbation Theory for Linear Operators, Springer (1995).",
+    "P. Nero, Modal Triplet Theory: Foundation (MTT corpus).",
+    "P. Nero, Modal Triplet Theory: Quantum Amplitudes from Modal Geometry (MTT corpus).",
+    "P. Nero, Twistor Encodings as High-Coherence Limits of Modal Triplet Theory (MTT corpus).",
+    "P. Nero, Selected eta9 original-Jacobian Gate 1 campaign (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_gate1_campaign/artifact.json.",
+    "P. Nero, Complete selected three-cycle non-detection decision (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_three_cycle_b96_nondetection/artifact.json.",
+    "P. Nero, Selected K3 rank-zero large-gauge kernel (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_bk3_rank_zero_kernel/artifact.json.",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Applies a gauge-ratio bound to the attempted common heat normalization and distinguishes the calibrated targets from a prediction.",
+  "source_sha256": {
+    "main.tex": "58141a8715463c306882455f9197c80fbab5aa649e25e512a299b017ac61028b",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "8aa97ca6ad76a80b1f467a5e50e88ef1f81eba22782ce7657d404b9ade64ea83",
+  "markdown_sha256": "bba792dbe9f7911d398088815cb5920585f34c4d0f181ef0667ad3c593b0190b"
+}

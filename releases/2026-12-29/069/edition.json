@@ -1,0 +1,30 @@
+{
+  "id": "modal-fixed-points-bell-s-beables-and-the-limits-of-fac-59a69f5c",
+  "number": 69,
+  "title": "Modal Fixed Points, Bell's Beables, and the Limits of Factorization: Upper-Local Dynamics, Nonseparable States, and Operational No-Signaling in MTT",
+  "version": "v5",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616262",
+  "concept_doi": "10.5281/zenodo.17076300",
+  "pages": 10,
+  "description": "Bell experiments do not require a controllable signal between spacelike separated laboratories, but they do exclude a complete measurement-independent hidden-variable description whose conditional probabilities factorize. This paper formulates that distinction for Modal Triplet Theory (MTT). The upper description is a local algebra or field theory on M = Y⁴ × X⁶, while an admissible fixed point may define a globally nonseparable state. Under an explicit base-local descent hypothesis, microcausality passes to the four-dimensional observable algebras. Under standard local completely positive instruments, this gives operational no-signaling. If the descended statistics violate CHSH while measurement independence is retained, Bell factorization must nevertheless fail. The result is therefore not a Bell-local hidden-variable completion. It is a conditional account in which upper-local dynamics and globally constrained state selection coexist, so the correlations need not be produced by a spacelike dynamical influence. The singlet is a benchmark, not an MTT prediction. A conditional product-input example instead yields bounds on two classical mixture fractions. A physical MTT realization still requires a selected fixed-point state, a locality-preserving descent, local instruments, and a probability source that yields the benchmark statistics. An example with two successive encounters separates memory of a common past from the conditions of a spacelike Bell experiment.",
+  "references": [
+    "J. S. Bell. On the einstein podolsky rosen paradox. Physics, 1:195–200, 1964.",
+    "J. F. Clauser, M. A. Horne, A. Shimony, and R. A. Holt. Proposed experiment to test local hidden-variable theories. Physical Review Letters, 23:880–884, 1969.",
+    "E. B. Davies and J. T. Lewis. An operational approach to quantum probability. Communications in Mathematical Physics, 17:239–260, 1970.",
+    "Arthur Fine. Hidden variables, joint probability, and the Bell inequalities. Physical Review Letters, 48:291–295, 1982.",
+    "Rudolf Haag. Local Quantum Physics. Springer, 1992.",
+    "Jon Jarrett. On the physical significance of the locality conditions in the bell arguments. Noûs, 18(4):569–589, 1984.",
+    "Peter Nero. Temporal bell inequalities and global consistency in modal triplet theory: A conditional sequential-instrument analysis, 2026. Modal Triplet Theory preprint.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468.",
+    "Stephen J. Summers and Reinhard Werner. Bell’s inequalities and quantum field theory. i. general setting. Journal of Mathematical Physics, 28:2440–2447, 1987.",
+    "Boris S. Tsirelson. Quantum generalizations of bell’s inequality. Letters in Mathematical Physics, 4:93–100, 1980."
+  ],
+  "summary": "Clarifies why a detected memory of a shared geometry does not by itself evade or realize a Bell test.",
+  "source_sha256": {
+    "main.bib": "357392c2a2a248f2f232333980952d3aae2e99ba6c3c614b6ea2b379fe8cf0d9",
+    "main.tex": "b87d3852d9668811549c8ac5a65b799f78cfebdf9ccbd458fe31989feb025c84"
+  },
+  "pdf_sha256": "3f04c115ea8553030e4c3883ad23fc839765a8dd76cee9fa4e0e396441f444cf",
+  "markdown_sha256": "ca43f6e18cc56de1303bdd38bbc08ba65708604ce7affbeb506993d610e25241"
+}

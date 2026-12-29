@@ -1,0 +1,28 @@
+{
+  "id": "the-central-circle-inertia-mass-gravity-and-time-as-sha-5faa2369",
+  "number": 109,
+  "title": "The Shared Circle in Modal Triplet Theory: Exact Phase Transport, Interpretive Roles, and Physical Boundaries",
+  "version": "v4",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616300",
+  "concept_doi": "10.5281/zenodo.18283407",
+  "pages": 12,
+  "description": "Modal Triplet Theory repeatedly uses a common circle in its bundle, proto-spinor, finite-operator, and compactification descriptions. This paper states what that circle currently means and what it does not yet explain. Its rigorous role is common phase and holonomy data carried by a Hermitian line bundle with connection. On the selected q79 finite symbol, one universal flat line pulls back to the determinant-sign sector, tensors the three trace lanes, and commutes with the finite projectors, complex quarter-turn, and Reynolds-Hessian operator. This is an exact same-source phase-transport result. It neither adds a seventh compact coordinate nor identifies compact phase with Lorentzian time. A physical mass claim still requires a selected Dirac or two-point operator and a dispersion or pole theorem; inertia requires an effective response or worldline coefficient; gravity requires the four-dimensional action and universal stress response; and time requires a Lorentzian evolution and an explicit clock or ordering map. The proposed unification of mass, inertia, gravity, and time is therefore retained as a research program organized by one shared differential line, not as a current derivation of those observables. Two separately normalized particle preparations illustrate when a relative phase can and cannot conceal a geometric response.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, current revised MTT paper corpus, 2026.",
+    "P. Nero, The Modal Triplet Theory Program C: Realizing the Modal Carrier, current revised MTT paper corpus, 2026.",
+    "J.-X. Fu and S.-T. Yau, The theory of superstring with flux on non-Kahler manifolds and the complex Monge–Ampere equation, Journal of Differential Geometry 78 (2008), 369–428.",
+    "A. K. Das, R. R. Francisco, and J. Frenkel, On the gauge independence of the fermion pole mass, Physical Review D 88, 085012 (2013).",
+    "M. B. Altaie, D. Hodgson, and A. Beige, Time and quantum clocks: a review of recent developments, Frontiers in Physics 10, 897305 (2022).",
+    "L. Chataignier, P. A. Hoehn, M. P. E. Lock, and F. M. Mele, Relational dynamics with periodic clocks, arXiv:2409.06479.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier, Zenodo, version 14 (2026). https://doi.org/10.5281/zenodo.17162075"
+  ],
+  "summary": "Separates a common phase from opposite relative grade rates and explains the role of two independent probes.",
+  "source_sha256": {
+    "main.tex": "a0003f853dfae320e0bccd7054161c37629b12c9546e9701e0ab8535ffc8dd06",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "d83733703a1f92ffa697ee9100a886d1d296d4c3deca4f428c6cf476923d1af3",
+  "markdown_sha256": "246247f529c7c9eac9940b10232382113928a9ae1d51705a185e3c4ee6cfcc59"
+}

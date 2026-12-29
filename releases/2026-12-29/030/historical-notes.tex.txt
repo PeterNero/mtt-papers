@@ -1,0 +1,16 @@
+\section*{Revision note for version 2}
+Use the full matrix of the compressed inverse on a finite smooth orthonormal basis. Eigenmodes of the kinetic operator suffice for the diagonal formula. The two-mode example separates positivity from diagonality and retains the finite coincidence conclusion.
+
+\section*{Version 1 Revision Note}
+\begin{description}
+\item[Supersedes] The unversioned April 2026 manuscript with the same subject.
+\item[Reason] The earlier text correctly proved an approximate-identity limit but could be
+read as promoting finite overlap directly to a physical MTT interaction.
+\item[Resolution] This version classifies the finite-width vertex as a nonlocal EFT
+interaction unless a local parent or localization theorem is supplied, and separates the
+proved finite-cutoff statements from all-loop, causal, unitary, and gauge claims.
+\item[Retained result] The sharp-limit theorem and finite spectral vertex tensors are
+unchanged.
+\item[Remaining boundary] A selected external-field source map and physical compatibility
+certificates are still required.
+\end{description}

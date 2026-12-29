@@ -1,0 +1,41 @@
+{
+  "id": "theta-closure-in-modal-triplet-theory-v-weak-angle-roun-a4083c1c",
+  "number": 129,
+  "title": "Theta Closure in Modal Triplet Theory V: Weak-Angle Round Trip and the Non-Circularity Criterion",
+  "version": "v5",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616342",
+  "concept_doi": "10.5281/zenodo.18262145",
+  "pages": 7,
+  "description": "We reassess whether the weak mixing angle provides a redundant test of the selected MTT gauge profile. Let r₂₁ = I₂/I₁ = g₁²/g₂², with g₁ = √(5/3) g_Y. Then sin²θ_(W) = 3r₂₁/(5 + 3r₂₁) at the same scale and in the same scheme. For the selected SMDR profile at Q = M_(t), this gives sin²θ_(W) = 0.2346644 ± 0.0000433. Because r₂₁ was itself obtained from the measured (g_(Y), g₂) profile, this equality is an exact algebraic round trip, not a held-out prediction. Supplying an absolute g₂ from (G_(F), m_(W)) does not remove that circularity. A genuine redundancy test requires an MTT source theorem selecting r₂₁ without electroweak gauge data, followed by independent common-scheme transport. An independent constraint on the scalar and colour coefficients can fail even when the weak-angle conversion succeeds.",
+  "references": [
+    "P. Nero, Selected eta9 original-Jacobian Gate 1 campaign (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_gate1_campaign/artifact.json.",
+    "P. Nero, Complete selected three-cycle non-detection decision (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_three_cycle_b96_nondetection/artifact.json.",
+    "P. Nero, Selected K3 rank-zero large-gauge kernel (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_bk3_rank_zero_kernel/artifact.json.",
+    "S. Navas et al. (Particle Data Group), Review of Particle Physics, Phys. Rev. D 110 (2024) 030001. https://doi.org/10.1103/PhysRevD.110.030001",
+    "P. Nero, Modal Triplet Theory: Admissibility, Encodings, and the Structure of Physical Description A Typed and Tiered Corpus Roadmap, v15 (2026). https://doi.org/10.5281/zenodo.25507687",
+    "P. Nero, Modal Triplet Theory: Foundations, v13 (2026). https://doi.org/10.5281/zenodo.25501954",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints (2026): I https://doi.org/10.5281/zenodo.25500733; II https://doi.org/10.5281/zenodo.25503952; III https://doi.org/10.5281/zenodo.25500917; IV https://doi.org/10.5281/zenodo.25500976; V https://doi.org/10.5281/zenodo.25501067; VI https://doi.org/10.5281/zenodo.25501094.",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, v4 (2026). https://doi.org/10.5281/zenodo.25504457",
+    "P. Nero, Conditional Closure Relations in Modal Triplet Theory, v3 (2026). https://doi.org/10.5281/zenodo.25500306",
+    "P. Nero, Coherence Capacity as a Control Budget for Effective Descriptions: Robustness, Composition, and the Limits of Resource Language, v5 (2026). https://doi.org/10.5281/zenodo.25500317",
+    "P. Nero, Dynamics of Coherence Capacity: Constitutive Transport, Balance Laws, and First Exit, v5 (2026). https://doi.org/10.5281/zenodo.25500387",
+    "P. Nero, Modal Triplet Theory and Nonrelativistic Quantum Mechanics: A Coherent-Sector Reconstruction and the Born-Source Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502364",
+    "P. Nero, Modal Triplet Theory and Quantum Field Theory on Curved Spacetime: A Selected Free CAR Net and the Interacting Reconstruction Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502330",
+    "P. Nero, Controlled Coherent Reduction to Four-Dimensional Einstein Gravity, v5 (2026). https://doi.org/10.5281/zenodo.25502121",
+    "P. Nero, An SPT-Filtered Euclidean TT Model and Its Conditional Perturbative Properties, v6 (2026). https://doi.org/10.5281/zenodo.25502040",
+    "P. Nero, Measurement as Physical Disturbance, Outcome Completion, and Record Stabilization in Modal Triplet Theory, v8 (2026). https://doi.org/10.5281/zenodo.25501621",
+    "P. Nero, Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges, v6 (2026). https://doi.org/10.5281/zenodo.25503153",
+    "P. Nero, Modal Fixed Points, Bell’s Beables, and the Limits of Factorization: Upper-Local Dynamics, Nonseparable States, and Operational No-Signaling in MTT, v3 (2026). https://doi.org/10.5281/zenodo.25501774",
+    "P. Nero, Temporal Bell Inequalities and Global Consistency in Modal Triplet Theory: A Conditional Sequential-Instrument Analysis, v4 (2026). https://doi.org/10.5281/zenodo.25503508",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, v4 (2026). https://doi.org/10.5281/zenodo.25502168",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Contrasts the algebraic weak-angle round trip with a scalar constraint that is not implied by the gauge ratios.",
+  "source_sha256": {
+    "main.tex": "7cf9e4b0cd3a164b6a785a1e3ca3f5cdfa7c0507e304a64da71c36e26401261a",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "db9be4c31a24eed58957438761e319c26e11352ffab8627196c0490e005fe79d",
+  "markdown_sha256": "e2dcd54f0a3f800f05140404d9e56dc78899a997bedabfb477d2e4348b30e7a2"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "modal-triplet-theory-a-typed-relationship-atlas-reconst-e1b59731",
+  "number": 70,
+  "title": "Modal Triplet Theory: A Typed Relationship Atlas Reconstructions, Embeddings, Reductions, and Open Bridges",
+  "version": "v9",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616263",
+  "concept_doi": "10.5281/zenodo.17162549",
+  "pages": 13,
+  "description": "We replace the former universal “MTT as a Superset” theorem with a typed atlas of relationships between Modal Triplet Theory (MTT) and established frameworks. A derivation, reconstruction, embedding, controlled reduction, conditional bridge, calibration, and interpretive correspondence are different claims and require different certificates. The current MTT Foundation and Fixed Points series establish an internal spectral/control spine, but do not by themselves derive General Relativity, the Born rule, interacting quantum field theory, the Standard Model, string theory, a unique heterotic vacuum, or a UV-finite unitary quantum gravity. The strongest current cross-framework results are conditional operator reductions, coherent locality descent, and product-action internal-mode reconstructions. We give a formal containment-certificate checklist and prove an underdetermination theorem: if inequivalent MTT realizations have the same target observables, target agreement cannot select a unique realization. Shared parameter names likewise do not prove shared physical knobs without one sourced map into all sectors. This atlas records the present status of GR, QM, QFT/AQFT, SM, EFT, KK, NCG, string/flux, quantum-gravity, LQG, asymptotic-safety, and causal-set links, and sets explicit gates for upgrading any of them. MTT remains a unification program with several rigorous internal modules, not a proved superset of all listed theories. A common finite example distinguishes a conditional field selection, a rejected normalization and a response to an earlier particle.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, revised v7, 2026.",
+    "P. Nero, Fixed Points I–VI, corrected theorem spine, 2026.",
+    "P. Nero, The Projection–Admissibility Principle: Descent, Recovery, and Structural Constraints on Effective Description, revised v2, 2026.",
+    "P. Nero, Baseline Scales and Phenomenological Consistency in Modal Triplet Theory, revised v2, 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.19535591",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier, Zenodo, version 14 (2026). https://doi.org/10.5281/zenodo.17162075"
+  ],
+  "summary": "Places the scalar restriction, common-trace failure and two-visit memory test at their different logical strengths.",
+  "source_sha256": {
+    "main.tex": "07b1c927ecb8a660bd4ab511c50239ccc5eb68f5f8680c295ae1cded491c92f1"
+  },
+  "pdf_sha256": "e300b80304bab901bea8f298ac35e3ed82c797c63acbcfecf6c7497967b8d282",
+  "markdown_sha256": "0d728ae68648b9974cf8c3156cb8cd45a87bcb359455b12248c5bf22ab176ac9"
+}

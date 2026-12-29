@@ -1,0 +1,35 @@
+{
+  "id": "black-hole-information-loss-and-quantum-measurement-col-7f29501b",
+  "number": 10,
+  "title": "Projected Information Loss in Modal Triplet Theory: Fiber Dynamics, Measurement Channels, and the Black-Hole Recovery Boundary",
+  "version": "v4",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25500287",
+  "concept_doi": "10.5281/zenodo.18261429",
+  "pages": 10,
+  "description": "This paper develops a rigorous Modal Triplet Theory language for projected information, effective dynamics, and restricted recovery. An autonomous projected map exists exactly when the upper evolution preserves projection fibers; it is invertible exactly when the fiber equivalence is preserved in both time directions. Fiber splitting, effective merger, and restricted recovery are therefore distinct mechanisms. Quantum measurement is treated as an ordinary physical instrument followed by retention or loss of a record. Black-hole exterior restriction is a separate physical channel whose identification with an MTT admissibility boundary remains a model assumption. Island and entanglement-wedge results are represented by recovery on a code subspace or observable algebra, not by a partial right inverse between different state spaces. No common origin for Born and Hawking weights is claimed without an explicit measure and both pushforwards. The surviving MTT result is a rigorous language for projected information and recovery, together with a falsifiable source contract; it is not yet a solution of either the measurement problem or the black-hole information problem. A finite example shows why recovering two separate states need not recover the predictions of their next interaction.",
+  "references": [
+    "E. B. Davies and J. T. Lewis, An operational approach to quantum probability, Commun. Math. Phys. 17 (1970), 239–260, doi:10.1007/BF01647093.",
+    "M. Ozawa, Quantum measuring processes of continuous observables, J. Math. Phys. 25 (1984), 79–87, doi:10.1063/1.526000.",
+    "S. W. Hawking, Particle creation by black holes, Commun. Math. Phys. 43 (1975), 199–220, doi:10.1007/BF02345020.",
+    "G. Penington, Entanglement wedge reconstruction and the information paradox, JHEP 09 (2020), 002, doi:10.1007/JHEP09(2020)002, arXiv:1905.08255.",
+    "A. Almheiri, R. Mahajan, J. Maldacena, and Y. Zhao, The Page curve of Hawking radiation from semiclassical geometry, JHEP 03 (2020), 149, doi:10.1007/JHEP03(2020)149, arXiv:1908.10996.",
+    "A. Almheiri, X. Dong, and D. Harlow, Bulk locality and quantum error correction in AdS/CFT, JHEP 04 (2015), 163, doi:10.1007/JHEP04(2015)163, arXiv:1411.7041.",
+    "X. Dong, D. Harlow, and A. C. Wall, Reconstruction of bulk operators within the entanglement wedge in gauge-gravity duality, Phys. Rev. Lett. 117 (2016), 021601, doi:10.1103/PhysRevLett.117.021601, arXiv:1601.05416.",
+    "P. Nero, Canonical q79 Fock output measure and second-moment capture descent, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_fock_output_measure/artifact.json.",
+    "P. Nero, Continuum Hessian-to-recorder compiler, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_continuum_recorder_compiler/artifact.json.",
+    "P. Nero, q79 operational ontology non-entailment, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_ontology_nonentailment/artifact.json.",
+    "P. Nero, Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory, unpublished version 2 (September 2026), subsection Operational data do not force many actual worlds.",
+    "P. Nero, Born-Compatible Record Measures and the Classical Concentration Limit: Separate Theorems and Their MTT Interface, version 3 (September 2026), Section 4. Released concept DOI: 10.5281/zenodo.18261841.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Tests information loss using a finite pair of marginal maps and a subsequent charged interaction.",
+  "source_sha256": {
+    "main.tex": "75443a9d61732a4a066c54e8163651927bedc37fc702e18641d05b9be9a557a5",
+    "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "6f741aad2abcd18728402a190eee24c0d2ac258e5032c413ffd75c2dba3be586",
+  "markdown_sha256": "1fc6d88d27339f81e6271043a58466c29e42198a0d8828bd085a2ffef5120294",
+  "prior_frontmatter_sha256": "3a67ad8320b6bf435864acd6ca577b08d469ee85570cc39ae2cb241feec2796e"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "particles-and-forces-as-coherence-basins-and-capacity-gradients",
+  "number": 94,
+  "title": "Particles and Forces as Conditional Coherence-Basin Encodings: Effective actions, centroid laws, and the limits of capacity gradients",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25502886",
+  "concept_doi": "10.5281/zenodo.18256105",
+  "pages": 11,
+  "description": "This paper examines a concrete MTT proposal: localized persistent structures may be represented as coherence basins, while their effective motion may be described by capacity-dependent forces. The basin part is viable only after a map from effective state space to spatial observables is supplied; distinct basins need not have distinct spatial densities. The force part requires still more structure. A gradient of a diagnostic admissibility margin is not a force until a selected action, Hamiltonian, stress law, or constitutive equation couples that margin to motion. We derive the exact centroid balance law for a localized density and show how Newtonian and Lorentz equations follow conditionally from a declared effective action. The integrated basin weight equals inertial mass only when the kinetic term is normalized accordingly. Gauge charge conservation requires a symmetry or transported representation label, not basin persistence alone. Confinement follows from a capacity interpretation only after a coercive separation energy is proved; an area law does not follow from qualitative “strain.” The result is a rigorous effective-particle and force-encoding framework. It preserves coherence basins as a useful model proposal while leaving the selected MTT action, constitutive map, physical masses, interaction laws, and gravitational coupling open. A two-visit comparison separates persistence of the particle label from persistence of a change in its environment.",
+  "references": [
+    "P. Nero, Dynamics of Coherence Capacity: Transport, Concentration, and Exhaustion, Version 3, July 2026.",
+    "P. Nero, Coherence Capacity as the Invariant Admissibility Margin, revised 2026.",
+    "P. Nero, Projection-Limited Coherence: A Structural Theory of Effective Description, Version 2, July 2026.",
+    "P. Nero, Modal Triplet Theory: Foundation, revised July 2026. https://doi.org/10.5281/zenodo.16949762",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Tests what basin persistence can imply about a force and a delayed response.",
+  "source_sha256": {
+    "main.tex": "bae4fffb1e84e76270ff3c8c46dcf2af8142f0cf265470256b90b91dd7a77bba",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "82a2a0b32df6dfb07f486b5489406bf8114196056df814a889c6de51e2a05c3a",
+  "markdown_sha256": "921234d954ceac78fb899187d20132ffc5ba80efdb686d91c4fa48fe61b0c9cf",
+  "prior_frontmatter_sha256": "59515683442479037032ae1fe07d19b954cc7b4a1764f5002b7f7470b243b39c"
+}

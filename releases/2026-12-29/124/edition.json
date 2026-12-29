@@ -1,0 +1,28 @@
+{
+  "id": "the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987",
+  "number": 124,
+  "title": "The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry A source contract between Modal Triplet Theory and almost-commutative geometry",
+  "version": "v6",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616334",
+  "concept_doi": "10.5281/zenodo.18261749",
+  "pages": 13,
+  "description": "This paper asks when the Connes–Chamseddine spectral action may be interpreted as a lower-dimensional encoding of Modal Triplet Theory (MTT). The answer is conditional and can be stated precisely. Given a real even finite spectral triple, a compact four-dimensional Euclidean spin triple, cutoff data, and an intertwining source map from a selected MTT upper complex, the almost-commutative product and its spectral action follow by standard noncommutative geometry. Current MTT calculations supply substantial finite data: a three-family chiral representation with exact anomaly cancellation, the faithful Standard Model gauge group, a necessary neutral algebra summand, an explicit finite Dirac operator at profile tier, and a selected rank-four one-form sector representing one complex Higgs doublet. They do not yet derive the physical entries of the finite Dirac operator, the continuum Euclidean triple, the cutoff function and scale, absolute field normalization, or the renormalization-group transport from one selected upper action. In particular, a spectral gap alone does not determine a cutoff function, and the Standard Model couplings are not presently fixed by one bottleneck vector. The result is therefore a rigorous spectral-action encoding theorem and an explicit source-obligation theorem, not a derivation of the full Standard Model action. A common-trace test on specified finite particle data separates trace existence from agreement of the physical scalar and colour coefficients.",
+  "references": [
+    "A. H. Chamseddine and A. Connes, The Spectral Action Principle, Communications in Mathematical Physics 186 (1997), 731–750. https://arxiv.org/abs/hep-th/9606001",
+    "A. H. Chamseddine, A. Connes, and M. Marcolli, Gravity and the Standard Model with Neutrino Mixing, Advances in Theoretical and Mathematical Physics 11 (2007), 991–1089. https://arxiv.org/abs/hep-th/0610241",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: Spectral Triples, Finite Geometry, and the Exact Status of the Standard Model Encoding, Zenodo preprint, July 2026.",
+    "P. Nero, Modal Triplet Theory: Foundation, Zenodo preprint, revised July 2026. https://doi.org/10.5281/zenodo.16949762",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints, revised July 2026. https://doi.org/10.5281/zenodo.16948748",
+    "P. Nero, The Modal Triplet Theory Program C: A Typed Dictionary for Geometric, Bundle, and Operator Realizations, Version 4, July 2026. https://doi.org/10.5281/zenodo.21718498",
+    "P. Nero, MTT Curated Results and Reproducibility Repository, commit 31247ebb5c22f3fbb5443024365433c6ee0bff4a, 2026. https://github.com/PeterNero/mtt-results-repro/tree/31247ebb5c22f3fbb5443024365433c6ee0bff4a",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Adds a same-scale scalar and colour test and distinguishes the effect of a static lift from gradient mixing.",
+  "source_sha256": {
+    "main.tex": "651ba658a2c1b76bfac26831be07c524656b0c46ecbc149f2bf6633bf0d8dd1f",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "8b6bad98e2c8ac8be33efb1a6dd4a9031e7a6d621cda536cf1737716721d9515",
+  "markdown_sha256": "5c1ee7cf9f1168e9d1035e52a9f06619b11865950acc2dc5d6ff4e892516ede3"
+}

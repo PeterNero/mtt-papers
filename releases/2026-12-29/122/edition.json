@@ -1,0 +1,27 @@
+{
+  "id": "the-projection-admissibility-principle-descent-recovery-b0fd6e59",
+  "number": 122,
+  "title": "The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616316",
+  "concept_doi": "10.5281/zenodo.18255838",
+  "pages": 12,
+  "description": "We replace the former noninvertibility obstruction by a typed theory of projection, descent, recovery, and admissibility. For an upper evolution Φ_(t), an initial reduction P₀, and a final reduction P_(t), four different questions arise. A right section selects one compatible upper representative; a left decoder recovers the actual upper input; an autonomous reduced map exists exactly when upper evolution respects the initial equivalence classes; and an effective merger is noninjectivity of that reduced map. Noninjectivity of a cross-level projection does not forbid a right section. We prove the correct factor-through theorem, a valid no-right-section criterion for a genuinely contractive reduced self-map, a section-conditioning diagnostic, and locality descent for fiberwise coherent compression of a local operator net. Probability requires an upper measure and disintegration; entropy, irreversibility, and an arrow of time require additional structures. Applications to open systems, Wilsonian reduction, exterior gravity, and MTT are consequently reconstructions or conditional realizations rather than corollaries of noninjectivity alone. A two-visit example tests the predictive sufficiency of persistent particle labels under a specified class of observations.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, revised v7, 2026.",
+    "P. Nero, Fixed Points I–VI, corrected theorem spine, 2026.",
+    "A. S. Kechris, Classical Descriptive Set Theory, Springer, 1995.",
+    "H.-P. Breuer and F. Petruccione, The Theory of Open Quantum Systems, Oxford University Press, 2002.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 7, Sec. 15, pp. 28–31, private review draft, 24 December 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Uses matched and unmatched two-visit histories to test which distinctions an admissible projection must retain.",
+  "source_sha256": {
+    "main.tex": "2b4210ea0a08db111c5b57ddf620f8bda1a8e607734eda6d7b46a876e7911c90",
+    "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "38c17a1179ec57fb5e9ef5606c31658159705495d15fded9d22ad6e13d11b544",
+  "markdown_sha256": "aee0de3d77d5d162687b6b5609ebf0011d559f32d2f81f80c187d4174878ea5e"
+}

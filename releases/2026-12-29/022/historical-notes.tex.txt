@@ -1,0 +1,16 @@
+\section*{Version 2 Revision Note}
+\addcontentsline{toc}{section}{Version 2 Revision Note}
+\begin{description}
+\item[Supersedes] The first edition of \emph{Coherent Kinematics in Modal
+Triplet Theory}.
+\item[Reason] Chart persistence, partial order, noninjective projection, and
+decoder failure were overinterpreted as physical motion, causal order,
+mergers, splits, and worldline termination.
+\item[Resolution] Version~2 defines chart-relative position and encoding
+worldlines, states their regularity gates, and requires a separate hyperbolic
+bridge for physical causality and finite propagation.
+\item[Retained result] Compatible chart chains still define a useful
+encoding-level kinematics.
+\item[Remaining boundary] Physical trajectories, horizons, arrows of time,
+and the relation of shared phase to time require the selected physical law.
+\end{description}

@@ -1,0 +1,35 @@
+\section*{Version 5 revision note}
+\noindent\textbf{Supersedes.} Version~4.
+\textbf{Reason.} A missing source formula alone cannot show that changing the profile changes a given output.
+\textbf{Resolution.} Give the exact criterion on fibres of the retained record. Use variance from the omitted profile as a local test of each row.
+\textbf{Retained result.} The supplied transport determines a joint packet. A positive contribution from allowed hidden directions excludes a decoder for the affected row.
+\textbf{Remaining boundary.} The covariance decomposition and freedom to vary the profile must be checked at the intended tier. The reported precision run is an input.
+
+\section*{Version 4 Revision Note}
+\addcontentsline{toc}{section}{Version 4 Revision Note}
+\begin{description}
+\item[Supersedes.] Version~3 of this paper.
+\item[Reason and resolution.] Narrows the common-spectrum argument to the logarithmic statistic and retains the independent normalization requirement.
+\end{description}
+
+\section*{Version 3 Revision Note}
+\addcontentsline{toc}{section}{Version 3 Revision Note}
+\begin{description}
+\item[Supersedes] \emph{Superset Determinations in Modal Triplet Theory},
+version~2.
+\item[Reason] One-loop crossings, fitted zeta ratios and threshold vectors,
+and the claimed $\alpha_s(M_Z)$ cross-prediction reused target-related data and
+were not independent determinations. The earlier parameter discussion also
+risked double-counting transported outputs as independent inputs.
+\item[Resolution] Version~3 replaces the numerical claim chain by a parameter-
+identifiability ledger tied to the selected SMDR profile and classifies every
+quantity by theorem, calibration, replay, diagnostic, or prediction status. It
+incorporates the native finite-geometry results and separates finite-replay
+Yukawa closure from strict source-value emission.
+\item[Retained result] The superset strategy remains useful for comparing
+encodings, exposing shared primitives, and discovering common-source
+constraints.
+\item[Remaining boundary] Predictive promotion requires a selected continuum
+source/action that replaces the measured profile and supports genuinely
+held-out observables.
+\end{description}

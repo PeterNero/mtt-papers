@@ -1,0 +1,42 @@
+{
+  "id": "entanglement-locality-and-measurement-from-coherent-sec-110e8cbe",
+  "number": 39,
+  "title": "Entanglement, Locality, and Measurement from Coherent Sector Dynamics",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616240",
+  "concept_doi": "10.5281/zenodo.18261392",
+  "pages": 17,
+  "description": "Algebraic quantum field theory (AQFT) separates locality of observable algebras from factorization of states: spacelike algebras may commute while a state on their joint algebra remains entangled. We formulate the precise MTT-compatible version of this distinction. Given an upper local net indexed over a globally hyperbolic four-dimensional base, a decomposable coherent projector, and the coherent-preserving local subalgebra, the fixed-point locality-descent theorem transports isotony and microcausality to the compressed net. Nonfactorizing states may restrict to that net, but admissibility and locality alone neither force entanglement nor select a Bell-violating state. With a specified joint action on the Full Q79 matrices, a product input and local successes announced before settings, one pair suffices for both CHSH and Leggett violations with the geometry unread. We derive the scores and prove sharp short-time success powers for these tests. The action and instruments are additional inputs. Measurement is treated as an ordinary localized completely positive instrument. Such instruments obey operational no-signaling under the standard locality assumptions; they cannot increase an entanglement monotone on average, although an individually postselected branch need not lose entanglement. Common-ancestor protocols and finite-speed correlation spreading remain standard local mechanisms. The result is a conditional AQFT-compatible MTT encoding, not a derivation of all physical states or measurement probabilities from admissibility alone. A delayed charge reading illustrates why a failure of separate state descriptions alone is not evidence of Bell nonlocality.",
+  "references": [
+    "R. Haag, Local Quantum Physics: Fields, Particles, Algebras, Springer, 2nd ed., 1996.",
+    "R. Brunetti, K. Fredenhagen, and R. Verch, The generally covariant locality principle: A new paradigm for local quantum field theory, Commun. Math. Phys., 237:31–68, 2003.",
+    "S. Hollands and R. M. Wald, Local Wick polynomials and time ordered products of quantum fields in curved spacetime, Commun. Math. Phys., 223:289–326, 2001.",
+    "J. S. Bell, On the Einstein Podolsky Rosen paradox, Physics, 1:195–200, 1964.",
+    "J. F. Clauser, M. A. Horne, A. Shimony, and R. A. Holt, Proposed experiment to test local hidden-variable theories, Phys. Rev. Lett., 23:880–884, 1969.",
+    "B. S. Tsirelson, Quantum generalizations of Bell’s inequality, Lett. Math. Phys., 4:93–100, 1980.",
+    "A. J. Leggett and A. Garg, Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?, Phys. Rev. Lett., 54:857–860, 1985.",
+    "E. H. Lieb and D. W. Robinson, The finite group velocity of quantum spin systems, Commun. Math. Phys., 28:251–257, 1972.",
+    "G. Vidal, Entanglement monotones, J. Mod. Opt., 47:355–376, 2000.",
+    "P. Nero, The Projection–Admissibility Principle: Descent, Recovery, and Structural Constraints, Modal Triplet Theory preprint, 2026.",
+    "P. Nero, Fixed Points III: Disturbance–Damping Balance and Stability, Preprint, 2025.",
+    "P. Nero, Fixed Points V: Curvature Coupling and Admissibility Barriers, Preprint, 2025.",
+    "P. Nero, Fixed Points VI: Formal Synthesis and Physical Interpretations, Preprint, 2025.",
+    "P. Nero, Modal Triplet Theory: From MTT to Quantum Field Theory on Curved Spacetime, Preprint, 2025.",
+    "P. Nero, Measurement as Disturbance and Stabilization in Modal Triplet Theory, Preprint, 2025.",
+    "P. Nero, Temporal Bell Inequalities and Global Consistency, Preprint, 2025.",
+    "P. Nero, Modal Fixed Points, Bell’s Beables, and the Limits of Factorization, Preprint, 2025.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, version 4, https://doi.org/10.5281/zenodo.25507469. The finite composition and filters used here are specified in Section \"One shared matrix before separation\".",
+    "C. Branciard et al., Testing quantum correlations versus single-particle properties within Leggett’s model and beyond, equation (5), https://arxiv.org/abs/0801.2241.",
+    "W. K. Wootters, Entanglement of formation of an arbitrary state of two qubits, https://arxiv.org/abs/quant-ph/9709029.",
+    "F. Verstraete, J. Dehaene and B. De Moor, Local filtering operations on two qubits, https://arxiv.org/abs/quant-ph/0011111.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Separates a temporal witness of missing joint information from the tests of entanglement and spacelike factorization.",
+  "source_sha256": {
+    "main.tex": "2dfd379cae9dc725798800c1f162403e5622ae7a7b719305109095ae81161d48",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "ac666d9262732cc1a4d0a5e521c9fc89a663c8e6da5d6946b6f20581b2fe9d5a",
+  "markdown_sha256": "e7520c3520d1905ecfe52a33d4c8b0ee6745f579424a5a59b62cc58fd90e8550"
+}

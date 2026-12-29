@@ -1,0 +1,40 @@
+{
+  "id": "superset-determinations-in-modal-triplet-theory-paramet-87399967",
+  "number": 106,
+  "title": "Superset Determinations in Modal Triplet Theory: Parameter Identifiability after Profile-Standard SM Closure",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616298",
+  "concept_doi": "10.5281/zenodo.18262209",
+  "pages": 8,
+  "description": "We formulate the MTT superset program as a parameter-identifiability framework. Embedded renormalized-Standard-Model equivalence closes at the adopted one-shared-physical-primitive and measured-profile standard using selected SMDR v1.3 transport and a complete eight-row covariance. The construction ledger contains one shared electroweak primitive and 15 measured SM profile coordinates; transported couplings, nine charged Yukawa rows, the Higgs row, covariance entries, and the 96-dimensional finite Dirac operator are outputs and are not counted again as independent inputs. Exact source-side structure includes the native faithful gauge group, anomaly-free chiral carrier, completed finite triple, one-Higgs projector, and 10/10 finite gauge/ghost spectrum rows. None of these presently replaces the measured profile by a zero-primitive source theorem. We classify every result as a structural theorem, calibration, profile/replay, diagnostic, or held-out prediction and state the resulting identifiability limits. An example distinguishes the identification of a scalar domain from that of its kinetic normalization and its continuation away from a reference geometry.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Admissibility, Encodings, and the Structure of Physical Description A Typed and Tiered Corpus Roadmap, v15 (2026). https://doi.org/10.5281/zenodo.25507687",
+    "P. Nero, Modal Triplet Theory: Foundations, v13 (2026). https://doi.org/10.5281/zenodo.25501954",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints (2026): I https://doi.org/10.5281/zenodo.25500733; II https://doi.org/10.5281/zenodo.25503952; III https://doi.org/10.5281/zenodo.25500917; IV https://doi.org/10.5281/zenodo.25500976; V https://doi.org/10.5281/zenodo.25501067; VI https://doi.org/10.5281/zenodo.25501094.",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, v4 (2026). https://doi.org/10.5281/zenodo.25504457",
+    "P. Nero, Conditional Closure Relations in Modal Triplet Theory, v3 (2026). https://doi.org/10.5281/zenodo.25500306",
+    "P. Nero, Coherence Capacity as a Control Budget for Effective Descriptions: Robustness, Composition, and the Limits of Resource Language, v5 (2026). https://doi.org/10.5281/zenodo.25500317",
+    "P. Nero, Dynamics of Coherence Capacity: Constitutive Transport, Balance Laws, and First Exit, v5 (2026). https://doi.org/10.5281/zenodo.25500387",
+    "P. Nero, Modal Triplet Theory and Nonrelativistic Quantum Mechanics: A Coherent-Sector Reconstruction and the Born-Source Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502364",
+    "P. Nero, Modal Triplet Theory and Quantum Field Theory on Curved Spacetime: A Selected Free CAR Net and the Interacting Reconstruction Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502330",
+    "P. Nero, Controlled Coherent Reduction to Four-Dimensional Einstein Gravity, v5 (2026). https://doi.org/10.5281/zenodo.25502121",
+    "P. Nero, An SPT-Filtered Euclidean TT Model and Its Conditional Perturbative Properties, v6 (2026). https://doi.org/10.5281/zenodo.25502040",
+    "P. Nero, Measurement as Physical Disturbance, Outcome Completion, and Record Stabilization in Modal Triplet Theory, v8 (2026). https://doi.org/10.5281/zenodo.25501621",
+    "P. Nero, Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges, v6 (2026). https://doi.org/10.5281/zenodo.25503153",
+    "P. Nero, Modal Fixed Points, Bell’s Beables, and the Limits of Factorization: Upper-Local Dynamics, Nonseparable States, and Operational No-Signaling in MTT, v3 (2026). https://doi.org/10.5281/zenodo.25501774",
+    "P. Nero, Temporal Bell Inequalities and Global Consistency in Modal Triplet Theory: A Conditional Sequential-Instrument Analysis, v4 (2026). https://doi.org/10.5281/zenodo.25503508",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, v4 (2026). https://doi.org/10.5281/zenodo.25502168",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.19535591"
+  ],
+  "summary": "Tests which quantities are identified by scalar stability and by agreement at a single geometric reference.",
+  "source_sha256": {
+    "main.tex": "8b02e08f1ce2763825302f05ed094d61f32ba64a8a0fdde3e601ffd79054dc14",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "5868ad63a45239494f0ef1c481d3b6e6467e36364993926eadcc8a701209ae3a",
+  "markdown_sha256": "a978ef20876db56ffc3c44fb81cfaa96720144877f18aa97e7b100ca501a7df8",
+  "prior_frontmatter_sha256": "f11faeb0d7abe506fe9e8414171aeb9ab3af433da9df640f806e6bcc18197920"
+}

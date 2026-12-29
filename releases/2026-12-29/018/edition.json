@@ -1,0 +1,39 @@
+{
+  "id": "closure-strain-geometry-local-normal-forms-and-conditio-b62ade60",
+  "number": 18,
+  "title": "Closure-Strain Geometry: Local Normal Forms and Conditional Matter Encodings",
+  "version": "v11",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616238",
+  "concept_doi": "10.5281/zenodo.19535510",
+  "pages": 16,
+  "description": "We extract the exact geometry of closure strain from earlier Standard-Model interpretations. For an invertible rank-three comparison field, polar or Iwasawa reduction removes three orientation directions and leaves six strain directions. With a selected orthonormal flag these split orthogonally into scalar, traceless-diagonal, and shear sectors of dimensions 1 + 2 + 3. We give explicit projectors and a norm identity, explain the relation and distinction between symmetric shear and the Heisenberg nil algebra, and state precisely what a closure Hessian proves. In particular, Hessian positivity does not select a unique Higgs, three families, Standard Model charges, confinement, mixing, or CP violation. Those identifications require representation, connection, action, and source theorems. Current q79 and finite-algebra calculations are incorporated at their declared profile-equivalence tier, and the q79-side finite bridge is sharpened: one universal flat differential line commutes with the 1 + 2 + 3 lane projectors and lifts the normalized Reynolds Hessian exactly. This closes connection/holonomy and Hessian naturality at finite-symbol tier. The same-source continuum intertwiner from the local strain normal form to the nonzero-Chern physical HYM carrier remains isolated and open. The selected internal TT co-shape support is explained separately: its helicity-two carrier and normalized internal eigenvalue are exact, while the physical stress-energy map and SI normalization are not supplied by them. The curved connection compiler and nonlinear spectral-strain shorting now replace the excluded linear root-space route, including the later support-stratified boundary law. Finite higher transfer is distinguished from both an analytic fixed-point theorem and a physical strain action. On a restricted Hermitian source the centered strain differential can lose rank at nonzero edges, and its right inverse becomes unbounded as the angular amplitude vanishes.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: From MTT to Quantum Mechanics, projective HYM, Čech compiler, spectral-strain and support-stratification sections, current owner manuscript, 2026.",
+    "P. Nero, Cohesive Closure Repair and Its Hodge, Kernel, and Projection Shadows, version 14, response-retract and all-arity source-map sections, 2026. The structural results are retained in the additive successor.",
+    "P. Nero, Fixed Points I: Projected Fixed Points, Equilibria, and Noncompact Domains in Modal Triplet Theory, current analytic owner manuscript, 2026.",
+    "P. Nero, Covariant projective-module HYM naturality https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_projective_hym_naturality/artifact.json, frozen result, 2026.",
+    "P. Nero, Explicit curved connection compiler https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_cech_projector_compiler/artifact.json, frozen result, 2026.",
+    "P. Nero, Intrinsic spectral-strain quotient and shorted Hessian https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_spectral_strain_hessian/artifact.json, frozen result, 2026.",
+    "P. Nero, Global support-stratified strain and boundary-Hessian exclusion https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_support_stratified_strain/artifact.json, frozen result, 2026.",
+    "P. Nero, Symmetric response retract and transferred ternary operation https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/causal_base_q79_symmetric_response_retraction_transferred_m3_packet/artifact.json, frozen result, 2026.",
+    "P. Nero, Transferred quaternary operation and arity-four coherence https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/causal_base_q79_symmetric_response_transferred_m4_packet/artifact.json, frozen result, 2026.",
+    "P. Nero, Higher-jet support and all-arity nontruncation https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/causal_base_q79_higher_transfer_jet_filtration_and_m5_feasibility_packet/artifact.json, frozen result, 2026.",
+    "P. Nero, All-arity contraction-morphism naturality https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/causal_base_q79_all_arity_source_promotion_packet/artifact.json, frozen result, 2026.",
+    "S. Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces, Academic Press, 1978.",
+    "A. Connes, Noncommutative Geometry, Academic Press, 1994.",
+    "P. Nero, MTT Current True SM Closure Consolidated Ledger, internal theorem and verification packet, 2026.",
+    "P. Nero, q79 Universal Shared Differential Line and Finite-Operator Intertwiner, executable theorem packet, 2026.",
+    "P. Nero, GR TT Support Final Theorem https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/gr_tt_support/artifact.json, frozen exact-branch result, 2026. The version 8 contextual import uses this immutable snapshot; the older managed evidence snapshot above remains an earlier reference.",
+    "P. Nero, The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface, version 8, 2026, sections on finite operators and the continuum construction. Owner exposition of the frozen FSB.03a–e results.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Derives a restricted strain rank test and the growth of the inverse norm near zero angular amplitude.",
+  "source_sha256": {
+    "main.tex": "91bda360da7514080acf5f8af88a415fe6816f14cb9bcee53a0275acfedc9e0d",
+    "paper-markdown.lua": "e2d9dc1bb98f171ad4cc84a13c02f19fa01600036e9332679bf0382413810c3b",
+    "series.sty": "11cfb5b6b4161f1e60935127c22c0619bfc67286dbc229d044ca2f4641bf8fbd"
+  },
+  "pdf_sha256": "1cda6ea1f5527779b687bf70959d4fa5d61b374bb02bc86a3384e06eb6ddb039",
+  "markdown_sha256": "7388d379163584584a26b6f72631f621b3adb37eb282f9c8d4c1cdf634fbe11d"
+}

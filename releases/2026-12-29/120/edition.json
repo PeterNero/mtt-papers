@@ -1,0 +1,28 @@
+{
+  "id": "the-modal-triplet-theory-program-d1-the-dark-sector-as-d93ac707",
+  "number": 120,
+  "title": "The Modal Triplet Theory Program D1: A Projection-First Dark-Sector Hypothesis and Its Covariant Completion Contract",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616313",
+  "concept_doi": "10.5281/zenodo.18355166",
+  "pages": 15,
+  "description": "This paper formulates a projection-first dark-sector hypothesis within Modal Triplet Theory (MTT) and identifies exactly what would be required to turn it into a physical model. The retained idea is that a reduced description may have an availability profile in which statistical or relational encodings remain usable while more local encodings do not. We prove, however, that an availability profile alone cannot determine a stress-energy tensor, a modified field equation, an equation of state, or a perturbation spectrum. In particular, statistical encoding does not imply cold, pressureless, collisionless matter, and relational encoding does not imply accelerated expansion. We therefore replace the former identification of dark matter with E9 and dark energy with E8 by two explicit hypotheses. Each requires a selected covariant source map or a selected diffeomorphism-invariant effective action. We derive the associated conservation condition and state separate background, linear-perturbation, lensing, cluster-collision, cosmic-microwave-background, baryon-acoustic-oscillation, structure-growth, and equation-of-state gates. The current MTT result is consequently an organized candidate taxonomy and a completion contract, not a derivation of the observed dark sector. A rotating profile, a stored response and a stationary residual require distinct stress and stability tests.",
+  "references": [
+    "Douglas Clowe, Marusa Bradac, Anthony H. Gonzalez, Maxim Markevitch, Scott W. Randall, Christine Jones, and Dennis Zaritsky. A direct empirical proof of the existence of dark matter. The Astrophysical Journal Letters, 648(2):L109–L113, 2006.",
+    "DES Collaboration. Dark energy survey year 3 results: Cosmological constraints from galaxy clustering and weak lensing. Physical Review D, 105(2):023520, 2022.",
+    "DESI Collaboration. DESI DR2 Results II: Measurements of baryon acoustic oscillations and cosmological constraints. Physical Review D, 112:083515, 2025.",
+    "Peter Nero. The modal triplet theory program c: A typed dictionary for geometric, bundle, and operator realizations. Modal Triplet Theory preprint, version 2, July 2026. Concept DOI: https://doi.org/10.5281/zenodo.18355142.",
+    "P. Nero, Projection-First Dark-Sector Diagnostics: Effective Stress, Lensing, and Cosmological Closure, Zenodo, version 4 (2026). https://doi.org/10.5281/zenodo.18330692.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468.",
+    "Planck Collaboration. Planck 2018 results. vi. cosmological parameters. Astronomy & Astrophysics, 641:A6, 2020."
+  ],
+  "summary": "Separates a rotating profile from stored history and tests the interpretation of a constrained negative pressure.",
+  "source_sha256": {
+    "main.bib": "626a6120684b70f79eedabd3d13fc26e14ca894aa772e9ee6118a40366af0777",
+    "main.tex": "b54041d5eda905b8f65c6bf2f8ce30271eca12bf797d7059c6dd493914d03cb5",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "2744e9aeba62ab76af6660b81c6f034c59967c9de3fa8e376866361c96c5ae92",
+  "markdown_sha256": "7ac3db6bc3efc09bffb770cb7915d5c72616d0a49ded88acb95bdc44ef6671eb"
+}

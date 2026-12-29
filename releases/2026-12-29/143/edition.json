@@ -1,0 +1,32 @@
+{
+  "id": "why-the-born-rule-and-the-classical-limit-are-the-same-a68ca872",
+  "number": 143,
+  "title": "Born-Compatible Record Measures and the Classical Concentration Limit: Separate Theorems and Their MTT Interface",
+  "version": "v6",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616355",
+  "concept_doi": "10.5281/zenodo.18261841",
+  "pages": 12,
+  "description": "The Born rule and the emergence of classical behavior are related, but they are not the same mathematical problem. The first fixes outcome probabilities for a declared quantum preparation and instrument. The second asks when retained records and observables are well approximated by one stable classical alternative. We formulate their interface without identifying them. Standard Gleason-type results recover trace probabilities only after additive or effect-noncontextual probability assumptions are supplied; they do not select an MTT source measure. The current q79 program now provides a stronger, domain-specific result: its canonical binary one-anchor Fock recorder emits an exact stopped-output measure and second-moment capture descent from the selected normal state, without an added Born axiom, stochastic primitive, fit, or observed probability on that domain. General apparatus contexts and objective single-history actualization remain open. Separately, we prove exact concentration and persistence bounds. If one record has probability at least 1 − ε, the law is within ε in total variation of a deterministic record, bounded observables differ by at most ε times their oscillation, and a record with per-step escape probability at most η survives n steps with probability at least 1 − ε − nη. These statements define a controlled classical limit. They do not derive the outcome weights or select one realized history. A protected record can remain concentrated while the environment produces history-dependent counts in a later trial.",
+  "references": [
+    "A. M. Gleason, Measures on the Closed Subspaces of a Hilbert Space, Journal of Mathematics and Mechanics 6 (1957) 885–893, doi:10.1512/iumj.1957.6.56050.",
+    "C. M. Caves, C. A. Fuchs, K. Manne, and J. M. Renes, Gleason-Type Derivations of the Quantum Probability Rule for Generalized Measurements, Foundations of Physics 34 (2004) 193–209, doi:10.1023/B:FOOP.0000019581.00318.a5, arXiv:quant-ph/0306179.",
+    "W. H. Zurek, Decoherence and the Transition from Quantum to Classical—Revisited, arXiv:quant-ph/0306072.",
+    "P. Nero, Canonical q79 Fock output measure and second-moment capture descent, frozen contextual source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_fock_output_measure/artifact.json.",
+    "P. Nero, Minimal q79 recorder action, frozen contextual source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_minimal_recorder_action/artifact.json.",
+    "P. Nero, Hessian square-root to minimal recorder source, frozen contextual source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_hessian_recorder_source/artifact.json.",
+    "P. Nero, Continuum Hessian-to-recorder compiler, frozen contextual source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_continuum_recorder_compiler/artifact.json.",
+    "P. Nero, Projective record descent and long-time limit, frozen contextual source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_projective_record_descent/artifact.json.",
+    "P. Nero, q79 operational ontology non-entailment, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_ontology_nonentailment/artifact.json.",
+    "P. Nero, Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory, unpublished version 2 (September 2026), subsection Operational data do not force many actual worlds.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Separates preservation of a likely record from the assumptions needed to apply one experiment repeatedly.",
+  "source_sha256": {
+    "main.tex": "a2c1a050d858cecf02503a8317c84d7b4bb59812fbac0991aa63d40b9d4a90de",
+    "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "b14d18dd4846e827aa99fd4387208afe922c7b998b67485d5d7f8ba27e5c7aa5",
+  "markdown_sha256": "4898ed556c75dfda645ff6e2e4041c2e76cadf784b3cc13d43e43cfdfa700410"
+}

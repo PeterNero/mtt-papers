@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-29",
+  "model": "Full Q79; q=79; F; m=1",
+  "editions": {
+    "102": {
+      "edition.json": "fed43ec742219b08c1bc870555d96baad0145fc459d928a875d9bc476449c6a1",
+      "main.pdf": "fac6a935201fd7fd536dcdf701655d55255a4159bf240e2f55bd91b6abe53e67",
+      "main.tex": "ae3def9d602b22fba9598b1e29b542d0d108d717716b3f33cfc184b8fa703a67",
+      "paper.md": "13850e9a6d5f7edf8f18c3f401ca96ea0a4307adebf0f764d28d08da487e78bd"
+    },
+    "103": {
+      "edition.json": "a0c14cf7fb65540823c0e1b0fbd65429ac501cfa2abfc7ed6d66a6d0e07b4044",
+      "main.pdf": "4976be97c4b2a4dab8c9ad80f5e2476441084b762d48f9eaa1e75a3f57ac29ba",
+      "main.tex": "f694dcdcee893a0050b9ee5c61895e191533b5df088c2c4095605c7f511122c3",
+      "paper.md": "859eda7bd6e6af08a345813eb14f9af4472ed4b3f74d0176e60eee411588ea6c"
+    },
+    "106": {
+      "edition.json": "04a5689dc9e136fb54efd35b72cb6c546260c32a7cce571541a68e9e54aa287a",
+      "historical-notes.tex.txt": "f11faeb0d7abe506fe9e8414171aeb9ab3af433da9df640f806e6bcc18197920",
+      "main.pdf": "5868ad63a45239494f0ef1c481d3b6e6467e36364993926eadcc8a701209ae3a",
+      "main.tex": "8b02e08f1ce2763825302f05ed094d61f32ba64a8a0fdde3e601ffd79054dc14",
+      "paper.md": "a978ef20876db56ffc3c44fb81cfaa96720144877f18aa97e7b100ca501a7df8",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "108": {
+      "edition.json": "fa79feed845ac933f7bfafb7c57741880b145012e904600e549b0c6d68037953",
+      "main.pdf": "dfa31a6d55c12736d019b900e107e30bf549b95065acf0f3d7fe8e558491ddf1",
+      "main.tex": "eaf57f7dc00ba828c6fca3711dd77f460d3b99b75aeb028fefcc6b58e6725c8e",
+      "paper.md": "e081799f460fee5bae24f1333cc6e413edb110417b53142d806abbf7c092d8f6"
+    },
+    "109": {
+      "edition.json": "98cff528692753147cab0015b3883c15003ffeb9f28c93817b39c1f3b05dede9",
+      "main.pdf": "d83733703a1f92ffa697ee9100a886d1d296d4c3deca4f428c6cf476923d1af3",
+      "main.tex": "a0003f853dfae320e0bccd7054161c37629b12c9546e9701e0ab8535ffc8dd06",
+      "paper.md": "246247f529c7c9eac9940b10232382113928a9ae1d51705a185e3c4ee6cfcc59",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "119": {
+      "edition.json": "4df427c340bd88a79df644a2c902919dfe579603fff2a303ce02590547e8c991",
+      "main.pdf": "3cd6da4569e0936b912ec2a6e6d65e624d701a0dbc37019cb109cb13d07d6153",
+      "main.tex": "383075a834c113c414fc2b0c7b1bd699fe2ceabbb6dfe3780d626c4490033f88",
+      "paper-markdown.lua": "87f75625937572500559131217561f47781fc9059d5815305f0dd94c4eaf708c",
+      "paper.md": "d94258934389204b7a5c3395fa119427019301a66b33ddbd21da8e895d390409",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "120": {
+      "edition.json": "78c3c6f034053dcca656bc9745dc4a262c70293194e7b3cba9c1ab7cc2607467",
+      "main.bib": "626a6120684b70f79eedabd3d13fc26e14ca894aa772e9ee6118a40366af0777",
+      "main.pdf": "2744e9aeba62ab76af6660b81c6f034c59967c9de3fa8e376866361c96c5ae92",
+      "main.tex": "b54041d5eda905b8f65c6bf2f8ce30271eca12bf797d7059c6dd493914d03cb5",
+      "paper.md": "7ac3db6bc3efc09bffb770cb7915d5c72616d0a49ded88acb95bdc44ef6671eb",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "122": {
+      "edition.json": "01582bf597aba65745ddd34f6671eb7e4911a5e842b8e046f7b5e34ef8a54da5",
+      "main.pdf": "38c17a1179ec57fb5e9ef5606c31658159705495d15fded9d22ad6e13d11b544",
+      "main.tex": "2b4210ea0a08db111c5b57ddf620f8bda1a8e607734eda6d7b46a876e7911c90",
+      "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+      "paper.md": "aee0de3d77d5d162687b6b5609ebf0011d559f32d2f81f80c187d4174878ea5e",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "123": {
+      "edition.json": "f3e05e9718b6b31619a91ea246733f7bf45271518d500663cd69339ed70a6bd2",
+      "main.pdf": "edba5c7b6e254b2b45dedeee65d287cbc280b11cd4af9b57efac7d637dc77a43",
+      "main.tex": "d63006ab7ff180a1137c7406907e6621c8d0515a2b327ef32c84211ec7948023",
+      "paper-markdown.lua": "e2d9dc1bb98f171ad4cc84a13c02f19fa01600036e9332679bf0382413810c3b",
+      "paper.md": "cd7acf0b937dfc4a55dac11c22ec1544bc149c8af3a0d5ea4da22b5577e2b8c7",
+      "series.sty": "11cfb5b6b4161f1e60935127c22c0619bfc67286dbc229d044ca2f4641bf8fbd"
+    },
+    "124": {
+      "edition.json": "3da01d4ec6c3744d8e6b591703bea7ddabfcfd22085e6ffd92ae4d6137cc321d",
+      "main.pdf": "8b6bad98e2c8ac8be33efb1a6dd4a9031e7a6d621cda536cf1737716721d9515",
+      "main.tex": "651ba658a2c1b76bfac26831be07c524656b0c46ecbc149f2bf6633bf0d8dd1f",
+      "paper.md": "5c1ee7cf9f1168e9d1035e52a9f06619b11865950acc2dc5d6ff4e892516ede3",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "125": {
+      "edition.json": "a5a314abbb11303b2a680721ed7c3673cd7cdb2c79290692e6e755cff4d916df",
+      "main.pdf": "8aa97ca6ad76a80b1f467a5e50e88ef1f81eba22782ce7657d404b9ade64ea83",
+      "main.tex": "58141a8715463c306882455f9197c80fbab5aa649e25e512a299b017ac61028b",
+      "paper.md": "bba792dbe9f7911d398088815cb5920585f34c4d0f181ef0667ad3c593b0190b",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "129": {
+      "edition.json": "01d015d2b248352d3a51ffc9d8733f968d9e8a7710b0d465fb17c8baf19edc46",
+      "main.pdf": "db9be4c31a24eed58957438761e319c26e11352ffab8627196c0490e005fe79d",
+      "main.tex": "7cf9e4b0cd3a164b6a785a1e3ca3f5cdfa7c0507e304a64da71c36e26401261a",
+      "paper.md": "e2dcd54f0a3f800f05140404d9e56dc78899a997bedabfb477d2e4348b30e7a2",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "136": {
+      "edition.json": "d0e279b436a31f498d2895b3caa2febc13159cdf80dcfa635e665a83ffdb6a95",
+      "main.bib": "1f612030553d47492cb1fe4aee79b9a3af83f5e1e3a0432cb28c641f292b2935",
+      "main.pdf": "bec90e40fa614ab2e2207291a94ff20dbe77f7debf8121e4796a64e43263a649",
+      "main.tex": "8e5b47cc31d8197a4878950a3880fd0a7bb700f5ce6b3fa4c0e9e135f5a85f5c",
+      "paper.md": "c7bfa790d3f9eae0cddff5f3b358a23a1e9ee694d8ada871a38f51559a7896bc"
+    },
+    "138": {
+      "edition.json": "ae8d022decb3f627c3ce1c561fdc72e1fe08a422776c4a1a1e478565d4c3eff7",
+      "main.pdf": "6cb5532b66094b236b6a2b5672f85e7979faf54f097894acccc4ff39502e81f3",
+      "main.tex": "f529f7e90ea5632bcc70eb902da10444fcaf3fe3c4106501a86bdcefd35d649f",
+      "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+      "paper.md": "f9a2ff8c3310bac14a4add31310d27a919814a789a921d94197859a6a091da8e",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "143": {
+      "edition.json": "460047778b4b23fa9c373fafe9e67ba3d84382bb1b918084f96b7a286c6c34a1",
+      "main.pdf": "b14d18dd4846e827aa99fd4387208afe922c7b998b67485d5d7f8ba27e5c7aa5",
+      "main.tex": "a2c1a050d858cecf02503a8317c84d7b4bb59812fbac0991aa63d40b9d4a90de",
+      "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+      "paper.md": "4898ed556c75dfda645ff6e2e4041c2e76cadf784b3cc13d43e43cfdfa700410",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "145": {
+      "edition.json": "f625805634ab4995e334257165cefe0c23f75c1b5fa0416adcfb1eb0ad9ff40b",
+      "main.pdf": "8d952a761c9062cb91b168a7e68c704f4ec4e277c907d6e39b72865ca3718e70",
+      "main.tex": "33944af85f38989a3820be7d3e28009f36369f0034d71b070a25d3afe8de9ef2",
+      "paper.md": "4246cb4301afd4fc0f255e0ba123881fccbcf804eaa9d951cde05c60b791ab03"
+    },
+    "001": {
+      "edition.json": "4088db62986183cf17722d948dfb2bb3c1a8ed759e6d20df0ab43165acdb26e1",
+      "main.pdf": "61c7653ae5d7cd8f42e7fdd2abcf7156c86bd7d8987d33b9ee6a12e66c6536dc",
+      "main.tex": "27e1c93761e3f9be28e2980c46e52613776c79dac509f5e85a5815ea9ea8faa7",
+      "paper.md": "7a1e449c0656ba34e5ce682bf98785054c67af5c9bc727e6652a9051d0618776",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "007": {
+      "edition.json": "41a869332e4c79797a0dc965d59b4ac2c89bd01ec87899cfe6bcde17c998ad6d",
+      "main.pdf": "1c2021bf863123acb554a809ad1ba850f113002270043d0e05f056e044c8e1ea",
+      "main.tex": "d2b05ae7f3dd63dbe6824e2e74024d69337daa5d1bba21ed13d1fcd82fb59d85",
+      "paper.md": "50f41e959d278f5b47e58a1e54e10d1b3b2d42d3023c0df502f1846287786fb9",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "010": {
+      "edition.json": "dc36c09bf58219fb80e7c4b4a27b38716ee9a4e96e59e9d34a95d4f3b686a7a3",
+      "historical-notes.tex.txt": "3a67ad8320b6bf435864acd6ca577b08d469ee85570cc39ae2cb241feec2796e",
+      "main.pdf": "6f741aad2abcd18728402a190eee24c0d2ac258e5032c413ffd75c2dba3be586",
+      "main.tex": "75443a9d61732a4a066c54e8163651927bedc37fc702e18641d05b9be9a557a5",
+      "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+      "paper.md": "1fc6d88d27339f81e6271043a58466c29e42198a0d8828bd085a2ffef5120294",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "017": {
+      "edition.json": "083ec2bbf71899ae844e911e01925a8423f3ee2a21226ec46ea47fee0362010a",
+      "main.pdf": "56fca9f9750c6703b21c1d8d7256bbbacea01fbc3de4413d0d1a560084d38a67",
+      "main.tex": "03b628f05579b2560c8454be966a1173dcdfd3b562747e08487f53d380dea9fa",
+      "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+      "paper.md": "c7ba087324a55483cc09d9b777b57bbdcbee308414ec83b779f2dc0bd9474c90",
+      "series.sty": "11cfb5b6b4161f1e60935127c22c0619bfc67286dbc229d044ca2f4641bf8fbd"
+    },
+    "018": {
+      "edition.json": "7f4f17106be38bf6f47a1f82844bcb2ca73654dc6d5047eda953314c53658e38",
+      "main.pdf": "1cda6ea1f5527779b687bf70959d4fa5d61b374bb02bc86a3384e06eb6ddb039",
+      "main.tex": "91bda360da7514080acf5f8af88a415fe6816f14cb9bcee53a0275acfedc9e0d",
+      "paper-markdown.lua": "e2d9dc1bb98f171ad4cc84a13c02f19fa01600036e9332679bf0382413810c3b",
+      "paper.md": "7388d379163584584a26b6f72631f621b3adb37eb282f9c8d4c1cdf634fbe11d",
+      "series.sty": "11cfb5b6b4161f1e60935127c22c0619bfc67286dbc229d044ca2f4641bf8fbd"
+    },
+    "022": {
+      "edition.json": "d7fc7bef17956094ce181b9e4ee68bcb51f9b83aa437785ae4487f2218a779b8",
+      "historical-notes.tex.txt": "288e1c7c1053f5ae7ccab062dba37848fb053baef5beb5e2f2fdf97860bb780f",
+      "main.pdf": "3ee0822b5d99b9ee37c6b02596b1d04d97eb73d1371566efe2c22c0bb9771b25",
+      "main.tex": "0626dc875e16111e6aa367ddb10c62b713c719e957c62fb9421593cc753bdcf4",
+      "paper.md": "5f88dbf2082d92d78e47fdb003875e825f42a91947da8f81b1f534a455995a00",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "023": {
+      "edition.json": "1c57298b7c9b7579c39f163ae9522454d5c1632aad1b6fe171bfa119742283fe",
+      "historical-notes.tex.txt": "27bcef5dd47138899ddadfb55ba0be8ec5a43c0b0eaf17bbff0952729ecada14",
+      "main.bib": "0658abdb941e1074e3d624255d2ec486a515622b5987e0f53e87ec94dbe53e11",
+      "main.pdf": "f81683a8c7411d8143d6875eb53de07aaf3ec5f22920e0948e7f103893ce4bdd",
+      "main.tex": "82187327c896681ab79bcb0814ddacbc758e3e3910e628553427ebc607922222",
+      "paper.md": "f99af31fc133861ef11410b0833189c9364e8a55414f692847acd3a57da83984"
+    },
+    "025": {
+      "edition.json": "1af9004a83eadf03bcc94b3b8a9b09529fcd4798c6f3a61e87eea0ee57b5fa09",
+      "main.bib": "33d3f5e3e6543bbd1103983c72ff2854defe4bd334668590edc948f304a05413",
+      "main.pdf": "377d9f6b58f8bdadc93e3e66323856aa57b9fa04869b8270e4854e3d0690e3cb",
+      "main.tex": "6252e5c2f034f9b16d52776848471879cce8b0cba0dd0211162cd9d1a0e3fc9e",
+      "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+      "paper.md": "34d8f221399d31f07b865a8617bc610c08fda64ed2cbaefaf0b7f881909ee055",
+      "series.sty": "d850b60db401996d33e22cafbe1f89180e4f5581dd2a4024b84d8ac403795533"
+    },
+    "030": {
+      "edition.json": "7fd3a72a60f7edd5e1e065b8733c5fbb57d0564ba3ac0e3d3a07a16ff0d52e5a",
+      "historical-notes.tex.txt": "e3574747b4d956d5b95c2c770f9142430314e6ca32c33e7c1e20e120446fe210",
+      "main.pdf": "cf21cabbd71f9076776fc68ca285ed5a70b319d79204fed0c0fb96a66bd1a21d",
+      "main.tex": "0de279ea6013027c75aa7675e293503755c87256f2e7cd9751c2ba77abac4522",
+      "paper.md": "f71084f7ddd6b2fb837b01400a4b880f0ffe00603caab821bb815bcc14d4cd4a",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "039": {
+      "edition.json": "c212f4ba8d709e9beab8f5f85b548cc7d6d1efb71b29f2c13b62dbd276e867b4",
+      "main.pdf": "ac666d9262732cc1a4d0a5e521c9fc89a663c8e6da5d6946b6f20581b2fe9d5a",
+      "main.tex": "2dfd379cae9dc725798800c1f162403e5622ae7a7b719305109095ae81161d48",
+      "paper.md": "e7520c3520d1905ecfe52a33d4c8b0ee6745f579424a5a59b62cc58fd90e8550",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "041": {
+      "edition.json": "150deed8c211b4c3f22aac9ff5426b8faefa7cc8a70be97a2c7a4ea860bc7e8f",
+      "main.pdf": "a149b30e9c9d501e9661566afb711059b8d9f3a83d6797ef6593639f8f941433",
+      "main.tex": "9164b291508d704c306cf2d093f7c2df53a61a591b8606bccfb3371f118c8156",
+      "paper.md": "9bec9acef9065213cecbd21fed05e806e9e08e80c069d58031fa777018f81a81",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "042": {
+      "edition.json": "50614bccdc9ef100c246ed90d4d5af96678d869a12e37ef8026cbd06abd82523",
+      "main.pdf": "439a47ed2dd2710e95c30abad5a87dfaa81e2ef5a2fa284c99cf82d812dbf93e",
+      "main.tex": "c25f9b4ac4dda114d0692e506bf0cf5705be793336ea7eccba5a99b7fc8d0184",
+      "paper.md": "eec7e1c002e871a5226cc1d1e5a0fdb40aff11eb7e82fccdd17390a5943819d2",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "055": {
+      "edition.json": "b73bd93d1dfde8859dfb57fd7262b2c679c8f796f892a740ad7ea23bcf499da0",
+      "main.bib": "53ade041e632eceff1b95f4d218a4a13d112ad675f1e3b2e24851405d8766184",
+      "main.pdf": "eb35560c337bc3684a149befe662858ab52837c77ad00a29570309ba7f649943",
+      "main.tex": "2a199cf1684491d67c18d1a0b6346e11841fcc63004ebbe2b93dfcbab02fe7b9",
+      "paper.md": "3898d10352d49ae9d313c874f849aa79162296c1ddda9bb2735dd674ac502db2"
+    },
+    "056": {
+      "edition.json": "4bfcd824c18cc5bfdd2a36c8b3860e6909ac1084f276982d2c93bbbbb7308aea",
+      "main.pdf": "a70eda61a0a60b345af093a16fef66e1ac635302714cd249c6444778496c89f4",
+      "main.tex": "15fd569fdbc8ed7752034efbf96b69ee9c1f9ce755fdd874d6d7fb76280d3be3",
+      "paper.md": "1a3387d8ae1122131df251ccca98be9ce60549d084ffeedc3f4978007426951f"
+    },
+    "062": {
+      "edition.json": "57e2f8f12d97a9da6835598403d5a65ecedd415da53e5ba1bd1385c5e7f2d561",
+      "main.pdf": "76e7c2f5084db872eedf2b8e14af9e83c6eea61dd0141096aea74a7fdc26691b",
+      "main.tex": "6b648b78b865f0d8d566ac9899ed8177464be314569747e4368efaedab56d4fe",
+      "paper-markdown.lua": "6844811fc33e9c01e54821dcab5e61e435edafa3b4e7970a6d1b8a078ec738b4",
+      "paper.md": "9b0a251508950978c22dfc3227312cf6966c8c2de0a6be558dcad59bf1570db6"
+    },
+    "065": {
+      "edition.json": "e8203ec7aa4ef3350bae634b15d710e0f4389cba184da98c20bf0ab3310ae48f",
+      "main.pdf": "d7d7ed3cb29a7038b3a8979185d6eddfb88695660ad58b66cac4e86aac4dd750",
+      "main.tex": "4f1ebd2233bc814cd3dabe2aac91eb3b0a6e9c58ce5e11753ca94c72952dbc74",
+      "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+      "paper.md": "30d350b34059bc300a7d426dc0291f62df74c4ee570ebb614820e0c8dc1042b3"
+    },
+    "069": {
+      "edition.json": "062202b0028b876530cccde0a79ff0cf035e3a6c7bf14297548c25839b40eb72",
+      "main.bib": "357392c2a2a248f2f232333980952d3aae2e99ba6c3c614b6ea2b379fe8cf0d9",
+      "main.pdf": "3f04c115ea8553030e4c3883ad23fc839765a8dd76cee9fa4e0e396441f444cf",
+      "main.tex": "b87d3852d9668811549c8ac5a65b799f78cfebdf9ccbd458fe31989feb025c84",
+      "paper.md": "ca43f6e18cc56de1303bdd38bbc08ba65708604ce7affbeb506993d610e25241"
+    },
+    "070": {
+      "edition.json": "249523459d7670348f883cf0d2c1baa5c8cf0e0e821d2b3533fa175bdfffbfe2",
+      "main.pdf": "e300b80304bab901bea8f298ac35e3ed82c797c63acbcfecf6c7497967b8d282",
+      "main.tex": "07b1c927ecb8a660bd4ab511c50239ccc5eb68f5f8680c295ae1cded491c92f1",
+      "paper.md": "0d728ae68648b9974cf8c3156cb8cd45a87bcb359455b12248c5bf22ab176ac9"
+    },
+    "071": {
+      "edition.json": "185f6468d7843ab437b43cf8614fd881e4a9bf73667408478749d538666d8ca2",
+      "main.bib": "be177ec666f1c58498af4ed8e54e6e6950c8f6b89ad4327a5595a1621c4e4527",
+      "main.pdf": "d21b0a599c982e82d3e7dad4d1611182c1915b5156a887d573a991197fa68468",
+      "main.tex": "b53c4c2dd31d9fa52e684c3f7e993b34ccd29b69d7db177aafac3fc66e1c17a5",
+      "paper.md": "a34a3b992d65cce7d2cf99ef7e3d158186b25f66268320581b602159839e53c6",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "073": {
+      "edition.json": "fa5054c2c48c8d28adad7c40c7c02448015692dd79428a2c1ff94441c7861ea2",
+      "main.pdf": "b373f20a73e379115805b305a2f30b47021e11c015bfac017a78f2320c4ee9d5",
+      "main.tex": "3979857e352ce4c6baaa7c3a137b8aa5ca65736db118196f99747a9d604c5e9e",
+      "paper-markdown.lua": "e2d9dc1bb98f171ad4cc84a13c02f19fa01600036e9332679bf0382413810c3b",
+      "paper.md": "b996f5cda790cc8fcefd06e4d534dcdfc439093f4ab98d1c6f1a8a1bffede1c9",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "077": {
+      "edition.json": "1e4712da794665af1db7f2d199bdd707e973c5d47791a86e9c2798eec5785840",
+      "main.bib": "ecc8332102e484d50b5e181bebe995c06a07ce8ad2189f194c90c4625866b974",
+      "main.pdf": "4abb505d338dbe682b329c611fb41d96c9460657e1e0e9f9e5d0d63008c176b9",
+      "main.tex": "2a1ff60c1712b07bb2006d655983f6572c9203ee5dbaf547ed0790bc840f0f79",
+      "paper-markdown.lua": "7a54c3f4ccbcc2fe2aa1efb80ca6bfbb9ae5bc3ec8bacc66abf4caee1101130d",
+      "paper.md": "bc90f84ca7f4bd8cd3d3b18087bf5c1d47b57ceb4d0d26fdab4bd68a68e7f211",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "083": {
+      "consumer-qm.bib": "4cff919b83d226bbc016f5f691760ba3a514d81a846d08af88e717351b434797",
+      "edition.json": "97a6cda53de1d88e535c77661e0604f8266907a8ee0d8db2abdc7a620a5aa22b",
+      "frozen-qm.bib": "814c818908da543a6b30d0691cd24dbf2bb75cd25bf7ceff28cb638f3fbea931",
+      "main.bib": "9d085831553c9e6897f293deecb5cdae1dd69fd31966304e9cfbac48681398f7",
+      "main.pdf": "43ef70d072b978a2a8631f72aec6e0e335b3405927fea6337719c966f0ce2831",
+      "main.tex": "c057fde2a0c13e9f2bd2dcd062bab73ecfa3d9d205a4e8d971d28ebee9f7362b",
+      "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+      "paper.md": "69c09d93bfd418c3888ac463e94479b0999746e855b04f5f1390371f217f63aa"
+    },
+    "084": {
+      "edition.json": "622e180ca9107b5ff02749bab27f941405b16175ba29b3036ca886bed0584ed8",
+      "main.pdf": "f161591e00cd40bdb59bc0f4532bebfb7226bb5783cb816301157cf3886453db",
+      "main.tex": "6662695b9a3ac9f10b0137c0e2b64d4c2186e8a50e81e20f971af63638805b72",
+      "paper.md": "b6260903ea57cfa8c0328f8889f4a211473dc2d8eef0c7ebb522374af832379e",
+      "series.sty": "9d835162f61bf398fe2c471fd20e4e1c3d3fb0008416c07f7169120d069c2a2c"
+    },
+    "088": {
+      "edition.json": "a541b6a95a8d830689a3506d8f8238dd745cf3ee50e2ca56cb1d9112589e8ae0",
+      "main.bib": "2d01ab99e106970463cf6b4c9388d8c98c38a7670620a91796b4a839d9988148",
+      "main.pdf": "63c06e84074d04bb566d84cea4bb24c48650293231f205a8076797e7b8be7f3c",
+      "main.tex": "1b83596988e0573a358759cc50e4b1c89c175ff690b2839444ed6cffc04c1f08",
+      "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+      "paper.md": "30daca5ac1afd5c02b4858e826fbe3f1fb59e81ce2e68a9373efe23209eae0fa",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "094": {
+      "edition.json": "64badb4df8e7b3569678f94315d057cbb0c74843b528b432c153b5333dcd457c",
+      "historical-notes.tex.txt": "59515683442479037032ae1fe07d19b954cc7b4a1764f5002b7f7470b243b39c",
+      "main.pdf": "82a2a0b32df6dfb07f486b5489406bf8114196056df814a889c6de51e2a05c3a",
+      "main.tex": "bae4fffb1e84e76270ff3c8c46dcf2af8142f0cf265470256b90b91dd7a77bba",
+      "paper.md": "921234d954ceac78fb899187d20132ffc5ba80efdb686d91c4fa48fe61b0c9cf",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "096": {
+      "edition.json": "fe2bfccdb9214f71188c4d43dc5303275beca9de396fd7834992b72291682716",
+      "main.bib": "77e433f661587efcb0dc3703a334ea05ea491bd677c87283e788f7451f8cbb00",
+      "main.pdf": "58ec75c89851c8897b8e6b4c270fa1fd66414eb91491d64bc6dcf65c7b30e3c0",
+      "main.tex": "30c4acf52444e9f41d5026c78ea75708ddaa337fd4829d33feab88c46b79a8d8",
+      "paper.md": "0e33074073974de4648561663fda17af573f8e9d4477d856e12c0e7567547744",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    },
+    "099": {
+      "edition.json": "11e7f76c09ae67d7626b5d8982e901abcbf474f8e5d85190f6381740743a3724",
+      "main.pdf": "2ba7943a0d67b10fd0c2aab2e4f13529a6912aecaa005fabdef8b8497b3f72f1",
+      "main.tex": "8fca2eb3c5c6d11461e2ffe460a78578acececcb686b26cdaed2fd56a224c7e7",
+      "paper.md": "7ad64a7f71d05eb4b993ffd32aa387922f8f1c801aa807592d1e70f75764ee7b",
+      "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+    }
+  },
+  "checks": {
+    "cycle.py": "0683b8c01b30d98296c454a90d915c9ffe2b87ac866baf738dc424d9733e1242",
+    "heat.py": "a23d4478529d887e1b481fabd7136d4ce21404d017f890322fdbfe351863703d",
+    "motion.py": "ad164c68f9f255f17128343b9caf169937089133fa9cfcb133e935b74cd94618",
+    "README.md": "17c0ee9924a98d8bb219b832c33b47b0feaeff76b649f93aa4d866159260bbbc",
+    "returns.py": "60b755accb1e0fd167b3f12f7f186b94533f66ef297623f26bf11d571b57b191"
+  }
+}

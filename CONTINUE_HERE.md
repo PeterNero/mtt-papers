@@ -1,5 +1,14 @@
 # Paper Continuation
 
+## 29 December 2026 | Full Q79 and the material response
+
+For the 43 revised editions, start with the
+[dated index, result map and checks](releases/2026-12-29/README.md).
+The [Q79 paper](releases/2026-12-29/056/main.pdf) and
+[roadmap](releases/2026-12-29/071/main.pdf) distinguish a conditional
+finite response from its physical selection. Older working notes and
+the historical flat catalogue do not identify these editions.
+
 ## 19 December 2026
 
 Start with the [Q79 revision record](editorial-reviews/2026-12-19/SUMMARY.md)

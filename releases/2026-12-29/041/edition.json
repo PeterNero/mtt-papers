@@ -1,0 +1,37 @@
+{
+  "id": "execution-of-modal-triplet-theory-i-gauge-hym-threshold-abc17efc",
+  "number": 41,
+  "title": "Execution of Modal Triplet Theory I: Gauge, HYM, Threshold, and Axion Status after Profile-Standard SM Closure",
+  "version": "v7",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616242",
+  "concept_doi": "10.5281/zenodo.18262313",
+  "pages": 9,
+  "description": "We report the current MTT gauge, Hermitian Yang–Mills (HYM), threshold, and axion execution. The selected gauge profile is transported by SMDR v1.3 to Q = M_(t) and enters an eight-row positive-definite precision object; embedded renormalized-Standard-Model equivalence closes at the adopted one-shared-physical-primitive/profile standard. Native bundle automorphisms give the faithful gauge group (SU(3) × SU(2) × U(1))/ℤ₆, while the selected finite gauge/ghost spectrum source closes 10/10 with zero continuous parameters. The Higgs heat trace differs from the family trace despite equal logarithmic moments. Its one gauge direction cannot set both measured ratios. On the selected q79/F/m1 rank-two bundle, the literal Cech–HYM witness closes through finite cocycle and continuum-tail certificates. The internal K_(threshold) response ledger also closes, but physical threshold and mass-scheme values remain profile data. Strong CP remains open because the complete E₆ color anomaly cancels and no selected flux/threshold axion-current map supplies the required nonzero low-energy effective anomaly. The calibrated gauge comparison is consistent with the adopted profile but rejects the tested direct common normalization of the Higgs and colour terms.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Admissibility, Encodings, and the Structure of Physical Description A Typed and Tiered Corpus Roadmap, v15 (2026). https://doi.org/10.5281/zenodo.25507687",
+    "P. Nero, Modal Triplet Theory: Foundations, v13 (2026). https://doi.org/10.5281/zenodo.25501954",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints (2026): I https://doi.org/10.5281/zenodo.25500733; II https://doi.org/10.5281/zenodo.25503952; III https://doi.org/10.5281/zenodo.25500917; IV https://doi.org/10.5281/zenodo.25500976; V https://doi.org/10.5281/zenodo.25501067; VI https://doi.org/10.5281/zenodo.25501094.",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, v4 (2026). https://doi.org/10.5281/zenodo.25504457",
+    "P. Nero, Conditional Closure Relations in Modal Triplet Theory, v3 (2026). https://doi.org/10.5281/zenodo.25500306",
+    "P. Nero, Coherence Capacity as a Control Budget for Effective Descriptions: Robustness, Composition, and the Limits of Resource Language, v5 (2026). https://doi.org/10.5281/zenodo.25500317",
+    "P. Nero, Dynamics of Coherence Capacity: Constitutive Transport, Balance Laws, and First Exit, v5 (2026). https://doi.org/10.5281/zenodo.25500387",
+    "P. Nero, Modal Triplet Theory and Nonrelativistic Quantum Mechanics: A Coherent-Sector Reconstruction and the Born-Source Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502364",
+    "P. Nero, Modal Triplet Theory and Quantum Field Theory on Curved Spacetime: A Selected Free CAR Net and the Interacting Reconstruction Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502330",
+    "P. Nero, Controlled Coherent Reduction to Four-Dimensional Einstein Gravity, v5 (2026). https://doi.org/10.5281/zenodo.25502121",
+    "P. Nero, An SPT-Filtered Euclidean TT Model and Its Conditional Perturbative Properties, v6 (2026). https://doi.org/10.5281/zenodo.25502040",
+    "P. Nero, Measurement as Physical Disturbance, Outcome Completion, and Record Stabilization in Modal Triplet Theory, v8 (2026). https://doi.org/10.5281/zenodo.25501621",
+    "P. Nero, Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges, v6 (2026). https://doi.org/10.5281/zenodo.25503153",
+    "P. Nero, Modal Fixed Points, Bell’s Beables, and the Limits of Factorization: Upper-Local Dynamics, Nonseparable States, and Operational No-Signaling in MTT, v3 (2026). https://doi.org/10.5281/zenodo.25501774",
+    "P. Nero, Temporal Bell Inequalities and Global Consistency in Modal Triplet Theory: A Conditional Sequential-Instrument Analysis, v4 (2026). https://doi.org/10.5281/zenodo.25503508",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, v4 (2026). https://doi.org/10.5281/zenodo.25502168",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Compares the calibrated gauge row with the distinct proposal to obtain the Higgs normalization from the same weighted trace.",
+  "source_sha256": {
+    "main.tex": "9164b291508d704c306cf2d093f7c2df53a61a591b8606bccfb3371f118c8156",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "a149b30e9c9d501e9661566afb711059b8d9f3a83d6797ef6593639f8f941433",
+  "markdown_sha256": "9bec9acef9065213cecbd21fed05e806e9e08e80c069d58031fa777018f81a81"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "why-decoherence-cannot-replace-measurement-a-projection-f6e29ea2",
+  "number": 138,
+  "title": "Why Decoherence Cannot Replace Measurement Outcome-Resolved Dynamics Without a Fundamental Measurement Postulate in Modal Triplet Theory",
+  "version": "v8",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616349",
+  "concept_doi": "10.5281/zenodo.18261892",
+  "pages": 13,
+  "description": "Measurement is not taken to be a fundamental act, an observer intervention, or a separate kind of physics. It is an ordinary system–apparatus–environment process described with a retained physical record. If that record is discarded, the same coupling is represented only by a nonselective channel. Decoherence can suppress interference and stabilize preferred records, but the record-discarded channel does not contain an outcome label or a conditional state update. We make this data distinction exact in finite-dimensional quantum theory and then state its consequence for Modal Triplet Theory (MTT). For a pointer resolution {P_(a)}, the dephasing channel Δ_(P)(ρ) = ∑_(a)P_(a)ρP_(a) is completely positive and trace preserving, removes every off-diagonal pointer block, and preserves all pointer populations. We prove that the same nonselective channel is compatible with distinct outcome instruments having different probability laws. Hence the channel alone specifies neither records nor their probabilities. An MTT basin boundary or chart exit has the same logical limitation: it marks the failure of a supplied effective chart, but it does not choose a successor basin. A complete outcome-resolved model must additionally provide an outcome-indexed completely positive instrument or a normalized selection-completion kernel, together with its source and domain. This yields a rigorous conditional bridge between record-discarded intra-basin suppression and record-resolved inter-basin continuation. Both are ordinary physical dynamics; the distinction concerns which data the effective description retains. The current canonical q79 binary recorder supplies an exact stopped-output law on its declared finite domain, but general apparatus contexts, a universal Born-source theorem, and objective single-history actualization remain open. Projection, noninjectivity, admissibility loss, and chart exit alone specify none of those missing outcome-resolved data. An example separates record stability from reset of the interacting environment and from selection of an outcome.",
+  "references": [
+    "E. B. Davies and J. T. Lewis, An operational approach to quantum probability, Communications in Mathematical Physics 17, 239–260 (1970). https://doi.org/10.1007/BF01647093",
+    "W. H. Zurek, Decoherence, einselection, and the quantum origins of the classical, Reviews of Modern Physics 75, 715–775 (2003). https://doi.org/10.1103/RevModPhys.75.715",
+    "M. Schlosshauer, Decoherence, the measurement problem, and interpretations of quantum mechanics, Reviews of Modern Physics 76, 1267–1305 (2005). https://doi.org/10.1103/RevModPhys.76.1267",
+    "P. Nero, Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges, v6 (2026). https://doi.org/10.5281/zenodo.25503153",
+    "P. Nero, Gravitationally Induced Collapse as an Effective Limit of Modal Triplet Theory, corrected version 3 manuscript (2026).",
+    "P. Nero, Canonical q79 Fock Output Measure and Second-Moment Capture Descent Theorem, MTT QM Source Proof repository (2026). https://github.com/PeterNero/mtt-qm-source-proof",
+    "P. Nero, Modal Triplet Theory: Foundation, Zenodo (2025). https://doi.org/10.5281/zenodo.16949762",
+    "P. Nero, Canonical q79 Fock output measure and second-moment capture descent, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_fock_output_measure/artifact.json.",
+    "P. Nero, Continuum Hessian-to-recorder compiler, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_continuum_recorder_compiler/artifact.json.",
+    "P. Nero, q79 operational ontology non-entailment, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_ontology_nonentailment/artifact.json.",
+    "P. Nero, Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory, unpublished version 2 (September 2026), subsection Operational data do not force many actual worlds.",
+    "P. Nero, Born-Compatible Record Measures and the Classical Concentration Limit: Separate Theorems and Their MTT Interface, current version 3 (September 2026), Section 4. Released concept DOI: 10.5281/zenodo.18261841.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Distinguishes a completed register operation from erasure of the geometric history that can affect another experiment.",
+  "source_sha256": {
+    "main.tex": "f529f7e90ea5632bcc70eb902da10444fcaf3fe3c4106501a86bdcefd35d649f",
+    "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "6cb5532b66094b236b6a2b5672f85e7979faf54f097894acccc4ff39502e81f3",
+  "markdown_sha256": "f9a2ff8c3310bac14a4add31310d27a919814a789a921d94197859a6a091da8e"
+}

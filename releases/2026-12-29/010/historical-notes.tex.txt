@@ -1,0 +1,13 @@
+\section*{Version 2 Revision Note}
+\begin{description}
+\item[Supersedes:] The first release under the former equivalence title.
+\item[Reason:] The former right-inverse bridge conflated quotient dynamics,
+fiber overlap, and code-restricted recovery.
+\item[Resolution:] The paper now proves the exact fiber-factorization and
+invertibility criteria and treats measurement, exterior restriction, and
+island recovery as distinct physical channels.
+\item[Retained result:] MTT supplies a rigorous language for projected
+information and recovery once the projection and dynamics are specified.
+\item[Remaining boundary:] A selected black-hole channel, code/algebra
+recovery map, and common source for any Born/Hawking comparison remain open.
+\end{description}

@@ -1,0 +1,35 @@
+{
+  "id": "when-is-a-configuration-physical-rethinking-the-vacuum-72e53a34",
+  "number": 136,
+  "title": "When Is a Configuration Physical? Admissibility, Chart Failure, and the Logic of Vacuum Selection",
+  "version": "v5",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616347",
+  "concept_doi": "10.5281/zenodo.18255207",
+  "pages": 16,
+  "description": "Vacuum selection involves several logically different questions that are often compressed into one. A configuration can exist as a mathematical solution, admit a controlled effective chart, satisfy a chosen set of stability and consistency tests, be reached with nonzero weight under a dynamics or measure, and agree with observations. None of these statements implies all the others. This paper gives an admissibility-first account of the problem while correcting two overly strong inferences. First, failure of one chart or one certificate does not prove that the underlying mathematical configuration does not exist. Global exclusion requires either a chart-independent obstruction or a transition-compatible exhaustion of the allowed atlas. Second, exclusion is not selection. If two configurations remain admissible, the admissibility predicate alone supplies neither a unique outcome nor a probability distribution. Selection additionally requires a declared dynamics, initial law, measure, conditioning rule, optimization principle, or other source of relative weight. We formalize these distinctions with a typed vacuum-selection record that contains the candidate space and equivalence relation, admissibility rows, chart transitions, dynamics or ensemble, initial data, stopping and reset semantics, observation map, conditioning event, and normalization certificate. We also show why disconnected admissible components do not by themselves imply physical inaccessibility: that conclusion depends on whether the selected evolution is continuous, permits jumps or tunneling, or changes charts. The resulting framework preserves the useful core of the admissibility-first proposal. It turns consistency, stability, and controlled-description tests into a provenance-aware filter before statistical or dynamical selection is attempted. Current finite MTT calculations provide examples of such certificates at explicitly limited tiers. They do not yet define a global vacuum measure, prove exhaustion of all branches, or select one observed universe. An example tests whether the field domain, rather than a probability measure, can be restricted by spectral concentration and stability.",
+  "references": [
+    "Raphael Bousso and Joseph Polchinski. Quantization of four-form fluxes and dynamical neutralization of the cosmological constant. Journal of High Energy Physics, 2000(06):006, 2000.",
+    "Sidney Coleman and Frank De Luccia. Gravitational effects on and of vacuum decay. Physical Review D, 21:3305–3315, 1980.",
+    "Frederik Denef and Michael R. Douglas. Distributions of flux vacua. Journal of High Energy Physics, 2004(05):072, 2004.",
+    "Michael R. Douglas. The statistics of string/m theory vacua. Journal of High Energy Physics, 2003(05):046, 2003.",
+    "Peter Nero. Capacity-gated projection dynamics: A typed hybrid stochastic model and executable specification, 2026. Version 3.",
+    "Peter Nero. Coherence capacity in modal triplet theory: Normalized margins, metric clearance, and the invariance class, 2026. Version 4.",
+    "Peter Nero. Modal triplet theory and heterotic vacuum selection: What finite ansatz calculations prove, what attraction adds, and what physical selection still requires, 2026. Version 2.",
+    "Peter Nero. Modal triplet theory and the hull–strominger system: A conditional fixed-point correspondence and the q=79 completion boundary, 2026. Version 2.",
+    "Peter Nero. Modal triplet theory: Foundations, 2026. Version 9.",
+    "Peter Nero. Selection fronts at an admissibility boundary: Local exit geometry, conditional boundary layers, and reset semantics, 2026. Version 2.",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.19535591.",
+    "Cumrun Vafa. The string landscape and the swampland. arXiv preprint, 2005.",
+    "Steven Weinberg. Phenomenological lagrangians. Physica A: Statistical Mechanics and its Applications, 96(1–2):327–340, 1979.",
+    "Steven Weinberg. Anthropic bound on the cosmological constant. Physical Review Letters, 59:2607–2610, 1987.",
+    "Kenneth G. Wilson and John Kogut. The renormalization group and the epsilon expansion. Physics Reports, 12(2):75–199, 1974."
+  ],
+  "summary": "Adds a conditional scalar-domain exclusion with a counterexample to selection from the labels alone.",
+  "source_sha256": {
+    "main.bib": "1f612030553d47492cb1fe4aee79b9a3af83f5e1e3a0432cb28c641f292b2935",
+    "main.tex": "8e5b47cc31d8197a4878950a3880fd0a7bb700f5ce6b3fa4c0e9e135f5a85f5c"
+  },
+  "pdf_sha256": "bec90e40fa614ab2e2207291a94ff20dbe77f7debf8121e4796a64e43263a649",
+  "markdown_sha256": "c7bfa790d3f9eae0cddff5f3b358a23a1e9ee694d8ada871a38f51559a7896bc"
+}

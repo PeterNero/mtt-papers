@@ -1,0 +1,44 @@
+\section*{Version 3 revision note}
+\noindent\textbf{Supersedes.} Version~2.
+\textbf{Reason.} The domain of the eliminated block matters when either diagonal generator is unbounded. The rank comparison also needs a genuine contour projection.
+\textbf{Resolution.} Work in the two graph norms, solve both forced equations and derive idempotence from the resolvent identity on nested contours. Carry the retained projection through the reference evolution.
+\textbf{Retained result.} An exact spectral reduction has zero feedback. A different retained space admits separate bounds for feedback, changes of blocks, projector motion and finite-time error.
+\textbf{Remaining boundary.} The spectral calculus, common comparison domains and separation of the selected cluster must be supplied for the operator at hand.
+
+\section*{Revision note: Version 2}
+\addcontentsline{toc}{section}{Revision note: Version 2}
+\begin{description}[leftmargin=2.5cm,style=nextline]
+\item[Supersedes]
+Version 2 supersedes Version 1.0, DOI
+\href{https://doi.org/10.5281/zenodo.18261354}
+{10.5281/zenodo.18261354}.
+
+\item[Reason]
+Version 1 left the block domains and spectral parameter implicit, used
+\((QTQ)^{-1}\) without a stated resolvent condition, replaced the exact
+off-diagonal resolvent product by a schematic
+\(\|\delta T\|^2/\Delta\), called generic commutator bounds ``bounded
+geometry,'' and promoted local projector stability to broad physical
+universality and emergent time.
+
+\item[Resolution]
+The revision distinguishes an exact spectral projector from a
+reference-selected projector; defines a closed block-operator problem;
+states and proves the Feshbach inverse formula at \(z\in\rho(D)\); derives
+the exact product, resolvent-distance, Riesz-projector, and block-variation
+bounds; identifies the norm in every robustness statement; and separates
+spectral reduction from time-domain dynamics and physical clock
+interpretation.
+
+\item[Retained content]
+The useful claim survives locally: a selected low sector can be a
+controlled effective description when the eliminated block has a
+certified resolvent region and the off-diagonal couplings are quantitatively
+small there.
+
+\item[Remaining boundary]
+\MTT{} does not yet provide one universal continuum operator, coherent
+projector, physical clock, or connection-preserving transfer theorem to
+which this abstract certificate applies across all encodings.  Those are
+model-specific source obligations.
+\end{description}

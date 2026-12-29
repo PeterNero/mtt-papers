@@ -1,0 +1,708 @@
+\documentclass[11pt]{article}
+\usepackage{series}
+\usepackage{booktabs}
+\usepackage{array}
+
+\DeclareMathOperator{\diam}{diam}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cC}{\mathcal{C}}
+
+\title{\textbf{Particles and Forces as Conditional Coherence-Basin Encodings:}\\
+\large Effective actions, centroid laws, and the limits of capacity gradients}
+\author{Peter Nero}
+\date{Version 7 \quad 29 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper examines a concrete MTT proposal: localized persistent structures
+may be represented as coherence basins, while their effective motion may be
+described by capacity-dependent forces.  The basin part is viable only after a
+map from effective state space to spatial observables is supplied; distinct
+basins need not have distinct spatial densities.  The force part requires still
+more structure.  A gradient of a diagnostic admissibility margin is not a force
+until a selected action, Hamiltonian, stress law, or constitutive equation
+couples that margin to motion.  We derive the exact centroid balance law for a
+localized density and show how Newtonian and Lorentz equations follow
+conditionally from a declared effective action.  The integrated basin weight
+equals inertial mass only when the kinetic term is normalized accordingly.
+Gauge charge conservation requires a symmetry or transported representation
+label, not basin persistence alone.  Confinement follows from a capacity
+interpretation only after a coercive separation energy is proved; an area law
+does not follow from qualitative ``strain.''  The result is a rigorous
+effective-particle and force-encoding framework.  It preserves coherence basins
+as a useful model proposal while leaving the selected MTT action, constitutive
+map, physical masses, interaction laws, and gravitational coupling open.
+A two-visit comparison separates persistence of the particle label from persistence of a change in its environment.
+\end{abstract}
+
+\section*{Revision note: Version 7}
+\begin{description}
+\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\item[Supersedes.] Version~6.
+\item[Reason.] The survival of a particle label need not imply either a force on the shared geometry or a memory of the particle.
+\item[Resolution.] Specify a removal experiment that compares the source of the force with the response of the next visitor.
+\item[Retained content.] The basin interpretation and the normalization requirements on force and stress are unchanged.
+\item[Remaining boundary.] The finite example supplies no physical mass, pressure or gravitational coupling.
+\end{description}
+
+\tableofcontents
+
+\section{The proposal and its logical layers}
+
+The intuitive proposal is attractive.  A physical particle is not observed as
+an abstract point with no internal structure; it is recognized through
+persistence, localization, charges, and reproducible responses.  A stable
+region of an effective state space can model persistence.  A localized density
+can model position.  An internal representation can model charge.  A selected
+action can model response to fields.  Taken together, these ingredients form a
+credible effective-particle record.
+
+They do not follow from one another automatically.  In particular:
+\begin{enumerate}
+\item a basin in state space is not yet a region of physical space;
+\item a spatial density is not yet a mass density;
+\item a scalar margin is not yet an energy;
+\item a gradient is not yet a force;
+\item a persistent label is not automatically a conserved Noether charge;
+\item a growing diagnostic cost is not yet confinement or a Wilson-loop area
+law.
+\end{enumerate}
+
+The purpose of this revision is to keep these types separate and then prove the
+bridges that can actually be proved.  The final result is conditional, but it
+is operational: every missing physical statement is attached to a specific
+source row rather than absorbed into the word ``coherence.''
+
+\subsection{Status language}
+
+\begin{definition}[Encoding, dynamics, and selection]\label{def:status}
+An \emph{encoding} is a typed representation of one effective object by
+another.  A \emph{dynamical model} supplies an action, generator, balance law,
+or constitutive evolution.  A \emph{selected MTT derivation} additionally
+proves that those data descend from one accepted upper source without fitting
+the target behavior.
+\end{definition}
+
+This paper closes several encoding-level and conditional dynamical statements.
+It does not claim the final selected derivation.
+
+\section{From an effective basin to a spatial particle}
+
+\subsection{Invariant basins}
+
+Let $\cY$ be an effective state space on a declared time slab, with evolution
+$\Phi_{t,s}$ wherever that evolution is defined.
+
+\begin{definition}[Stable coherence basin]\label{def:basin}
+A set $\cB_\alpha\subset\cY$ is a stable coherence basin on $[t_0,t_1]$ if:
+\begin{enumerate}
+\item it is invariant on the slab:
+$\Phi_{t,s}(\cB_\alpha)\subseteq\cB_\alpha$;
+\item nearby allowed states are attracted or remain controlled according to a
+specified stability estimate;
+\item the basin remains separated from competing basins by a declared
+positive margin on the controlled domain.
+\end{enumerate}
+\end{definition}
+
+This definition captures persistence in state space.  It says nothing yet
+about spatial localization, spin, statistics, energy, or particle detection.
+
+\subsection{The observation map}
+
+Let $\Sigma$ be a physical or effective spatial slice.  A spatial
+representation requires a map
+\[
+ \cO_t:\cY\longrightarrow \mathcal{M}_+(\Sigma)\times\mathcal{J}(\Sigma),
+\]
+where $\mathcal{M}_+(\Sigma)$ is a class of positive finite measures or
+densities and $\mathcal{J}(\Sigma)$ is a class of currents.  Write
+\[
+ \cO_t(y)=(\rho_y(\,\cdot\,,t),j_y(\,\cdot\,,t)).
+\]
+The map, its regularity, and its physical meaning are additional data.
+
+\begin{proposition}[Spatial identity does not follow from basin identity]
+\label{prop:noninjective}
+Distinct invariant basins can have identical spatial density histories.
+\end{proposition}
+
+\begin{proof}
+Let $\cY=\mathcal{D}\times\{-1,+1\}$, let the evolution preserve the second
+coordinate, and let
+\[
+ \cB_\pm=\mathcal{D}\times\{\pm1\}.
+\]
+Define $\cO_t(\rho,\sigma)=(\rho,j_\rho)$ independently of $\sigma$.  Then
+$\cB_+$ and $\cB_-$ are distinct invariant basins but have the same image
+under $\cO_t$.  Thus the spatial observation map need not be injective.
+\end{proof}
+
+The proposition withdraws the earlier claim that an effective density
+uniquely tracks basin identity.  Hidden spin, flavor, gauge, or topological
+labels may be invisible to a chosen density observable.  A complete particle
+record must carry them separately.
+
+\begin{definition}[Effective particle record]\label{def:particle-record}
+An effective particle record on a slab is
+\[
+ \mathfrak{P}_\alpha
+ =
+ (\cB_\alpha,\cO,\rho_\alpha,j_\alpha,
+  \Pi_\alpha,b_\alpha,S_{\mathrm{eff}},
+  \mathcal{R}_\alpha,\varepsilon_\alpha),
+\]
+where:
+\begin{enumerate}
+\item $\cB_\alpha$ is a stable basin;
+\item $(\rho_\alpha,j_\alpha)$ is its selected spatial image;
+\item $\Pi_\alpha$ is a momentum-flux or stress tensor;
+\item $b_\alpha$ is a body-force density or source term;
+\item $S_{\mathrm{eff}}$ is an effective action, or a declared constitutive
+replacement sufficient to determine $\Pi_\alpha$ and $b_\alpha$;
+\item $\mathcal{R}_\alpha$ contains internal representation and charge data;
+\item $\varepsilon_\alpha$ records approximation and slab errors.
+\end{enumerate}
+\end{definition}
+
+A basin is therefore the persistence component of a particle model, not the
+entire particle theorem.
+
+\section{Exact centroid mechanics}
+
+\subsection{Balance assumptions}
+
+Assume $\rho\geq0$, $j=\rho v$, and sufficient integrability on a fixed region
+$\Omega\subset\Sigma$.  Define
+\[
+ M(t)=\int_\Omega \rho\,\dd x,\qquad
+ X^i(t)=\frac{1}{M(t)}\int_\Omega x^i\rho\,\dd x,\qquad
+ P^i(t)=\int_\Omega \rho v^i\,\dd x.
+\]
+Suppose
+\begin{align}
+ \partial_t\rho+\partial_j(\rho v^j)&=0,
+ \label{eq:continuity}\\
+ \partial_t(\rho v^i)+\partial_j\Pi^{ij}&=b^i.
+ \label{eq:momentum}
+\end{align}
+These are dynamical or constitutive assumptions.  A smooth density
+representation alone does not imply them.
+
+\begin{theorem}[Exact centroid balance]\label{thm:centroid}
+Work on a connected open time interval in fixed Euclidean coordinates.
+Assume the balances above, integrable boundary traces, and sufficient
+regularity to differentiate the mass, first moment and momentum under
+the integral and to integrate the spatial divergences by parts.
+If $j\cdot n=0$ pointwise on $\partial\Omega$ and $M>0$, then $M$ is
+constant and
+\begin{align}
+ M\dot X^i&=P^i,\label{eq:first-moment}\\
+ M\ddot X^i
+ &=\int_\Omega b^i\,\dd x
+   -\int_{\partial\Omega}\Pi^{ij}n_j\,\dd S.
+ \label{eq:centroid}
+\end{align}
+\end{theorem}
+
+\begin{proof}
+Integrating \cref{eq:continuity} gives
+$\dot M=-\int_{\partial\Omega}\rho v\cdot n\,\dd S=0$.
+For $Y^i=MX^i$, testing \cref{eq:continuity} against $x^i$ gives
+\[
+ \dot Y^i=P^i-\int_{\partial\Omega} x^i j\cdot n\,\dd S .
+\]
+The same pointwise boundary condition kills this weighted flux.
+Since $M$ is constant and positive, dividing by $M$ gives
+$\dot X^i=P^i/M$. Integrating
+\cref{eq:momentum} and applying the divergence theorem gives
+\[
+ \dot P^i
+ =\int_\Omega b^i\,\dd x
+  -\int_{\partial\Omega}\Pi^{ij}n_j\,\dd S.
+\]
+Differentiating \cref{eq:first-moment} completes the proof.
+\end{proof}
+
+Zero net flux alone would leave the weighted term uncontrolled.
+On $[0,1]$ take $\rho=v=1$ with constant stress and zero source.
+The two outward fluxes add to zero, but their first moment is $1$.
+Indeed $P=1$ while $X=1/2$ stays fixed.
+It identifies the force on the centroid as the integrated body source plus
+the boundary traction.  The equation does not say where those terms come
+from.
+
+\begin{corollary}[Controlled point-particle approximation]
+\label{cor:narrow}
+Under the hypotheses of \cref{thm:centroid}, suppose the boundary
+traction vanishes and $b^i(x,t)=\rho(x,t)a^i(x,t)$. Assume that
+$a^i(X,t)$ is defined at the centroid and, for $\rho\,\dd x$-almost
+every $x$,
+\[
+ |a^i(x,t)-a^i(X,t)|\leq L_a(t)|x-X|,\qquad L_a(t)\geq0 .
+\]
+Then
+\[
+ \left|M\ddot X^i-Ma^i(X,t)\right|
+ \leq L_a(t)\int_\Omega |x-X|\,\rho(x,t)\,\dd x .
+\]
+\end{corollary}
+
+\begin{proof}
+Since $M=\int_\Omega\rho\,\dd x$, the difference on the left before
+taking absolute values is
+$\int_\Omega(a^i(x,t)-a^i(X,t))\rho(x,t)\,\dd x$ by
+\cref{eq:centroid}. Apply the triangle inequality and the given
+comparison.
+\end{proof}
+
+A Lipschitz bound on the convex hull of the support suffices. A bound
+only between support points can fail. For two equal symmetric lumps
+separated by a gap, the centroid lies in the gap. A smooth acceleration
+bump there can vanish on both lumps and equal one at the centroid.
+The support alone would then admit Lipschitz constant zero.
+
+Newtonian form is therefore a controlled localized limit of an already
+specified momentum law.  It is not generated by localization alone.
+
+\section{Why a capacity gradient is not yet a force}
+
+Let $C:\Sigma\to\mathbb{R}$ be a normalized diagnostic margin.  Its zero set
+may mark loss of admissibility, and its sign may rank distance from a chosen
+boundary.  Neither fact supplies dimensions of energy or a coupling to
+motion.
+
+\begin{proposition}[Reparameterization obstruction]\label{prop:reparam}
+Let $\phi$ be strictly increasing with $\phi(0)=0$.  Then $C$ and
+$\widetilde C=\phi\circ C$ have the same sign and zero set.
+At a point where $C$ is differentiable and $\phi$ is differentiable
+at $C(x)$, using the same metric for both gradients gives
+\[
+ \nabla\widetilde C=\phi'(C)\nabla C.
+\]
+The proposed force $F=-\nabla C$ changes at that point exactly when
+$\nabla C\ne0$ and $\phi'(C)\ne1$.
+\end{proposition}
+
+\begin{proof}
+Compare $C(x)$ with zero and apply strict increase. The chain rule
+multiplies the differential by $\phi'(C)$, and raising the index with
+the fixed metric gives the displayed gradient. The force difference
+is $(1-\phi'(C))\nabla C$. For example, $\phi(u)=2u$ doubles every
+nonzero force. By contrast, $\phi(u)=u+\max(u,0)$ preserves signs
+while its derivative at zero does not exist.
+\end{proof}
+
+The obstruction is decisive because capacity diagnostics often admit
+equivalent monotone normalizations.  A physical force can still depend on
+capacity, but the theory must select both a representative and a coupling law.
+
+\begin{definition}[Capacity-to-dynamics promotion]\label{def:promotion}
+A capacity-to-dynamics promotion consists of:
+\begin{enumerate}
+\item a fixed normalized capacity representative $C$;
+\item an effective action, Hamiltonian, stress law, or mobility law;
+\item a dimensionful constitutive map, for example $V_C=G(C)$;
+\item boundary conditions and a solution concept;
+\item a source theorem or calibration rule for every coefficient;
+\item an error budget and declared domain of validity.
+\end{enumerate}
+\end{definition}
+
+With $V_C=G(C)$ selected, the conservative capacity contribution becomes
+\[
+ F_C=-\nabla V_C=-G'(C)\nabla C.
+\]
+Under $C\mapsto\phi(C)$, the same physical potential is preserved only if the
+constitutive function transforms to $G\circ\phi^{-1}$.  The invariant object
+is the selected potential, not the bare diagnostic gradient.
+
+\section{Conditional Newton and Lorentz equations}
+
+\subsection{A declared effective action}
+
+Consider one localized basin with centroid $X(t)$ on a Riemannian spatial
+chart, inertial coefficient $m_I>0$, scalar potential $\Phi$, connection
+$A_i$, representation label $q$, and capacity potential $V_C$.  Take
+\begin{equation}\label{eq:lagrangian}
+ L_{\mathrm{eff}}
+ =
+ \frac12m_I g_{ij}(X)\dot X^i\dot X^j
+ +qA_i(X,t)\dot X^i
+ -q\Phi(X,t)-V_C(X,t).
+\end{equation}
+
+\begin{theorem}[Conditional force law]\label{thm:force}
+Assume $C^1$ coefficients, a time-independent spatial metric with
+Levi--Civita connection and a $C^2$ path.
+The Euler--Lagrange equations of \cref{eq:lagrangian} give
+\[
+ m_I\frac{D\dot X^i}{\dd t}
+ =
+ q\bigl(E^i+F^i{}_j\dot X^j\bigr)
+ -\nabla^iV_C,
+\]
+where
+\[
+ F_{ij}=\partial_iA_j-\partial_jA_i,
+ \qquad
+ E_i=-\partial_i\Phi-\partial_tA_i.
+\]
+\end{theorem}
+
+\begin{proof}
+Put $v=\dot X$, $a=\ddot X$ and fix a constant test vector $w$ in
+the spatial coordinates. Differentiating with respect to velocity
+and then along the path gives
+\begin{align*}
+ \partial_v L[w]&=m_Ig(v,w)+qA(w),\\
+ \frac{\dd}{\dd t}\partial_v L[w]
+ &= m_I\big[(\partial_v g)(v,w)+g(a,w)\big]
+     +q\big[(\partial_v A)(w)+(\partial_t A)(w)\big].
+\end{align*}
+Here $\partial_v$ applied to a coefficient denotes the spatial
+derivative in direction $v$. The position derivative at fixed velocity is
+\[
+ \partial_X L[w]=
+ \tfrac12m_I(\partial_w g)(v,v)+q(\partial_w A)(v)
+ -q\partial_w\Phi-\partial_w V_C .
+\]
+Metric compatibility and zero torsion give
+\[
+ (\partial_v g)(v,w)-\tfrac12(\partial_w g)(v,v)=g(\Gamma(v,v),w).
+\]
+Equate the two derivatives. The difference of the spatial
+connection derivatives is $F(w,v)$, and the remaining electric
+terms give $E(w)$. The identity for every $w$ gives the asserted
+equation after raising the free index.
+\end{proof}
+
+The result is invariant under the local change
+$A\mapsto A+\dd_X\psi$, $\Phi\mapsto\Phi-\partial_t\psi$ for $\psi$
+of class $C^2$. The new terms in $F$ are opposite spatial derivatives
+of $\dd_X\psi$ with exchanged indices. Those in $E$ are the two
+mixed space and time derivatives with opposite signs. Both cancel
+by symmetry of the second derivative.
+
+The
+Lorentz force follows from gauge-covariant minimal coupling in the effective
+action.  If MTT derives that action and its $U(1)$ connection from the same
+source, the result becomes an MTT force law.  Phase coherence by itself does
+not select the kinetic term, charge, connection, or mass.
+
+\subsection{Three distinct notions of mass}
+
+The previous paper used
+\[
+ M_\rho=\int\rho\,\dd x
+\]
+as both normalization and mass.  Three quantities must instead be separated:
+\begin{enumerate}
+\item $M_\rho$, the conserved weight of the chosen density;
+\item $m_I$, the coefficient of the kinetic term and hence inertial response;
+\item $m_{\mathrm{spec}}$, a rest-energy or spectral mass extracted from a
+physical operator.
+\end{enumerate}
+
+\medskip
+\begin{proposition}[Mass-identification condition]\label{prop:mass}
+The equality $M_\rho=m_I$ is a convention or a constitutive theorem, not a
+consequence of the continuity equation.
+\end{proposition}
+
+\begin{proof}
+For any constant $c>0$ replace $(\rho,j)$ by $(c\rho,cj)$.
+Each derivative in the continuity equation is multiplied by $c$.
+Both the numerator and denominator of every centroid coordinate
+are also multiplied by $c$. Thus $X$ stays fixed while $M_\rho$
+becomes $cM_\rho$, distinct for $M_\rho>0$ and $c\ne1$.  The kinetic coefficient $m_I$ in
+\cref{eq:lagrangian} is unchanged unless a separate rule ties it to $\rho$.
+\end{proof}
+
+A selected theory may prove $M_\rho=m_I=m_{\mathrm{spec}}$ after fixing
+normalization.  Until then, ``mass is integrated coherence weight'' is only a
+model ansatz.
+
+\section{Charge and particle number}
+
+\subsection{Charge conservation}
+
+A representation label can remain constant under parallel transport, but
+that statement requires a fixed representation bundle and compatible
+connection.  In an action formulation, continuous charge conservation is
+normally tied to a symmetry and a current identity.
+
+\begin{theorem}[Conditional charge conservation]\label{thm:charge}
+Suppose a differentiable effective action is invariant under
+compactly supported $U(1)$ variations. Assume a $C^1$ current
+$J^\mu$ defined by the connection variation, a positive $C^1$
+metric volume density and vanishing matter variation on shell. Then
+\[
+ \nabla_\mu J^\mu=0.
+\]
+When the integrated balance is valid on spacetime slabs and the
+lateral flux vanishes, the total charge on a spatial slice is conserved.
+\end{theorem}
+
+\begin{proof}
+Use a coordinate neighborhood diffeomorphic to Euclidean space.
+Let $\psi$ be a smooth compactly supported test and vary the
+connection by $s\,\dd\psi$ with the corresponding matter
+transformation. Differentiating the constant action at $s=0$ and
+using the matter equations yields, with $w=\sqrt{|\det g|}$,
+\[
+ 0=\int w J^\mu\partial_\mu\psi\,\dd x
+   =-\int \psi\,\partial_\mu(wJ^\mu)\,\dd x .
+\]
+The continuous coefficient vanishes pointwise by separation with
+test functions. Division by $w$ gives the covariant divergence
+identity. Stokes' formula on a slab now gives the change in charge
+plus the lateral flux equal to zero.
+\end{proof}
+
+Basin persistence alone is insufficient.  A persistent basin may contain a
+nonconserved internal coordinate, while a conserved charge may be shared
+across several changing quasiparticle basins.
+
+\subsection{Particle number}
+
+Basin merge, split, creation, or dissolution are possible descriptions of
+particle-number change, but possibility is not dynamics.  A physical claim
+requires a transition kernel, field equation, interaction vertex, or
+singular-limit rule that determines rates and preserves the required charges.
+Version 3 therefore retains basin recombination as an interpretation and
+withdraws automatic particle creation or annihilation from barrier crossing.
+
+\section{Confinement requires a coercive energy law}
+
+Qualitative non-Abelian ``strain'' does not prove confinement.  A useful
+capacity model must produce a gauge-invariant energy or action whose cost
+grows with separation.
+
+\begin{theorem}[Conditional separation bound]\label{thm:confinement}
+Let $R\geq0$ be a gauge-invariant separation coordinate for a nonsinglet
+configuration.  If a selected effective energy satisfies
+\[
+ V_{\mathrm{sep}}(R)\geq\sigma R-c,
+ \qquad \sigma>0,
+\]
+then every configuration in the energy sublevel
+$V_{\mathrm{sep}}\leq E$ obeys
+\[
+ R\leq\frac{E+c}{\sigma}.
+\]
+\end{theorem}
+
+\begin{proof}
+Combine the lower bound with $V_{\mathrm{sep}}(R)\leq E$ and solve for $R$.
+\end{proof}
+
+This is a genuine confinement-type statement for finite-energy sublevels.  To
+connect it to Yang--Mills confinement one still needs the physical gauge
+field, Hilbert space or path-integral measure, static-source limit,
+renormalization, and a Wilson-loop or equivalent observable.  A Wilson-loop
+area law cannot be inferred merely from a capacity bottleneck.  Capacity may
+help generate $V_{\mathrm{sep}}$, but the coercive estimate is the theorem that
+must be derived.
+
+\section{Gravity and universality}
+
+The universality of gravity does not follow from the fact that every basin has
+a capacity record.  A gravitational model needs Lorentzian geometry, a
+stress-energy source, field equations or an action, and a rule connecting the
+particle record to geodesic or forced motion.
+
+At the effective level one may append
+\[
+ S_{\mathrm{grav}}[g]
+ +S_{\mathrm{matter}}[g,\Psi]
+\]
+and derive both the gravitational field equation and covariant matter
+response.  Equality of inertial and gravitational mass, universal free fall,
+and backreaction then become testable properties of the common action.  They
+are not consequences of a scalar capacity gradient.
+
+The basin proposal remains compatible with gravity: a localized solution of a
+matter theory may define a quasiparticle whose centroid follows a controlled
+worldline limit.  The missing step is the same-source action and limit theorem.
+
+\section{The MTT source contract}
+
+\begin{definition}[Selected basin-particle source contract]
+\label{def:source}
+A selected MTT basin-particle derivation must provide:
+\begin{enumerate}
+\item one upper state complex and selected action or generator;
+\item a coherent projector and a proved stable-basin sector;
+\item a spatial observation map with localization and approximation bounds;
+\item a momentum or stress balance derived from the same action;
+\item kinetic normalization and a source-derived mass observable;
+\item gauge representation, connection, current, and charge identity;
+\item any capacity-to-potential or capacity-to-stress constitutive map;
+\item transition dynamics for merge, split, creation, and annihilation;
+\item for confinement, a gauge-invariant coercive energy or area-law theorem;
+\item for gravity, a common metric coupling and controlled worldline limit.
+\end{enumerate}
+\end{definition}
+
+\begin{theorem}[Conditional basin-particle encoding]\label{thm:encoding}
+If the rows of Definition~\ref{def:source} are supplied by one selected upper
+MTT object and commute with projection to the effective record, then each
+stable localized basin defines a controlled effective particle model.  Its
+centroid obeys \cref{thm:centroid}; its force law is determined by the
+projected action or constitutive stress; and its masses and charges have the
+status proved by their source rows.
+\end{theorem}
+
+\begin{proof}
+The basin and observation rows construct
+Definition~\ref{def:particle-record}.  The common action supplies the balance
+law and internal symmetry.  The centroid theorem transfers the distributed
+dynamics to a worldline equation with an explicit localization error.
+Because the remaining quantities are carried by the same commuting source
+maps, no force, mass, or charge is introduced by relabeling a diagnostic.
+\end{proof}
+
+A concrete consistency test makes the common-source condition
+checkable. Use the same acceleration component $a$ on both sides,
+with the connection correction included when converting a chart
+balance to covariant acceleration. If $B$ denotes the integrated
+balance component with $M_\rho a=B$, and $F$ denotes the effective
+action force component, then
+\[
+ m_I a=F \quad\Longleftrightarrow\quad m_I B=M_\rho F .
+\]
+This follows by multiplication and cancellation of $M_\rho>0$.
+Under this equality, a localization bound $|B-M_\rho u|\le
+M_\rho\varepsilon$ for a trial acceleration $u$ implies
+$|F-m_I u|\le m_I\varepsilon$. It permits different density and
+inertial normalizations.
+
+Current MTT work has not instantiated the full contract.  In particular, the
+live upper-action blocker remains open.  The theorem is therefore a precise
+conditional target, not a claim that MTT has already replaced quantum field
+theory's particle and interaction structure.
+
+\section{What the basin picture achieves}
+
+The corrected proposal still has real value.
+\begin{enumerate}
+\item It gives a common effective vocabulary for persistence, localization,
+internal labels, and transition events.
+\item It replaces an ideal point particle by a controlled localized record,
+which is often the natural object in soliton, quasiparticle, and wave-packet
+limits.
+\item It supplies an exact route from distributed balance laws to centroid
+mechanics.
+\item It identifies how a capacity diagnostic may enter physics without
+confusing admissibility with energy: through a selected potential, action, or
+stress law.
+\item It turns broad claims about mass, charge, confinement, and gravity into
+separate falsifiable source obligations.
+\end{enumerate}
+
+The proposal is not a proof that all elementary particles are classical
+attractors.  Fermionic statistics, spin, relativistic localization, quantum
+superselection, scattering, and particle creation require the appropriate
+quantum field-theoretic carrier.  A basin may encode a sector or stable
+excitation in that carrier; it need not be a literal classical region in
+three-space.
+
+\section{Falsifiability and next steps}
+
+A concrete basin-particle model should publish:
+\begin{enumerate}
+\item the state space, evolution, basin, and stability estimate;
+\item the spatial observation map and localization error;
+\item the action or constitutive laws producing $\Pi$ and $b$;
+\item independent definitions of density weight, inertial mass, spectral
+mass, and gravitational coupling;
+\item the gauge bundle, current, and conservation proof;
+\item the capacity normalization and selected coupling function;
+\item held-out predictions for motion, scattering, spectra, or transitions.
+\end{enumerate}
+
+The immediate MTT frontier is to derive one nontrivial entry of this list from
+the selected upper action.  A useful first target would be a localized mode of
+the selected operator whose effective kinetic term, mass coefficient, and one
+gauge coupling are all obtained by the same projection.  That would establish
+more than a visual resemblance to a particle: it would connect persistence,
+inertia, and interaction in one source-preserving calculation.
+
+\section{Can a basin leave a detectable change?}
+
+There are two distinct uses of persistence. One is that the
+particle can be recognized while the surrounding state changes.
+The other is that its passage affects a later visitor. A stable
+label does not imply the latter. A useful comparison fixes a
+fresh preparation, the delay after the first particle leaves,
+and an independently calibrated output. Repeat the experiment
+with an empty first interval. A response that differs between
+the two trials cannot be attributed to transport of the first
+particle into the detector if that particle has been removed.
+
+In the finite construction of \cite{QMotion}, the interaction
+that changes the particle also contributes a force when the
+geometry is varied. On the allowed short products, a positive
+kinetic response and a common comparison make some subsequent
+ordinary count differ. In a separate local example the particle
+retains its charge and identity while the geometry decouples.
+Distinguishing the two cases requires the action on configurations
+near the reference, not just the value there.
+
+A localized effective particle interpretation needs a further
+test. Spatial confinement in a projected potential at a held
+load does not establish a minimum of the coupled energy when
+the source itself is released. The costs of maintaining the
+profile and moving the background belong in the same balance
+as the force.
+
+\section{Conclusion}
+
+Stable coherence basins remain plausible effective encodings of persistent
+localized excitations.  The mathematical content begins only after the basin
+is connected to spatial observables and dynamics.  Under declared continuity
+and momentum balances, the exact centroid equation follows.  Under a declared
+gauge-covariant action, Newtonian and Lorentz force laws follow.  Under a
+coercive separation energy, a confinement-type finite-energy bound follows.
+
+None of these laws follows from a diagnostic capacity gradient alone.
+Version 3 therefore replaces the claim that particles and forces have already
+been derived with a more useful result: a complete typed particle record,
+exact centroid mechanics, conditional force theorems, no-go results for
+untyped identifications, and a sharply stated same-source action target.
+
+\begin{thebibliography}{99}
+
+\bibitem{CapacityDynamics}
+P.~Nero,
+\emph{Dynamics of Coherence Capacity: Transport, Concentration, and
+Exhaustion},
+Version 3, July 2026.
+
+\bibitem{CapacityInvariant}
+P.~Nero,
+\emph{Coherence Capacity as the Invariant Admissibility Margin},
+revised 2026.
+
+\bibitem{ProjectionLimited}
+P.~Nero,
+\emph{Projection-Limited Coherence: A Structural Theory of Effective
+Description},
+Version 2, July 2026.
+
+\bibitem{MTTFoundation}
+P.~Nero,
+\emph{Modal Triplet Theory: Foundation},
+revised July 2026.
+\url{https://doi.org/10.5281/zenodo.16949762}
+
+\bibitem{QMotion}
+P.~Nero, \emph{The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions}, Zenodo, version 11 (2026). \url{https://doi.org/10.5281/zenodo.25507468}
+\end{thebibliography}
+
+\end{document}

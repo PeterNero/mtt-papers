@@ -1,0 +1,33 @@
+{
+  "id": "closure-geometry-and-a-regime-local-ten-dimensional-act-97095538",
+  "number": 17,
+  "title": "Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz",
+  "version": "v12",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616231",
+  "concept_doi": "10.5281/zenodo.19535591",
+  "pages": 21,
+  "description": "We formulate a ten-dimensional effective action compatible with closure-strain and q79 carrier data. The metric, bundle M₁₀ → Y₄, compact fiber, field representations, and derivative expansion are declared realization inputs. The action is an ansatz on a specified regime, not the most general action and not a derivation of gravity from projection. We give the conditions under which a closure Hessian contributes to canonically normalized pole masses, a rank-four real alignment projector yields one Higgs doublet, an internal operator has discrete spectrum, and a four-dimensional mode truncation is consistent. Curvature is defined through explicit connections rather than inferred from nonuniform strain. The selected q79 Fu–Yau branch is the compactification candidate, while Lens–Nil remains auxiliary. Existing finite-matrix and Standard-Model profile calculations are incorporated at their declared embedded-renormalized-SM tier; their profile inputs and imported BRST quantization are not reclassified as no-knob consequences of this action. Finite residual, cyclic-action, and cotangent constructions explain which action data follow from a supplied source and which physical identifications remain additional assumptions. For the supplied three-link quartic, a trace-preserving variation excludes nonzero equal-length stationarity. Free variation selects unequal lengths. With a common kinetic operator and trace weights these lengths admit a consistent scalar reduction, whose embedding differs from the selected finite projector. For a distinct quadratic comparison, one reusable charged operation fixes the reaction and, above an explicit repair threshold, a unique positive constrained minimum. Conversely, a stable nonzero vacuum with a sufficiently concentrated squared spectrum selects the common doublet among invariant linear spaces for the specified trace potential.",
+  "references": [
+    "P. Nero, Curved cyclic repair germ, R1-T1, frozen result preprojection_curved_cyclic_repair_germ, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/preprojection_curved_cyclic_repair_germ/artifact.json.",
+    "P. Nero, Variational anchor, multiplier lift, and normal square, H4-T9, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/preprojection_h4_variational_anchor_multiplier_lift/artifact.json.",
+    "P. Nero, Cyclic Maurer–Cartan action and twisted descent, H4-T10, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/preprojection_h4_cyclic_mc_action_descent/artifact.json.",
+    "P. Nero, q79 shared-line neutrality and cyclic cotangent completion, H4-T14, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/preprojection_h4_q79_string_cyclic_cotangent/artifact.json.",
+    "P. Nero, Cohesive Closure Repair and Its Hodge, Kernel, and Projection Shadows: From Nonlinear Defects to Tangent Semigroups, with the Physical-Action Boundary, version 14, string-algebroid and BV sections, MTT papers repository, 2026.",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry, version 7, section on finite one-forms and the Higgs sector, 2026.",
+    "P. Nero, The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry, version 3, Projection and variation, p. 7, 2026.",
+    "S. Weinberg, The Quantum Theory of Fields, Vol. II, Cambridge University Press, 1996.",
+    "J.-X. Fu and S.-T. Yau, The theory of superstring with flux on non-Kahler manifolds and the complex Monge–Ampere equation, J. Differential Geom. 78 (2008).",
+    "P. Nero, MTT Current True SM Closure Consolidated Ledger, internal theorem and verification packet, 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 7, Sec. 15, pp. 28–31, private review draft, 24 December 2026.",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Gives a conditional selection theorem for the common scalar doublet, distinguishes domain selection from minimizing in a larger space, and states the remaining action requirement.",
+  "source_sha256": {
+    "main.tex": "03b628f05579b2560c8454be966a1173dcdfd3b562747e08487f53d380dea9fa",
+    "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+    "series.sty": "11cfb5b6b4161f1e60935127c22c0619bfc67286dbc229d044ca2f4641bf8fbd"
+  },
+  "pdf_sha256": "56fca9f9750c6703b21c1d8d7256bbbacea01fbc3de4413d0d1a560084d38a67",
+  "markdown_sha256": "c7ba087324a55483cc09d9b777b57bbdcbee308414ec83b779f2dc0bd9474c90"
+}

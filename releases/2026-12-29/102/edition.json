@@ -1,0 +1,36 @@
+{
+  "id": "recursive-closure-consistency",
+  "number": 102,
+  "title": "Recursive Closure Consistency in Modal Triplet Theory: Testing Recursive Reuse and the Origin of the Einstein-Hilbert Term",
+  "version": "0.11",
+  "date": "29 December 2026",
+  "previous": "10.5281/zenodo.25616294",
+  "concept_doi": "10.5281/zenodo.25507594",
+  "pages": 31,
+  "description": "Does an incomplete repair change the conditions for the next repair? We distinguish this dynamical hypothesis in Modal Triplet Theory (MTT) from a consistency rule for regrouping a single calculation. Under explicit axioms the latter selects the log-determinant Jensen gap up to scale. It does not imply the former. In a nine-mode sector of Full Q79, two evolutions agree on all one-step observations of a specified kind but disagree after reuse. We give tests for each hypothesis and ask whether a common microscopic action can support both. A demanding consequence would be the Einstein–Hilbert term with independently fixed coupling. We calculate a conditional coefficient and show how the choice of gauge measure can alter or cancel it. Physical recursion and the origin of gravity remain open. Three orientations reveal a sixth harmonic in the comparison cost, while a two-visit test distinguishes a stored response from a rule requiring continual motion.",
+  "references": [
+    "P. Nero, The Book on Modal Triplet Theory: An Interpretive Guide, v13, December 2026, chapter on the rank pattern.",
+    "P. Nero, Cohesive Closure Repair and Its Hodge, Kernel, and Projection Shadows, v21, December 2026, sections on repair flow and finite Weyl completion.",
+    "F. Bourguignon, Decomposable income inequality measures https://doi.org/10.2307/1914138, Econometrica 47 (1979), 901–920.",
+    "S. Sra, Positive definite matrices and the S-divergence, arXiv:1110.1773 https://arxiv.org/abs/1110.1773, Theorem 4.15.",
+    "A. Banerjee, S. Merugu, I. S. Dhillon and J. Ghosh, Clustering with Bregman divergences https://www.jmlr.org/papers/v6/banerjee05b.html, J. Mach. Learn. Res. 6 (2005), 1705–1749.",
+    "F. Nielsen, Revisiting Chernoff information with likelihood ratio exponential families https://doi.org/10.3390/e24101400, Entropy 24 (2022), 1400.",
+    "P. Nero, Born-Compatible Record Measures and the Classical Concentration Limit, v4, December 2026, stopped instrument and Hessian-source discussion.",
+    "D. V. Vassilevich, Heat kernel expansion: user’s manual https://arxiv.org/abs/hep-th/0306138, Phys. Rep. 388 (2003), 279–360.",
+    "P. Nero, The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry, v4, December 2026, section on proper time and cutoff nonuniqueness.",
+    "P. Nero, Resonant Transfer in a Three-Sheet Closure Model, companion manuscript 0.2 (2026), Sections 4–5.",
+    "P. Nero, The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface, v13, December 2026, moving profiles.",
+    "M. Petreczky, L. Bako and J. H. van Schuppen, Realization theory of discrete-time linear switched systems, arXiv:1103.1343 https://arxiv.org/abs/1103.1343, v2 (2012).",
+    "M. Visser, Sakharov’s induced gravity: a modern perspective https://arxiv.org/abs/gr-qc/0204062, Mod. Phys. Lett. A 17 (2002), 977–992.",
+    "N. Ginoux, The Dirac Spectrum https://nicolas-ginoux.perso.math.cnrs.fr/spectrumDirac6309.pdf, Lecture Notes in Mathematics 1976, Springer (2009).",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 8, Section 16, and the accompanying exact transport and repair-order checks (24 December 2026).",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 10, and Does full retention select the marked return?, ordered shift calculations, 24 December 2026. The research archive contains the heat and orientation checks separately from the charged source and neutral response.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Adds a three-orientation test and a controlled physical distinction between a persistent residual and reciprocal transfer to another particle.",
+  "source_sha256": {
+    "main.tex": "ae3def9d602b22fba9598b1e29b542d0d108d717716b3f33cfc184b8fa703a67"
+  },
+  "pdf_sha256": "fac6a935201fd7fd536dcdf701655d55255a4159bf240e2f55bd91b6abe53e67",
+  "markdown_sha256": "13850e9a6d5f7edf8f18c3f401ca96ea0a4307adebf0f764d28d08da487e78bd"
+}
