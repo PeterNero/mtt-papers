@@ -1,5 +1,17 @@
 # Paper Continuation
 
+## 31 December 2026 | Full Q79, last encounters and particle parameters
+
+The [31-edition index](releases/2026-12-31/README.md) identifies each
+successor and its scope. Read [Full Q79](releases/2026-12-31/056/main.pdf)
+and [the Standard Model paper](releases/2026-12-31/084/main.pdf) together.
+The first contains a conditional inverse result; the second includes
+a forward test under a selected rule. Neither infers unexplained
+parameters from the number of observable states. The [roadmap](releases/2026-12-31/071/main.pdf)
+and [proof inventory](releases/2026-12-31/145/main.pdf) separate assumptions
+from mathematical and numerical checks. Unrevised editions retain their
+earlier records.
+
 ## 29 December 2026 | Full Q79 and the material response
 
 For the 43 revised editions, start with the

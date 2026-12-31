@@ -1,0 +1,29 @@
+{
+  "id": "lean-companion",
+  "number": 145,
+  "title": "Machine-Verified Foundations of Modal Triplet Theory: From Recursive Fixed Points to the Q79 Construction and Its Physical Completion Conditions",
+  "version": "0.6",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25753643",
+  "concept_doi": "10.5281/zenodo.25508032",
+  "pages": 16,
+  "description": "A calculation can preserve a quantity while changing the space on which the quantity is interpreted. This is the central verification problem in connecting projected dynamics, recursive comparisons and the Q79 construction. We present an atlas that links claims in a dated manuscript collection to named Lean declarations, their hypotheses and the mathematical inputs that still require separate justification. Three examples illustrate the distinction. A fixed projected step yields recurrence under invariance. A three-phase stationarity test selects a cubic only for a specified class of variations. A reduced Q79 energy can remain matched while 77 complex extension directions disappear. These examples give concrete checks for a proposed physical completion. After resolving three naming collisions, we imported 2,890 modules together using cached dependencies. The axiom check found only the three permitted Lean axioms. A separate set of proofs distinguishes a charged response from a neutral test of the same motion. Two separate inventories, of 503 and 282 individually checked modules, distinguish material response bounds and reconstruction from terminal counts from their experimental inputs. In particular we explain which dimension tests are arithmetic and which require a separate proof of reachability.",
+  "references": [
+    "P. Nero. Modal Triplet Theory, selected editions. Register of 21 December 2026. Companion data file editions.tsv.",
+    "P. Nero. Fixed Points I–VI. Selected versions 10, 9, 9, 8, 10 and 10, respectively. See entries C0277, C0301 and C0747–C0750.",
+    "P. Nero. Recursive Closure Consistency in Modal Triplet Theory. Version 0.4, Section 8 and its subsections.",
+    "P. Nero. The Proto-Spinor. Version 13, Section 10.3.",
+    "P. Nero. The Q79 Construction in Modal Triplet Theory. Manuscript 4, Sections 4.1–4.2.",
+    "P. Nero. MTT Lean verification materials. Source snapshot, alignment trace and supplement audits in the accompanying reproduction package.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.19535591",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Adds 282 individually checked files and 1,500 distinct named checks in a separate inventory. Explains two concrete steps in the reconstruction from particle counts.",
+  "source_sha256": {
+    "main.tex": "09259d61f4b895afdcc0b8976991570e7d8bf5e195921ae911987e0acfe9648c"
+  },
+  "pdf_sha256": "901b27b7d4eb43b321c9e057881f0a24b14861adbf1e8703bf6f7c96839250f7",
+  "markdown_sha256": "b30993a4a0e7023a0f9a370c860c7eb3f3a5a58c1d2b79c1d96efdefbbfd70c4"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "modal-triplet-theory-parameters-closure-and-structural-ae734bf0",
+  "number": 88,
+  "title": "Parameters, Source Provenance, and Structural Falsifiability in Modal Triplet Theory An Auditable Identifiability Ledger",
+  "version": "v8",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754379",
+  "concept_doi": "10.5281/zenodo.18255573",
+  "pages": 17,
+  "description": "A parameter count is meaningful only relative to a model, a physical tier, a choice of observables, a quotient by redundancies, and a rule separating construction data from held-out tests. This paper rebuilds the parameter and falsifiability account of Modal Triplet Theory (MTT) around that principle. We distinguish structural assumptions, selected discrete data, continuous construction primitives, measured source coordinates, nuisance and metrology inputs, derived outputs, and uncertainty data. We prove that raw symbol counts are not invariant under reparameterization or gauge redundancy, that replay of data used in construction is not a held-out prediction, that loss of a global right inverse is not by itself a falsifier, and that a scalar coherence-capacity diagnostic cannot eliminate the full source ledger. At the original profile-standard Standard Model execution, the auditable ledger contains one shared electroweak construction primitive and fifteen measured common-scheme source coordinates. The transported couplings, charged Yukawa rows, Higgs row, covariance workspace, and finite operators are outputs of that declared construction and are not counted again. This is a coherent embedding and reuse result, not a strict reduction of the Standard Model parameter set. The stronger no-knob program remains two of nine upgrades closed. A later effective ledger counts thirteen non-neutrino inputs, or nineteen with the adopted six-coordinate neutrino sector, excluding strong theta; this is a different accounting question from the original execution record. We also explain what the evolving constants program establishes about conditional scale selection and what source and unit anchors it does not select. We give valid falsification capsules for exact algebraic results, numerical certificates, source provenance, and held-out empirical predictions. The result is an honest parameter-identifiability framework: MTT has substantial structural economy, but strict numerical economy must be demonstrated rather than inferred from notation. The classification distinguishes a bound on a missing kinetic contribution and a controllable experimental delay from independently selected physical parameters. Three examples distinguish a forward calculation with specified magnitudes, an inverse determination from probabilities and a conditional prediction in which common scales cancel.",
+  "references": [
+    "Richard Bellman and Karl J. Astrom. On structural identifiability. Mathematical Biosciences, 7(3–4):329–339, 1970.",
+    "Raoul Bott and Loring W. Tu. Differential Forms in Algebraic Topology. Springer, New York, 1982.",
+    "Peter Nero. Adopted U5 neutrino-tier decision. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/sm_neutral_u5_tier_decision/artifact.md, 2026. Frozen source record; result sm_neutral_u5_tier_decision. Scope as stated in the text.",
+    "Peter Nero. Coherence capacity in modal triplet theory: Normalized margins, metric clearance, and the invariance class, 2026.",
+    "Peter Nero. Individual constants: downstream validation and source policy. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/individual_constants_program/artifact.md, 2026. Frozen source record; result individual_constants_program. Scope as stated in the text.",
+    "Peter Nero. Minimal effective parameter ledger. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/sm_minimal_parameter_ledger/artifact.md, 2026. Frozen source record; result sm_minimal_parameter_ledger. Scope as stated in the text.",
+    "Peter Nero. Non-SM constants program and evolving source chronology. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/nonsm_constants_program/artifact.md, 2026. Frozen source record; result nonsm_constants_program. Scope as stated in the text.",
+    "Peter Nero. Superset determinations in modal triplet theory: Parameter identifiability after profile-standard standard-model closure, 2026.",
+    "Peter Nero. A tiered roadmap for calculations in modal triplet theory: Audited closure and strict upgrades, 2026.",
+    "Peter Nero. U9 finite-orbit conditional measure. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/sm_branch_u9_conditional_measure/artifact.md, 2026. Frozen source record; result sm_branch_u9_conditional_measure. Scope as stated in the text.",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468.",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.19535591.",
+    "Andreas Raue, Clemens Kreutz, Thomas Maiwald, Julie Bachmann, Marcel Schilling, Ulrike Klingmuller, and Jens Timmer. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics, 25(15):1923–1929, 2009."
+  ],
+  "summary": "Classifies the inputs and the residuals in three new particle tests without changing either parameter ledger.",
+  "source_sha256": {
+    "main.bib": "ebe346c06ce48a7d28fb248bc767f2ba167c2bfc4b57329b57b24cce7fce6cfe",
+    "main.tex": "45ccb8a8a658521cf28cfd5a430634d927bde840a777399c3a69174354c1fa40",
+    "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "19ebfaa80f47b1bb4bf6ed2dec11c6935cff0edf805d7be1be6d3620ea4574f5",
+  "markdown_sha256": "dba7768a8cc922db86963cfff5bc5c450a1c23154c6509118c31ad3866a01d5c"
+}

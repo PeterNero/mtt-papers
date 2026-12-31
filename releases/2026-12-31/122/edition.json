@@ -1,0 +1,28 @@
+{
+  "id": "the-projection-admissibility-principle-descent-recovery-b0fd6e59",
+  "number": 122,
+  "title": "The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description",
+  "version": "v8",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754968",
+  "concept_doi": "10.5281/zenodo.18255838",
+  "pages": 13,
+  "description": "We replace the former noninvertibility obstruction by a typed theory of projection, descent, recovery, and admissibility. For an upper evolution Φ_(t), an initial reduction P₀, and a final reduction P_(t), four different questions arise. A right section selects one compatible upper representative; a left decoder recovers the actual upper input; an autonomous reduced map exists exactly when upper evolution respects the initial equivalence classes; and an effective merger is noninjectivity of that reduced map. Noninjectivity of a cross-level projection does not forbid a right section. We prove the correct factor-through theorem, a valid no-right-section criterion for a genuinely contractive reduced self-map, a section-conditioning diagnostic, and locality descent for fiberwise coherent compression of a local operator net. Probability requires an upper measure and disintegration; entropy, irreversibility, and an arrow of time require additional structures. Applications to open systems, Wilsonian reduction, exterior gravity, and MTT are consequently reconstructions or conditional realizations rather than corollaries of noninjectivity alone. A two-visit example tests the predictive sufficiency of persistent particle labels under a specified class of observations. For a specified terminal particle experiment a quadratic test bounds each charge space individually, and an open set of future probabilities gives an obstruction even to nonlinear compression.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, revised v7, 2026.",
+    "P. Nero, Fixed Points I–VI, corrected theorem spine, 2026.",
+    "A. S. Kechris, Classical Descriptive Set Theory, Springer, 1995.",
+    "H.-P. Breuer and F. Petruccione, The Theory of Open Quantum Systems, Oxford University Press, 2002.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory, manuscript 7, Sec. 15, pp. 28–31, private review draft, 24 December 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Derives separate charge-sector size bounds and a robust error test for lower-dimensional continuous encodings.",
+  "source_sha256": {
+    "main.tex": "c28d94a4d93d94dcfbf2bd8a87b97815e05b309d9e4c608f73b6594cccf5719b",
+    "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "c6d8c7759e0e609b301346d9c9683a7ae535ac2bbdaf3c2f08b3e63bb89a28cc",
+  "markdown_sha256": "654221c9ae954a258ee46a769eb9716aff84499174f2090c10665b6aa94c9bc3"
+}

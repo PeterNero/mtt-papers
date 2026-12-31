@@ -1,5 +1,17 @@
 # Modal Triplet Theory Papers
 
+## 31 December 2026: 31 revised preprints
+
+Start with the [dated paper index](releases/2026-12-31/README.md).
+[Full Q79, manuscript 12](releases/2026-12-31/056/main.pdf) asks what a
+last encounter can reveal about a shared geometry. [From MTT to a
+Standard-Model Sector, v13](releases/2026-12-31/084/main.pdf) calculates
+the three quark mixing angles under the selected input rules and tests
+the phase separately. See the [roadmap](releases/2026-12-31/071/main.pdf)
+for the remaining physical assumptions and the
+[arithmetic checks](releases/2026-12-31/checks/README.md) to reproduce
+the tests. Use the newest dated edition for each title.
+
 ## 29 December 2026: 43 revised preprints
 
 Use the [edition index](releases/2026-12-29/README.md) for the papers in

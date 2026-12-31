@@ -1,0 +1,30 @@
+{
+  "id": "the-spectral-action-as-a-shadow-of-coherent-fixed-point-c1df8987",
+  "number": 124,
+  "title": "The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry A source contract between Modal Triplet Theory and almost-commutative geometry",
+  "version": "v7",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25755043",
+  "concept_doi": "10.5281/zenodo.18261749",
+  "pages": 14,
+  "description": "This paper asks when the Connes–Chamseddine spectral action may be interpreted as a lower-dimensional encoding of Modal Triplet Theory (MTT). The answer is conditional and can be stated precisely. Given a real even finite spectral triple, a compact four-dimensional Euclidean spin triple, cutoff data, and an intertwining source map from a selected MTT upper complex, the almost-commutative product and its spectral action follow by standard noncommutative geometry. Current MTT calculations supply substantial finite data: a three-family chiral representation with exact anomaly cancellation, the faithful Standard Model gauge group, a necessary neutral algebra summand, an explicit finite Dirac operator at profile tier, and a selected rank-four one-form sector representing one complex Higgs doublet. They do not yet derive the physical entries of the finite Dirac operator, the continuum Euclidean triple, the cutoff function and scale, absolute field normalization, or the renormalization-group transport from one selected upper action. In particular, a spectral gap alone does not determine a cutoff function, and the Standard Model couplings are not presently fixed by one bottleneck vector. The result is therefore a rigorous spectral-action encoding theorem and an explicit source-obligation theorem, not a derivation of the full Standard Model action. A common-trace test on specified finite particle data separates trace existence from agreement of the physical scalar and colour coefficients. At fixed nonzero alignment a proposed family-selection rule is flat for the ordinary trace, whereas the selected positive heat insertion is not stationary at any of the four supplied left orientations.",
+  "references": [
+    "A. H. Chamseddine and A. Connes, The Spectral Action Principle, Communications in Mathematical Physics 186 (1997), 731–750. https://arxiv.org/abs/hep-th/9606001",
+    "A. H. Chamseddine, A. Connes, and M. Marcolli, Gravity and the Standard Model with Neutrino Mixing, Advances in Theoretical and Mathematical Physics 11 (2007), 991–1089. https://arxiv.org/abs/hep-th/0610241",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: Spectral Triples, Finite Geometry, and the Exact Status of the Standard Model Encoding, Zenodo preprint, July 2026.",
+    "P. Nero, Modal Triplet Theory: Foundation, Zenodo preprint, revised July 2026. https://doi.org/10.5281/zenodo.16949762",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints, revised July 2026. https://doi.org/10.5281/zenodo.16948748",
+    "P. Nero, The Modal Triplet Theory Program C: A Typed Dictionary for Geometric, Bundle, and Operator Realizations, Version 4, July 2026. https://doi.org/10.5281/zenodo.21718498",
+    "P. Nero, MTT Curated Results and Reproducibility Repository, commit 31247ebb5c22f3fbb5443024365433c6ee0bff4a, 2026. https://github.com/PeterNero/mtt-results-repro/tree/31247ebb5c22f3fbb5443024365433c6ee0bff4a",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Checks all four orientation derivatives for the fixed unweighted and weighted aligned scalar traces.",
+  "source_sha256": {
+    "main.tex": "00d33475713c705e486f44eb9c15648cc00a7d52a9b6ee3ad06c0566c8ce6038",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "37a14e3cfe5c6e3eb75bc4c196ebc3b74a2e275909a9beda5cf0543044e097cb",
+  "markdown_sha256": "273e0da4be4c73bdee6335285802ab27cc2903cbfcbb4a2ece7711fe5a3cf153"
+}

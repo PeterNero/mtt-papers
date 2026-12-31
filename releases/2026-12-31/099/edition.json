@@ -1,0 +1,32 @@
+{
+  "id": "projection-probability-and-irreversibility-shadow-bridg-a86c97e5",
+  "number": 99,
+  "title": "Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges",
+  "version": "v9",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754508",
+  "concept_doi": "10.5281/zenodo.18262040",
+  "pages": 14,
+  "description": "We separate three mathematical questions: whether upstairs dynamics descends to a deterministic shadow map, whether an upstairs state can be recovered from shadow data, and whether probability laws in measurement, black-hole radiation and cosmology have one selected common source. The exact criteria are fiber preservation for descent and injectivity on a declared code for recovery. Noninjective projection alone does not imply an arrow of time; a quotient is reversible when its fiber relation is invariant in both time directions. The canonical q79 binary recorder gives a concrete test. The stopped record has a common atom. On the full sampled record, a fixed measurable readout realizes exactly the mixtures of two fixed output laws with the input Haar weight. The record yields a sector, a geometric waiting time and a diffuse activity history together. Their meaning is operational. Even a fixed finite number of fresh runs cannot produce different exact geometric ratios at two interior weights by a common rule with positive acceptance. Deriving measurement, radiation and cosmological laws from one source still requires the three physical maps. A replacement experiment separates an irreversible stored value from the prediction of later observations. The condition for erasing a visit from a probability law is separated from summing over its possible records.",
+  "references": [
+    "P. Nero, Canonical q79 Fock output measure and second-moment capture descent, frozen source, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_fock_output_measure/artifact.json.",
+    "A. M. Gleason, Measures on the closed subspaces of a Hilbert space, Journal of Mathematics and Mechanics 6, 885–893 (1957), doi:10.1512/iumj.1957.6.56050.",
+    "E. Knill and R. Laflamme, A theory of quantum error-correcting codes, Physical Review A 55, 900–911 (1997), arXiv:quant-ph/9604034.",
+    "D. Petz, Sufficient subalgebras and the relative entropy of states of a von Neumann algebra, Communications in Mathematical Physics 105, 123–131 (1986).",
+    "S. W. Hawking, Particle creation by black holes, Communications in Mathematical Physics 43, 199–220 (1975), doi:10.1007/BF02345020.",
+    "G. W. Gibbons, S. W. Hawking and J. M. Stewart, A natural measure on the set of all universes, Nuclear Physics B 281, 736–751 (1987), doi:10.1016/0550-3213(87)90425-1.",
+    "G. Penington, Entanglement wedge reconstruction and the information paradox, Journal of High Energy Physics 2020, 2 (2020), arXiv:1905.08255.",
+    "A. Almheiri, N. Engelhardt, D. Marolf and H. Maxfield, The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole, Journal of High Energy Physics 2019, 63 (2019).",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, Zenodo, version 7 (2026). https://doi.org/10.5281/zenodo.18254862",
+    "P. Nero, Why Decoherence Cannot Replace Measurement Outcome-Resolved Dynamics Without a Fundamental Measurement Postulate in Modal Triplet Theory, Zenodo, version 9 (2026). https://doi.org/10.5281/zenodo.18261892",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, Zenodo, version 8 (2026). https://doi.org/10.5281/zenodo.18255838"
+  ],
+  "summary": "Gives a test for treating an unread visit as omission and a finite case in which the test fails at second order.",
+  "source_sha256": {
+    "main.tex": "67766a2f74ee731e01c69a74ebd5a20a1129df87504592b1eee4d9d782454eac",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "e4a27e7932d1327263a114f5f1a7eefaea8b75c9bd79a6bb96de8c89bcf365c7",
+  "markdown_sha256": "41d71f0225aedf69502f7aee308d9a40060cad83fc9fe6625f75f8f766e26928"
+}

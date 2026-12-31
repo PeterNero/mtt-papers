@@ -1,0 +1,32 @@
+{
+  "id": "theta-closure-in-modal-triplet-theory-i-gauge-profile-t-c11e7b8f",
+  "number": 125,
+  "title": "Theta Closure in Modal Triplet Theory I: Gauge-Profile Targets from Multi-Loop Common-Scheme Transport",
+  "version": "v7",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25755063",
+  "concept_doi": "10.5281/zenodo.18255244",
+  "pages": 17,
+  "description": "We present a conditional Θ–closure realization relating Standard Model gauge couplings to internal geometric overlap integrals. Measured source data are transported with SMDR v1.3 into the full-Standard-Model MS-bar scheme at Q = M_(t). In the normalization used here, the resulting profile targets are I₂/I₁ = 0.5110273 ± 0.0001231, I₃/I₁ = 0.158335 ± 0.001098. They are calibrated profile coordinates, not first-principles predictions of the gauge couplings. We formulate the admissibility and spectral-gap conditions under which an internal realization may reproduce these targets. To address the normalization of nonabelian harmonics, we introduce a high–coherence (twistor) corner with declared period and gauge-kinetic normalizations. An O(λ_(Q)⁻¹) overlap estimate is conditional on explicit projector and representative perturbation bounds. The scale Q = M_(t) is a renormalization and matching convention, not a physical coherence, gap, or quantum-gravity scale. The result is a calibrated target and conditional existence test; independent geometric selection remains open. A one-loop bound restricts the possible matching scale of a fixed gauge shape and tests the additional scalar normalization. A separate test shows why replacing a single heat time by a common distribution cannot turn the given insertion into a conserved particle density under the indicated motion.",
+  "references": [
+    "Particle Data Group (PDG), Review of Particle Physics (declared electroweak inputs).",
+    "M. E. Machacek and M. T. Vaughn, “Two-loop renormalization group equations in a general quantum field theory,” Nucl. Phys. B222 (1983) 83–103.",
+    "T. Kato, Perturbation Theory for Linear Operators, Springer (1995).",
+    "P. Nero, Modal Triplet Theory: Foundation (MTT corpus).",
+    "P. Nero, Modal Triplet Theory: Quantum Amplitudes from Modal Geometry (MTT corpus).",
+    "P. Nero, Twistor Encodings as High-Coherence Limits of Modal Triplet Theory (MTT corpus).",
+    "P. Nero, Selected eta9 original-Jacobian Gate 1 campaign (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_gate1_campaign/artifact.json.",
+    "P. Nero, Complete selected three-cycle non-detection decision (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/eta9_three_cycle_b96_nondetection/artifact.json.",
+    "P. Nero, Selected K3 rank-zero large-gauge kernel (2026). Frozen source at curated manifest commit f141a20e a23c5c3f f19cc216 1c0e226e 29ade8a7: source artifact https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_bk3_rank_zero_kernel/artifact.json.",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Execution of Modal Triplet Theory I: Gauge, HYM, Threshold, and Axion Status after Profile-Standard SM Closure, Zenodo, version 8 (2026). https://doi.org/10.5281/zenodo.18262313",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Proves an upper bound uniform over common probability distributions of heat times at the selected ground attenuation.",
+  "source_sha256": {
+    "main.tex": "aad401226a0f21dd20bc3d2440b015d9d325e2e49774e5cd7d925fb0eb21a5f0",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "08fb6fd48d3484d831f175bd93fdcd8a415a2ee7b807a030df3b2202173a6f34",
+  "markdown_sha256": "86b7f15e50159495dfad40b2f268cddf165aa5173f8c64d7c6d5ed19f323c260"
+}

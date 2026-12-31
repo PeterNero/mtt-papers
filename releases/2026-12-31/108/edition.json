@@ -1,0 +1,38 @@
+{
+  "id": "the-book-on-modal-triplet-theory-a-typed-interpretive-o-4d11c793",
+  "number": 108,
+  "title": "The Book on Modal Triplet Theory An Interpretive Guide How to picture the program, what it has achieved, and what remains open",
+  "version": "v16",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754831",
+  "concept_doi": "10.5281/zenodo.17162671",
+  "pages": 56,
+  "description": "A plain-language interpretive guide to Modal Triplet Theory. The book explains the program’s central picture of one connected physical ontology described through compatible projections, then follows that picture through coherence, world-in-world geometry, the shared circle, q79/Fu–Yau geometry, proto-spinors, particles, the Standard Model reconstruction, quantum theory, gravity, time, memory, and cosmology. Short technical boundaries distinguish established results, declared reconstructions, and open interpretations, while proofs remain in their focused papers. A story about a second visitor explains how a record can be settled while the geometry involved in making it continues to change. A last-visitor experiment illustrates how to distinguish a law, a measurement and an input to a reconstruction.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, version 7, 2026.",
+    "P. Nero, Fixed Points I–VI, corrected standalone editions, 2026.",
+    "P. Nero, The Projection–Admissibility Principle: Descent, Recovery, and Structural Constraints, version 2, 2026.",
+    "P. Nero, Lorentzian Base Compatibility and Signature Stability in the MTT Fixed-Point Realization, version 2, 2026.",
+    "P. Nero, Modal Triplet Theory: A Typed Relationship Atlas, version 3, 2026.",
+    "P. Nero, MTT Foundational Geometry Reconciliation, theorem and verification packet, 2026.",
+    "P. Nero, The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface, version 5, 2026.",
+    "P. Nero, World-in-World Genesis: Local Comparison Geometry and a Globalization Program, version 5, 2026.",
+    "P. Nero, Closure-Strain Geometry: Local Normal Forms and Conditional Matter Encodings, version 6, 2026.",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, version 4, 2026.",
+    "P. Nero, MTT Current True SM Closure Consolidated Ledger, theorem and verification packet, 2026.",
+    "P. Nero, Theta Closure and Execution I–V, corrected editions, 2026.",
+    "J.-X. Fu and S.-T. Yau, “The theory of superstring with flux on non-Kahler manifolds and the complex Monge–Ampere equation,” Journal of Differential Geometry 78 (2008), 369–428.",
+    "H. B. Lawson and M.-L. Michelsohn, Spin Geometry, Princeton University Press, 1989.",
+    "A. Connes, Noncommutative Geometry, Academic Press, 1994.",
+    "J. Polchinski, String Theory, Volumes 1–2, Cambridge University Press, 1998.",
+    "S. Weinberg, The Quantum Theory of Fields, Cambridge University Press, 1995–2000.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516"
+  ],
+  "summary": "Explains what repeated questions about the last visitor can reveal and why computing a number without entering it is different from predicting it.",
+  "source_sha256": {
+    "main.tex": "6fc6e28cb279a31118ecf9497a8981429e282f0ec892f8bdbeeee6fdc8d6a5a0"
+  },
+  "pdf_sha256": "76d00d66cd0743208df2047c181646f320b0666e651280232d3b09e6dc9d63a7",
+  "markdown_sha256": "c064571fa39923b99ccb4a175ba3ba8dad3b031f0cda7fc43fc1a9499dd16c0c"
+}

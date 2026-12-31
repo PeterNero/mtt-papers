@@ -1,0 +1,43 @@
+{
+  "id": "a-tiered-roadmap-for-calculations-in-modal-triplet-theo-da081863",
+  "number": 7,
+  "title": "A Tiered Roadmap for Calculations in Modal Triplet Theory (MTT): Audited Closure and Strict Upgrades",
+  "version": "v8",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25753868",
+  "concept_doi": "10.5281/zenodo.18262162",
+  "pages": 11,
+  "description": "We organize MTT calculations by explicit closure standard and source provenance. Embedded renormalized-Standard-Model equivalence is closed at the adopted one-shared-physical-primitive/measured-profile standard: the final audit passes 12/12 obligations using selected multi-loop transport, the 27-by-27 operator architecture, charged-flavor and CKM rows, Higgs/threshold support, and imported standard SM quantization. Independent structural results now include the native faithful Standard Model gauge group, an anomaly-free 48-state chiral carrier, a completed 96-dimensional finite triple at profile tier, an exact one-Higgs projector, and a zero-parameter 10/10 finite gauge/ghost spectrum source. These achievements do not yet derive the measured gauge and Yukawa values: the strict program remains 2/9, with U2 and U4 closed. The roadmap therefore records named source objects, scope guards, dependencies, and reproducible acceptance tests for every stronger claim. Separate finite tests constrain a proposed scalar domain, reject specific common normalizations and specify the transfer needed for an experiment on retained geometric history. A forward calculation, a terminal probability rank and a ratio test give three ways to check the selected branch without reusing the measured answer as the computed output.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Admissibility, Encodings, and the Structure of Physical Description A Typed and Tiered Corpus Roadmap, v15 (2026). https://doi.org/10.5281/zenodo.25507687",
+    "P. Nero, Modal Triplet Theory: Foundations, v13 (2026). https://doi.org/10.5281/zenodo.25501954",
+    "P. Nero, Fixed Points I–VI, Zenodo preprints (2026): I https://doi.org/10.5281/zenodo.25500733; II https://doi.org/10.5281/zenodo.25503952; III https://doi.org/10.5281/zenodo.25500917; IV https://doi.org/10.5281/zenodo.25500976; V https://doi.org/10.5281/zenodo.25501067; VI https://doi.org/10.5281/zenodo.25501094.",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, v4 (2026). https://doi.org/10.5281/zenodo.25504457",
+    "P. Nero, Conditional Closure Relations in Modal Triplet Theory, v3 (2026). https://doi.org/10.5281/zenodo.25500306",
+    "P. Nero, Coherence Capacity as a Control Budget for Effective Descriptions: Robustness, Composition, and the Limits of Resource Language, v5 (2026). https://doi.org/10.5281/zenodo.25500317",
+    "P. Nero, Dynamics of Coherence Capacity: Constitutive Transport, Balance Laws, and First Exit, v5 (2026). https://doi.org/10.5281/zenodo.25500387",
+    "P. Nero, Modal Triplet Theory and Nonrelativistic Quantum Mechanics: A Coherent-Sector Reconstruction and the Born-Source Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502364",
+    "P. Nero, Modal Triplet Theory and Quantum Field Theory on Curved Spacetime: A Selected Free CAR Net and the Interacting Reconstruction Boundary, v6 (2026). https://doi.org/10.5281/zenodo.25502330",
+    "P. Nero, Controlled Coherent Reduction to Four-Dimensional Einstein Gravity, v5 (2026). https://doi.org/10.5281/zenodo.25502121",
+    "P. Nero, An SPT-Filtered Euclidean TT Model and Its Conditional Perturbative Properties, v6 (2026). https://doi.org/10.5281/zenodo.25502040",
+    "P. Nero, Measurement as Physical Disturbance, Outcome Completion, and Record Stabilization in Modal Triplet Theory, v8 (2026). https://doi.org/10.5281/zenodo.25501621",
+    "P. Nero, Projection, Probability, and Irreversibility: A Descent, Recovery, and Measure-Separation Framework for MTT Shadow Bridges, v6 (2026). https://doi.org/10.5281/zenodo.25503153",
+    "P. Nero, Modal Fixed Points, Bell’s Beables, and the Limits of Factorization: Upper-Local Dynamics, Nonseparable States, and Operational No-Signaling in MTT, v3 (2026). https://doi.org/10.5281/zenodo.25501774",
+    "P. Nero, Temporal Bell Inequalities and Global Consistency in Modal Triplet Theory: A Conditional Sequential-Instrument Analysis, v4 (2026). https://doi.org/10.5281/zenodo.25503508",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, v4 (2026). https://doi.org/10.5281/zenodo.25502168",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.19535591",
+    "P. Nero, Modal Triplet Theory and History-Dependent Stochastic Processes: Fixed-State Indivisibility, Markov Order, and the Quantum Boundary, Zenodo, version 7 (2026). https://doi.org/10.5281/zenodo.18254862",
+    "P. Nero, Closure-Strain Geometry: Local Normal Forms and Conditional Matter Encodings, Zenodo, version 11 (2026). https://doi.org/10.5281/zenodo.19535510",
+    "P. Nero, Machine-Verified Foundations of Modal Triplet Theory: From Recursive Fixed Points to the Q79 Construction and Its Physical Completion Conditions, Zenodo, version 0.6 (2026). https://doi.org/10.5281/zenodo.25508032",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Specifies three numerical tests of the selected quark rule, the terminal probability table and a two-gap ratio, with separate failure criteria.",
+  "source_sha256": {
+    "main.tex": "ca07e268292a15a3ad66b4138ae46443d5820a787dcbec5ac9ddc91606c8795f",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "0239905499e1c14d30513aa0cb9b8b59970b44e35e185ae0f27e9710dcd93fa6",
+  "markdown_sha256": "9d19de5e88411b0f1d9e0b277ce8aee1a5181f48c009148f01294c071f3783b1"
+}

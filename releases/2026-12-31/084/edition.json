@@ -1,0 +1,42 @@
+{
+  "id": "modal-triplet-theory-from-mtt-to-standard-model-a-rigor-923ad6b1",
+  "number": 84,
+  "title": "From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary",
+  "version": "v13",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25753449",
+  "concept_doi": "10.5281/zenodo.16950516",
+  "pages": 27,
+  "description": "We ask which Standard Model properties follow from the finite construction of Modal Triplet Theory and which remain data. Given the completed incidence, we obtain the faithful gauge quotient (SU(3) × SU(2) × U(1))/Z₆, the charge ratios and the anomaly tests. The supplied three-family operator has rank 92 on 96 slots. We then solve the selected quark-mixing equations without using the three target angles as arguments. The first equation is a contraction in a specified family convention. With the admitted charged magnitudes both phase choices tested reproduce the three sines to within 0.000236 of their separate archived error scales. The bare geometric phase itself lies outside the specified comparison rectangle in two conventions. This is a profile test, not a held-out likelihood. We distinguish identifying family coefficients by future observations from selecting their values in the action. The formal reconstruction uses matching fields, action and free contractions. A common positive trace fails the stated scalar normalization tests. The twelve adopted obligations allow calibrated inputs; their completion is not a parameter-free derivation of the observed Standard Model.",
+  "references": [
+    "A. H. Chamseddine and A. Connes, “The Spectral Action Principle,” Commun. Math. Phys. 186 (1997) 731–750, arXiv:hep-th/9606001 https://arxiv.org/abs/hep-th/9606001.",
+    "C. A. Stephan, “Almost-Commutative Geometry, Massive Neutrinos and the Orientability Axiom in KO-Dimension 6,” J. Phys. A 40 (2007) 9941–9956, arXiv:hep-th/0610097 https://arxiv.org/abs/hep-th/0610097.",
+    "D. Tong, “Line Operators in the Standard Model,” JHEP 07 (2017) 104, arXiv:1705.01853 https://arxiv.org/abs/1705.01853.",
+    "E. Witten, “An SU(2) Anomaly,” Phys. Lett. B 117 (1982) 324–328.",
+    "S. P. Martin and D. G. Robertson, “Standard Model Parameters in the Tadpole-Free Pure MS-bar Scheme,” Phys. Rev. D 100 (2019) 073004, arXiv:1907.02500 https://arxiv.org/abs/1907.02500.",
+    "P. Nero, “MTT Results Reproducibility Capsule,” commit f141a20ea23c, https://github.com/PeterNero/mtt-results-repro.",
+    "P. Nero, selected finite weak/color gauge-spectrum certificates, frozen in Ref. [6], entries su2_finite_gauge_spectrum and su3_finite_gauge_spectrum.",
+    "P. Nero, selected positive-density promotion, common-scheme coupling map and scale-orbit obstruction, frozen in Ref. [6], entries sm_gauge_density_source_promotion, sm_gauge_common_scheme_map, sm_gauge_scale_orbit_nogo.",
+    "P. Nero, One repair time or many? A gauge-ratio test on Full Q79, 19 December 2026, accompanying calculation note and verify_clock.py. The note gives the sector contraction, the covariance calculation and the source identifiers A53 and A68–A90.",
+    "P. Nero, post-A89 minimal parameter ledger, frozen in Ref. [6], entry sm_minimal_parameter_ledger.",
+    "P. Nero, neutral U5 tier decision and conditional U9 measure, frozen in Ref. [6], entries sm_neutral_u5_tier_decision and sm_branch_u9_conditional_measure.",
+    "P. Nero, E₆ current audit and conditional Green–Schwarz axion/quality reductions, frozen in Ref. [6], entries e6_qpsi_qcd_anomaly, sm_axion_gs_reduction, sm_axion_quality_bound, and sm_multiaxion_superset.",
+    "P. Nero, finite Cech witness and certified rank-two HYM contraction, frozen in Ref. [6], entries literal_cech_witness and hym_wiener_contraction; interpreted in the Flux compactification audit.",
+    "P. Nero, Modal Triplet Theory and Nonrelativistic Quantum Mechanics: A Coherent-Sector Reconstruction and the Born-Source Boundary, current canonical manuscript, MTT papers repository https://github.com/PeterNero/mtt-papers/tree/main/papers/modal-triplet-theory-from-mtt-to-quantum-mechanics; release family doi:10.5281/zenodo.17074246 https://doi.org/10.5281/zenodo.17074246.",
+    "D. Buttazzo et al., Investigating the near-criticality of the Higgs boson, JHEP 12, 089 (2013). https://doi.org/10.1007/JHEP12(2013)089",
+    "S. Antusch et al., Running neutrino mass parameters in see-saw scenarios, JHEP 03, 024 (2005). https://doi.org/10.1088/1126-6708/2005/03/024",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, Execution of Modal Triplet Theory I: Gauge, HYM, Threshold, and Axion Status after Profile-Standard SM Closure, Zenodo, version 8 (2026). https://doi.org/10.5281/zenodo.18262313",
+    "P. Nero, Theta Closure in Modal Triplet Theory I: Gauge-Profile Targets from Multi-Loop Common-Scheme Transport, Zenodo, version 7 (2026). https://doi.org/10.5281/zenodo.18255244",
+    "P. Nero, The Spectral Action as a Conditional Shadow of Coherent Fixed-Point Geometry A source contract between Modal Triplet Theory and almost-commutative geometry, Zenodo, version 7 (2026). https://doi.org/10.5281/zenodo.18261749",
+    "A. Ceccucci, Z. Ligeti and Y. Sakai, CKM Quark-Mixing Matrix, Particle Data Group, 2025 update, Eqs. 12.3–12.4. https://pdg.lbl.gov/2025/reviews/rpp2025-rev-ckm-matrix.pdf",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Solves the implicit quark-angle rule without angular targets, tests two phase conventions and separates coefficient identification from mass selection.",
+  "source_sha256": {
+    "main.tex": "309d573c8de3b652ded60ec6afaa8ed15d0622f75d8711c618644f6867ef5bf6",
+    "series.sty": "9d835162f61bf398fe2c471fd20e4e1c3d3fb0008416c07f7169120d069c2a2c"
+  },
+  "pdf_sha256": "b7c22734363ae1eadeacbb76f46bdf7245d67feaf0073aa30530b9236e5ff24f",
+  "markdown_sha256": "eb2ef2346cbbb031d3b314009efae5771124f4626f85f241b4c1359a39611d35"
+}

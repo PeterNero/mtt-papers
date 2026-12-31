@@ -1,0 +1,23 @@
+{
+  "id": "contact-interactions-and-renormalization-as-over-sharp-c2cfaa22",
+  "number": 30,
+  "title": "Finite Coherent Overlap Vertices and Their Local Contact Limit Conditional EFT Interpretation and the Renormalization Boundary",
+  "version": "v5",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25753973",
+  "concept_doi": "10.5281/zenodo.21704381",
+  "pages": 11,
+  "description": "Under what conditions can a contact interaction be recovered from a finite spatial overlap? We smear each field by a bounded smoothing kernel and prove an approximate-identity limit for the quartic interaction and its higher-point analogues on the stated field domains. On a compact spectral model a finite projector gives a finite vertex tensor and finite coincident covariance. Heat-kernel smearing introduces rapidly decaying momentum factors before the sharp limit. A nine-site example distinguishes a zero elastic overlap at a single contact from a nonzero coherent return at two contacts. The outcome depends on the state carried between encounters. The interpretation in Modal Triplet Theory requires a specified physical kernel and an intertwiner to the external fields. Finite width generally gives a nonlocal effective interaction. Establishing a local parent theory, renormalizability, Lorentzian causality, unitarity or gauge consistency requires further arguments. For one nine-site comparison the first elastic mean vanishes while a visitor leaving unread changes the target at second order.",
+  "references": [
+    "H. Epstein and V. Glaser, “The role of locality in perturbation theory,” Annales de l’Institut Henri Poincaré A 19 (1973), 211–295. https://eudml.org/doc/75788",
+    "K. G. Wilson and J. Kogut, “The renormalization group and the ϵ expansion,” Physics Reports 12 (1974), 75–199. https://doi.org/10.1016/0370-1573(74)90023-4",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Distinguishes zero spatial mean, second-order exchange and a final loss of the incident spatial mode.",
+  "source_sha256": {
+    "main.tex": "36a99f30aaacebe3388273a017dbacda4d6a9bf768667c787c42a7ebfae407e7",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "b25101c0433608c74d68a2520bf368fe336fefa3f766301eb397a05a762f1c73",
+  "markdown_sha256": "2840f2b73eaf4a3c82c0fed575272449f5ae4acca2a4a97c0e7eef298ebdac94"
+}

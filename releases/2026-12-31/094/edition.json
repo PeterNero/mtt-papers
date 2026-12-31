@@ -1,0 +1,26 @@
+{
+  "id": "particles-and-forces-as-coherence-basins-and-capacity-gradients",
+  "number": 94,
+  "title": "Particles and Forces as Conditional Coherence-Basin Encodings: Effective actions, centroid laws, and the limits of capacity gradients",
+  "version": "v8",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754465",
+  "concept_doi": "10.5281/zenodo.18256105",
+  "pages": 12,
+  "description": "This paper examines a concrete MTT proposal: localized persistent structures may be represented as coherence basins, while their effective motion may be described by capacity-dependent forces. The basin part is viable only after a map from effective state space to spatial observables is supplied; distinct basins need not have distinct spatial densities. The force part requires still more structure. A gradient of a diagnostic admissibility margin is not a force until a selected action, Hamiltonian, stress law, or constitutive equation couples that margin to motion. We derive the exact centroid balance law for a localized density and show how Newtonian and Lorentz equations follow conditionally from a declared effective action. The integrated basin weight equals inertial mass only when the kinetic term is normalized accordingly. Gauge charge conservation requires a symmetry or transported representation label, not basin persistence alone. Confinement follows from a capacity interpretation only after a coercive separation energy is proved; an area law does not follow from qualitative “strain.” The result is a rigorous effective-particle and force-encoding framework. It preserves coherence basins as a useful model proposal while leaving the selected MTT action, constitutive map, physical masses, interaction laws, and gravitational coupling open. A two-visit comparison separates persistence of the particle label from persistence of a change in its environment. In one balanced preparation the lowest force cancels between incident chiralities, but a sixth-order change of the exit probability survives.",
+  "references": [
+    "P. Nero, Dynamics of Coherence Capacity: Transport, Concentration, and Exhaustion, Version 3, July 2026.",
+    "P. Nero, Coherence Capacity as the Invariant Admissibility Margin, revised 2026.",
+    "P. Nero, Projection-Limited Coherence: A Structural Theory of Effective Description, Version 2, July 2026.",
+    "P. Nero, Modal Triplet Theory: Foundation, revised July 2026. https://doi.org/10.5281/zenodo.16949762",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, Modal Triplet Theory: Foundations, Zenodo, version 16 (2026). https://doi.org/10.5281/zenodo.16949762"
+  ],
+  "summary": "Computes a sixth-order exit response in a resting cell and a fourth-order displacement that can affect a fresh particle.",
+  "source_sha256": {
+    "main.tex": "69a37ce4d746b47edefa41765ee72fd0ee9fb0397b7cddca62cc6d049514ef44",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "18c51226f33018d82b883c1bcda78ce4fc8a4d4d88276b674ef326b7eec945a6",
+  "markdown_sha256": "ecca9f0fdbbe7a586aa1baecf60f0d9b383b3b74b9013a4fd68bc65f60836484"
+}

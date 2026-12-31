@@ -1,0 +1,41 @@
+{
+  "id": "modal-triplet-theory-from-mtt-to-quantum-field-theory-o-fd17e8ba",
+  "number": 82,
+  "title": "Modal Triplet Theory and Quantum Field Theory on Curved Spacetime: A Selected Free CAR Net and the Interacting Reconstruction Boundary",
+  "version": "v8",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25616275",
+  "concept_doi": "10.5281/zenodo.16950915",
+  "pages": 12,
+  "description": "The current Modal Triplet Theory corpus supports a precise but limited curved-spacetime quantum-field-theory result. On the selected globally hyperbolic framed q79 representative, a global coframe and parallel rank-six carrier define a zero-order-free twisted massless Dirac operator. Standard algebraic QFT then yields an even CAR observable net with locality, covariance, the time-slice property, and a nonempty positive Hadamard state space, together with the exact finite coherent/complement component map. These conclusions use independent QFT theorems; they are not derived from projection alone. At nonzero interaction, the selected carrier has a classical BV master-action and formal perturbative QME/equicausal construction, while a physical nonperturbative gauge-BRST C-star net, selected state, renormalization-group matching, and observable uncertainty packet remain open. The paper also separates Hadamard regularity from unitary implementability, and treats the semiclassical Einstein equation and FRW particle production as conditional applications. This establishes a selected free local QFT source and a formal interacting bridge, not a first-principles derivation of full interacting QFT from finite projection. For Dirac evolution in smooth external fields on a flat slab we show that a local isometric comparison matching the indicated two-point singularities must intertwine the odd mass and spatial connection.",
+  "references": [
+    "P. Nero, Physical-Family Source Dependency, Analytic Completion, and Finite-Projection Nonpromotion, frozen source record, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_family_source_cutset/artifact.json. Contextual owner: Modal Triplet Theory and Nonrelativistic Quantum Mechanics, source-family discussion.",
+    "P. Nero, Seven-Row Endpoint Factorization and Minimal-Source Theorem, CBF.T12, frozen source record, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/causal_base_q79_seven_row_endpoint_factorization_packet/artifact.json.",
+    "P. Nero, Cohesive Maurer–Cartan Repair and Derived-Transform Intertwiner, frozen structural/conditional source record, 2026. https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_maurer_cartan_repair/artifact.json.",
+    "P. Nero, Cohesive Closure Repair and Its Hodge, Kernel, and Projection Shadows: From Nonlinear Defects to Tangent Semigroups, with the Physical-Action Boundary, version 14 structural identities, 2026.",
+    "K.-T. Pirk, “Hadamard states and adiabatic vacua,” Physical Review D 48 (1993), 3779. https://doi.org/10.1103/PhysRevD.48.3779.",
+    "W. Junker and E. Schrohe, “Adiabatic vacuum states on general spacetime manifolds: Definition, construction, and physical properties,” Annales Henri Poincare 3 (2002), 1113–1182. https://arxiv.org/abs/math-ph/0109010.",
+    "R. M. Wald, Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics, University of Chicago Press, 1994.",
+    "M. J. Radzikowski, “Micro-local approach to the Hadamard condition in quantum field theory on curved space-time,” Communications in Mathematical Physics 179 (1996), 529–553.",
+    "R. Brunetti, K. Fredenhagen, and R. Verch, “The generally covariant locality principle: A new paradigm for local quantum field theory,” Communications in Mathematical Physics 237 (2003), 31–68.",
+    "S. Hollands and R. M. Wald, “Local Wick polynomials and time ordered products of quantum fields in curved spacetime,” Communications in Mathematical Physics 223 (2001), 289–326.",
+    "J. Dimock, “Dirac quantum fields on a manifold,” Transactions of the American Mathematical Society 269 (1982), 133–147.",
+    "C. Bär, N. Ginoux, and F. Pfäffle, Wave Equations on Lorentzian Manifolds and Quantization, European Mathematical Society, 2007.",
+    "D. Shale, “Linear symmetries of free boson fields,” Transactions of the American Mathematical Society 103 (1962), 149–167.",
+    "P. Nero, Modal Triplet Theory: Foundations, current revised MTT paper corpus, 2026.",
+    "P. Nero, Controlled Coherent Reduction to Four-Dimensional Einstein Gravity, current revised MTT paper corpus, 2026.",
+    "P. Nero, Modal Triplet Theory: Perturbative Coherent-Sector Quantum Gravity and the Heterotic UV-Completion Boundary, current revised MTT paper corpus, 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier, Zenodo, version 15 (2026). https://doi.org/10.5281/zenodo.17162075",
+    "C. Gérard and T. Stoskopf, Hadamard states for quantized Dirac fields on Lorentzian manifolds of bounded geometry, Rev. Math. Phys. (2022). https://doi.org/10.1142/S0129055X22500088",
+    "J. Zahn, The renormalized locally covariant Dirac field, arXiv:1210.4031. https://doi.org/10.48550/arXiv.1210.4031"
+  ],
+  "summary": "Gives a local covariance test for retaining odd mass couplings under a field projection, distinct from the existing free construction.",
+  "source_sha256": {
+    "main.tex": "c6107495315892c3b2dd38ddbdd7a60cc112cb369a63031afd806e15cb283bc0",
+    "paper-markdown.lua": "eda1aef847606bd8399a98fb3fc9facb577e19e5f4780fce518485aafd2e8157",
+    "series.sty": "ce673121850d01807b01a4730fec0a7b892611e13f91dbeaae90fa3c2ea3ee4d"
+  },
+  "pdf_sha256": "ff2049382b9bbf3930ec62e745cbc8c467144c07922992d823e58d3b083152d2",
+  "markdown_sha256": "198f696fccbd094578e95343ad598cdd89c9cad7a78927e49e919a547aed4495"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "from-modal-triplet-theory-to-noncommutative-geometry-sp-7b0575b3",
+  "number": 55,
+  "title": "From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier",
+  "version": "v15",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25753568",
+  "concept_doi": "10.5281/zenodo.17162075",
+  "pages": 20,
+  "description": "We analyze the relation between Modal Triplet Theory (MTT) and noncommutative geometry (NCG). A coherent fixed-point projector does not by itself derive a spectral triple, the Standard Model finite algebra, a Wick rotation, or the spectral action. We prove the precise compression theorem that is available when a projector reduces an already specified real even spectral triple. We then record the stronger finite results now available in the selected MTT branch. The family factor is separate from the rank 1 < 2 < 3 gauge carrier. An explicit three-family chiral representation and the faithful group (SU(3) × SU(2) × U(1)_(Y))/ℤ₆ follow for the chosen carriers. The neutral complex summand C_N gives a complex orientation cycle and a rationally nondegenerate pairing. For the Dirac-only profile the exact matrix rank is 92 on 96 states. Enlarging the 676 ordered one-form generators by their imaginary multiples before Hermitian completion gives a real rank-twelve scalar space, consisting of three Higgs-doublet modules. The selected q79/proto-spinor alignment projector has rank four and leaves one complex Higgs doublet. These are finite, reproducible results, but the entries of D_F remain profile data. The selected representation also derives the one-loop coefficient vector (41/10, −19/6, −7), and all ten matter, scalar, and gauge/ghost internal spectrum rows are now exact finite calculations with no added continuous parameter. The family and Higgs rows share a logarithmic determinant but differ in their heat traces. This difference alone does not set the two gauge ratios. The four-dimensional compact Riemannian spin triple, Wick dictionary, cutoff function, and spectral moments are not derived by the fixed-point construction. Moreover, the selected pure-Standard-Model running branch rules out one universal gauge normalization: at the one-loop dispersion minimum the largest to smallest coupling ratio is 1.046656046. A positive overlap kinetic metric reconstructs the profile couplings exactly but uses two measured relative coordinates. Thus MTT currently supplies a typed almost-commutative profile encoding with an executed finite factor, not a first-principles derivation of NCG or a no-knob derivation of the Standard Model. On the fixed Q79 links a two-step return selects a common field under a fixed-label hypothesis. Enforcing the same image by one positive operator retraction is incompatible with preserving a sharp neutral identity. Under additional elementary-vertex and preparation hypotheses a two-launch test reduces the coefficient average to one conjugation per particle.",
+  "references": [
+    "Ali H. Chamseddine and Alain Connes. The spectral action principle. Communications in Mathematical Physics, 186:731–750, 1997.",
+    "Alain Connes. Noncommutative Geometry. Academic Press, 1994.",
+    "Alain Connes and Matilde Marcolli. Noncommutative Geometry, Quantum Fields and Motives. American Mathematical Society, 2007.",
+    "Francesco D’Andrea, Maxim A. Kurkov, and Fedele Lizzi. Wick rotation and fermion doubling in noncommutative geometry. Physical Review D, 94:025030, 2016.",
+    "Peter Nero. MTT Results Repro: Curated theorem and calculation packets. https://github.com/PeterNero/mtt-results-repro, 2026. Authorities A44–A52 and their hash-addressed result packets, accessed 2026-07-28.",
+    "P. Nero, The Proto-Spinor: Conditional Spinorial Closure and the q79 Interface, Zenodo, version 18 (2026). https://doi.org/10.5281/zenodo.19534665.",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468.",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.19535591.",
+    "Walter D. van Suijlekom. Noncommutative Geometry and Particle Physics. Springer, 2015.",
+    "Dmitri V. Vassilevich. Heat kernel expansion: User’s manual. Physics Reports, 388:279–360, 2003."
+  ],
+  "summary": "Tests when a transported elementary interaction must reduce to a single Weyl conjugation for both letters.",
+  "source_sha256": {
+    "main.bib": "137f6d0082a4ffb4bf1e04768f9c53a01adcbba8399eee74b8fdb42129fd98bb",
+    "main.tex": "af3b40e6a73c883b5945a26ad1b06f4b6780d8516c0593941b1cee75f0ba56eb"
+  },
+  "pdf_sha256": "15051be7aa90681945dc1e009c34fc3ba1b41009e09ecb17f9628662dfed0065",
+  "markdown_sha256": "2198443a3d48b3f2d626f3f725c871df5da7c6b5f89d19f06f061b8647caec49"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "measurement-as-disturbance-and-stabilization-in-modal-t-8882c66e",
+  "number": 65,
+  "title": "Measurement as Physical Disturbance, Outcome Completion, and Record Stabilization in Modal Triplet Theory",
+  "version": "v12",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754234",
+  "concept_doi": "10.5281/zenodo.17177404",
+  "pages": 15,
+  "description": "Measurement is an ordinary physical interaction, but an adequate mathematical description must distinguish three stages: apparatus coupling, completion into an outcome-resolved transition, and stabilization of the resulting record. This paper formulates that distinction for Modal Triplet Theory (MTT). A localized coupling may displace a state from a quiet coherent regime, and contractive dynamics inside a selected record basin may then stabilize a repeatable record. Neither fact chooses a basin. We therefore introduce the missing transition-completion object: a normalized kernel, or in quantum language an instrument, that assigns both an outcome probability and a post-outcome state. We prove that one global contraction cannot support multiple stable outcomes, derive the exact normalization and conditional-state laws of a completion kernel, and distinguish failure of unique decoding from the possible existence of a representative section. Decoherence suppresses interference within an outcome algebra but does not select one instrument element. The Born rule requires a selected preparation law and a basin–trace or instrument–trace equality. The current q79 binary one-anchor recorder supplies such an exact stopped-output law on its declared domain; arbitrary apparatus contexts and objective one-history selection remain open. An Ornstein–Uhlenbeck variance is retained only as a conditional linear-response model and is not identified with the Heisenberg uncertainty principle. Repeated charge readings separate conditional success from total current and from a change detected by a fresh particle. A two-sector example gives a sharp bound on what an intermediate readout can preserve, even allowing corrections that depend on its outcome.",
+  "references": [
+    "E. B. Davies and J. T. Lewis, An Operational Approach to Quantum Probability, Communications in Mathematical Physics 17 (1970) 239–260, doi:10.1007/BF01647093.",
+    "W. H. Zurek, Decoherence, Einselection, and the Quantum Origins of the Classical, Reviews of Modern Physics 75 (2003) 715–775, doi:10.1103/RevModPhys.75.715, arXiv:quant-ph/0105127.",
+    "P. Nero, Born-Compatible Record Measures and the Classical Concentration Limit: Separate Theorems and Their MTT Interface, version 3, MTT research manuscript, September 2026, Section 4.",
+    "P. Nero, Contextuality and Sequential Measurement Order: Distinct Obstructions with a Shared MTT Interface, version 2, MTT research manuscript, July 2026.",
+    "P. Nero, MTT Results Reproducibility Repository, https://github.com/PeterNero/mtt-results-repro.",
+    "P. Nero, Canonical q79 Fock output measure and second-moment capture descent, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_fock_output_measure/artifact.json.",
+    "P. Nero, Continuum Hessian-to-recorder compiler, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_continuum_recorder_compiler/artifact.json.",
+    "P. Nero, q79 operational ontology non-entailment, frozen source (2026). https://github.com/PeterNero/mtt-results-repro/blob/f141a20ea23c5c3ff19cc2161c0e226e29ade8a7/release/results/q79_ontology_nonentailment/artifact.json.",
+    "P. Nero, Locality, Coherent Alternatives, and Physical Records: An Interpretive Account of Quantum Experiments in Modal Triplet Theory, unpublished version 2 (September 2026), subsection Operational data do not force many actual worlds.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468"
+  ],
+  "summary": "Bounds the disturbance of an intermediate two-outcome instrument at a fixed effect and distinguishes the optimal bound from a particular device.",
+  "source_sha256": {
+    "main.tex": "fce73663acf8ff4b7270fec6e8bf0384b105cd92f38078947c9e419cd4819a39",
+    "paper-markdown.lua": "3d9060d49d0c0e448ff27b6c62d412c51c46448ce0c6dc20657421c2e684016b"
+  },
+  "pdf_sha256": "1c49e78b26c7eafd7b1eece423496fbe92f8e472aab28ebc4f9abb9e6ea8187f",
+  "markdown_sha256": "9ab263c46dd3073fc26a6722c0f924bb50ffb136aa13b7d82684ee3c6ec13991"
+}

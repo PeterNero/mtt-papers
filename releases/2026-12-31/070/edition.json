@@ -1,0 +1,31 @@
+{
+  "id": "modal-triplet-theory-a-typed-relationship-atlas-reconst-e1b59731",
+  "number": 70,
+  "title": "Modal Triplet Theory: A Typed Relationship Atlas Reconstructions, Embeddings, Reductions, and Open Bridges",
+  "version": "v10",
+  "date": "31 December 2026",
+  "previous": "10.5281/zenodo.25754285",
+  "concept_doi": "10.5281/zenodo.17162549",
+  "pages": 14,
+  "description": "We replace the former universal “MTT as a Superset” theorem with a typed atlas of relationships between Modal Triplet Theory (MTT) and established frameworks. A derivation, reconstruction, embedding, controlled reduction, conditional bridge, calibration, and interpretive correspondence are different claims and require different certificates. The current MTT Foundation and Fixed Points series establish an internal spectral/control spine, but do not by themselves derive General Relativity, the Born rule, interacting quantum field theory, the Standard Model, string theory, a unique heterotic vacuum, or a UV-finite unitary quantum gravity. The strongest current cross-framework results are conditional operator reductions, coherent locality descent, and product-action internal-mode reconstructions. We give a formal containment-certificate checklist and prove an underdetermination theorem: if inequivalent MTT realizations have the same target observables, target agreement cannot select a unique realization. Shared parameter names likewise do not prove shared physical knobs without one sourced map into all sectors. This atlas records the present status of GR, QM, QFT/AQFT, SM, EFT, KK, NCG, string/flux, quantum-gravity, LQG, asymptotic-safety, and causal-set links, and sets explicit gates for upgrading any of them. MTT remains a unification program with several rigorous internal modules, not a proved superset of all listed theories. A common finite example distinguishes a conditional field selection, a rejected normalization and a response to an earlier particle. A new application distinguishes identification of shared motion from selection of a physical action or a predictive advantage over other theories.",
+  "references": [
+    "P. Nero, Modal Triplet Theory: Foundations, revised v7, 2026.",
+    "P. Nero, Fixed Points I–VI, corrected theorem spine, 2026.",
+    "P. Nero, The Projection–Admissibility Principle: Descent, Recovery, and Structural Constraints on Effective Description, revised v2, 2026.",
+    "P. Nero, Baseline Scales and Phenomenological Consistency in Modal Triplet Theory, revised v2, 2026.",
+    "P. Nero, The Q79 Construction in Modal Triplet Theory: A Common Geometric Construction, Exact Finite Realizations and Physical Completion Conditions, Zenodo, version 12 (2026). https://doi.org/10.5281/zenodo.25507468",
+    "P. Nero, From Modal Triplet Theory to a Standard-Model Sector Exact Finite Structure, Profile-Level Equivalence, and the No-Knob Boundary, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.16950516",
+    "P. Nero, Closure Geometry and a Regime-Local Ten-Dimensional Action Ansatz, Zenodo, version 13 (2026). https://doi.org/10.5281/zenodo.19535591",
+    "P. Nero, From Modal Triplet Theory to Noncommutative Geometry: A Typed Almost-Commutative Encoding and Its Current Finite-Triple Frontier, Zenodo, version 15 (2026). https://doi.org/10.5281/zenodo.17162075",
+    "P. Nero, Machine-Verified Foundations of Modal Triplet Theory: From Recursive Fixed Points to the Q79 Construction and Its Physical Completion Conditions, Zenodo, version 0.6 (2026). https://doi.org/10.5281/zenodo.25508032",
+    "P. Nero, The Projection–Admissibility Principle Descent, Recovery, and Structural Constraints on Effective Description, Zenodo, version 8 (2026). https://doi.org/10.5281/zenodo.18255838",
+    "P. Nero, Parameters, Source Provenance, and Structural Falsifiability in Modal Triplet Theory An Auditable Identifiability Ledger, Zenodo, version 8 (2026). https://doi.org/10.5281/zenodo.18255573",
+    "P. Nero, Full Q79: checks for the particle and return tests, Accompanying calculation sources (31 December 2026). https://github.com/PeterNero/mtt-papers/tree/main/releases/2026-12-31/checks"
+  ],
+  "summary": "Places the local uniqueness of the common history alongside forward consistency and physical selection, with separate tests for each.",
+  "source_sha256": {
+    "main.tex": "17a13f772b7064a9c0c7ad081600e58b7356db58f31e056db5e3004402794179"
+  },
+  "pdf_sha256": "f3af9b4cd0daf6c8af301f2375f3618659b501d99bbe678bcaf8346b76610e76",
+  "markdown_sha256": "d8fe900fb52c625fbc63a8856b944fba1e142d50e13ec3de2be148a360d1cb23"
+}
